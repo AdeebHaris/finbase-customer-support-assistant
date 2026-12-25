@@ -1,0 +1,663 @@
+=== sample_5.pdf | Pages: [1] | Sections: ['Section 1: Executive Summary & Objective'] | Clauses: [] | Merged: 1x ===
+Section 1: Executive Summary & Objective
+FinBase Technologies Private Limited ('FinBase') operates a regulated digital lending platform in partnership with licensed Reserve Bank of
+India (RBI) Non-Banking Financial Companies (NBFCs) and Scheduled Commercial Banks.
+The objective of this Personal Loans Master Policy is to provide transparent, standardized, and legally binding guidelines regarding
+underwriting criteria, loan tenure, interest pricing mechanisms, loan servicing, default penalties, and loan closure workflows.
+This document serves as the single source of truth for both customer-facing interactions and internal underwriting operations.
+
+=== sample_5.pdf | Pages: [1, 2] | Sections: ['Section 2: Borrower Eligibility Criteria'] | Clauses: [] | Merged: 1x ===
+Section 2: Borrower Eligibility Criteria
+2.1 Age and Nationality
+Applicants must be Indian citizens residing within Indian territorial boundaries at the time of application.
+• Minimum Age: 21 years completed at the date of loan application submission.
+• Maximum Age: 58 years at loan application (or 60 years at the scheduled loan maturity date, whichever is earlier).
+2.2 Employment and Monthly Income Thresholds
+• Salaried Individuals:
+• Minimum net monthly in-hand salary of ₹25,000 credited directly via bank transfer (IMPS/NEFT/RTGS). Cash or bearer cheque salary
+disbursements are strictly inadmissible.
+• Minimum continuous employment of 6 months with the current employer, and minimum 12 months total verifiable work experience.
+• Self-Employed Professionals & Sole Proprietors:
+• Minimum net monthly business income of ₹35,000, verified via the last 2 consecutive financial years of Income Tax Returns (ITR) with
+Computation of Income and audited balance sheets.
+• Business vintage of at least 24 continuous months in the same line of business at the registered operating address.
+2.3 Bureau Credit Score and Repayment History
+• Minimum Score Requirement: A bureau score (TransUnion CIBIL or Experian) of not less than 720 is mandatory.
+• Delinquency Constraints:
+• Zero Days Past Due (DPD) occurrences across all active credit facilities over the trailing 12 months.
+• No write-offs, settlements, or restructured loan flags on record within the last 36 months.
+• Total existing Fixed Obligation to Income Ratio (FOIR) must not exceed 55% including the proposed FinBase EMI.
+
+=== sample_5.pdf | Pages: [2] | Sections: ['Section 3: Loan Quantums, Slabs, and Tenure Options'] | Clauses: [] | Merged: 1x ===
+Section 3: Loan Quantums, Slabs, and Tenure Options
+FinBase offers personal loan facilities structured into standardized quantum bands based on verified income and risk scoring:
+[TABLE]
+Loan Slab Code | Minimum Amount | Maximum Amount | Permitted Tenures (Months) | Target Segment
+Loan Slab Code: PL-MICRO | Minimum Amount: ₹50,000 | Maximum Amount: ₹1,50,000 | Permitted Tenures (Months): 12, 18, 24 | Target Segment: First-time Borrowers
+Loan Slab Code: PL-CORE | Minimum Amount: ₹1,50,001 | Maximum Amount: ₹5,00,000 | Permitted Tenures (Months): 12, 24, 36, 48 | Target Segment: Mid-income Salaried
+Loan Slab Code: PL-PRIME | Minimum Amount: ₹5,00,001 | Maximum Amount: ₹10,00,000 | Permitted Tenures (Months): 24, 36, 48, 60 | Target Segment: High-income Salaried
+Loan Slab Code: PL-EXECUTIVE | Minimum Amount: ₹10,00,001 | Maximum Amount: ₹15,00,000 | Permitted Tenures (Months): 36, 48, 60 | Target Segment: Executive Tier (Income > ₹1.5L/mo)
+[/TABLE]
+
+=== sample_5.pdf | Pages: [2] | Sections: ['Section 4: Interest Rate Mechanics & Processing Fees'] | Clauses: [] | Merged: 1x ===
+Section 4: Interest Rate Mechanics & Processing Fees
+4.1 Annual Percentage Rate (APR)
+Personal loan interest rates are fixed throughout the contracted tenure, calculated on a monthly reducing balance method.
+• Base APR Tier 1 (CIBIL 780+): 10.49% to 11.99% per annum.
+• Base APR Tier 2 (CIBIL 750 to 779): 12.00% to 13.99% per annum.
+• Base APR Tier 3 (CIBIL 720 to 749): 14.00% to 16.99% per annum.
+4.2 Upfront Processing Charges
+• Standard processing fee is 1.5% of the gross sanctioned loan amount, subject to a minimum of ₹1,000 and a maximum of ₹15,000.
+• Goods and Services Tax (GST) at 18% is applicable over and above the processing fee and is deducted upfront from the disbursed
+proceeds.
+• Disbursal stamp duty and e-mandate registration fees (₹150 to ₹400 depending on state of execution) are borne by the borrower.
+
+=== sample_5.pdf | Pages: [2, 3] | Sections: ['Section 5: Repayment, EMI Mandate, and Default Penalties'] | Clauses: [] | Merged: 1x ===
+Section 5: Repayment, EMI Mandate, and Default Penalties
+5.1 Automated Clearing Mandate
+• All repayments must be executed via automated electronic mandates: NACH, e-NACH, or UPI AutoPay.
+• EMIs are debited on the 5th calendar day of each month. If the 5th is a bank holiday, debit is initiated on the preceding working day.
+5.2 Bounce and Overdue Penalties
+• Cheque/Mandate Bounce Charge: ₹500 + 18% GST per bounce occurrence.
+• Penal Interest: Overdue EMIs attract penal interest at 2.0% per month (24% per annum) calculated on the overdue amount from due
+date to actual realization date.
+
+=== sample_5.pdf | Pages: [3] | Sections: ['Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines'] | Clauses: [] | Merged: 1x ===
+Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines
+
+=== sample_5.pdf | Pages: [3] | Sections: ['Section 6.1: Part-Prepayment Terms'] | Clauses: [] | Merged: 1x ===
+Section 6.1: Part-Prepayment Terms
+• Part-prepayment is permitted only after completing a minimum of 6 consecutive monthly EMI cycles from the disbursal date.
+• Borrowers may part-prepay up to 25% of the current outstanding principal balance once per financial year without attracting any penalty.
+• If part-prepayment exceeds 25% of the outstanding principal in a single financial year, an administrative charge of 1.0% + GST is levied
+on the amount exceeding the 25% threshold.
+
+=== sample_5.pdf | Pages: [3] | Sections: ['Section 6.2: Foreclosure Charges & Rules'] | Clauses: [] | Merged: 1x ===
+Section 6.2: Foreclosure Charges & Rules
+• The applicable foreclosure charge is 3% of the outstanding principal if the loan is closed prior to completing 24 months of the
+repayment tenure.
+• If the loan is foreclosed after completing 24 months, the foreclosure charge is reduced to 1.5% of the outstanding principal.
+• Full foreclosure is strictly not permitted within the initial 6 months from loan disbursal under any circumstances.
+• Foreclosure requests can be initiated directly via the FinBase App under 'Loans -> Service Requests -> Foreclose Loan'.
+
+=== sample_5.pdf | Pages: [3] | Sections: ['Section 6.3: No-Objection Certificate (NOC) and Lien Discharge'] | Clauses: [] | Merged: 1x ===
+Section 6.3: No-Objection Certificate (NOC) and Lien Discharge
+• Upon settlement of all principal, accrued interest, and foreclosure fees, an authenticated digital No-Objection Certificate (NOC) is
+generated within 3 business days.
+• FinBase updates credit reporting bureaus (CIBIL, Experian, Equifax, CRIF High Mark) within 15 calendar days from the date of final loan
+closure.
+
+=== sample_5.pdf | Pages: [3, 4, 5, 6, 7, 8, 9] | Sections: ['Section 7: Operational Procedures, Underwriting Rules & Standards 7', 'Section 8: Operational Procedures, Underwriting Rules & Standards 8', 'Section 9: Operational Procedures, Underwriting Rules & Standards 9', 'Section 10: Operational Procedures, Underwriting Rules & Standards 10', 'Section 11: Operational Procedures, Underwriting Rules & Standards 11', 'Section 12: Operational Procedures, Underwriting Rules & Standards 12', 'Section 13: Operational Procedures, Underwriting Rules & Standards 13', 'Section 14: Operational Procedures, Underwriting Rules & Standards 14', 'Section 15: Operational Procedures, Underwriting Rules & Standards 15', 'Section 16: Operational Procedures, Underwriting Rules & Standards 16', 'Section 17: Operational Procedures, Underwriting Rules & Standards 17', 'Section 18: Operational Procedures, Underwriting Rules & Standards 18', 'Section 19: Operational Procedures, Underwriting Rules & Standards 19', 'Section 20: Operational Procedures, Underwriting Rules & Standards 20'] | Clauses: ['FB-OPS-007', 'MET-PL-701', 'MET-PL-702', 'MET-PL-703', 'MET-PL-704', 'FB-OPS-008', 'MET-PL-801', 'MET-PL-802', 'MET-PL-803', 'MET-PL-804', 'FB-OPS-009', 'MET-PL-901', 'MET-PL-902', 'MET-PL-903', 'MET-PL-904', 'FB-OPS-010', 'MET-PL-1001', 'MET-PL-1002', 'MET-PL-1003', 'MET-PL-1004', 'FB-OPS-011', 'MET-PL-1101', 'MET-PL-1102', 'MET-PL-1103', 'MET-PL-1104', 'FB-OPS-012', 'MET-PL-1201', 'MET-PL-1202', 'MET-PL-1203', 'MET-PL-1204', 'FB-OPS-013', 'MET-PL-1301', 'MET-PL-1302', 'MET-PL-1303', 'MET-PL-1304', 'FB-OPS-014', 'MET-PL-1401', 'MET-PL-1402', 'MET-PL-1403', 'MET-PL-1404', 'FB-OPS-015', 'MET-PL-1501', 'MET-PL-1502', 'MET-PL-1503', 'MET-PL-1504', 'FB-OPS-016', 'MET-PL-1601', 'MET-PL-1602', 'MET-PL-1603', 'MET-PL-1604', 'FB-OPS-017', 'MET-PL-1701', 'MET-PL-1702', 'MET-PL-1703', 'MET-PL-1704', 'FB-OPS-018', 'MET-PL-1801', 'MET-PL-1802', 'MET-PL-1803', 'MET-PL-1804', 'FB-OPS-019', 'MET-PL-1901', 'MET-PL-1902', 'MET-PL-1903', 'MET-PL-1904', 'FB-OPS-020', 'MET-PL-2001', 'MET-PL-2002', 'MET-PL-2003', 'MET-PL-2004'] | Merged: 14x ===
+Section 7: Operational Procedures, Underwriting Rules & Standards 7
+This section details operational compliance standard FB-OPS-007 for personal loan processing and risk monitoring.
+The underwriting engine evaluates bank statement telemetry using 90-day cash flow patterns, recurring salary tags, and payroll direct
+deposits.
+• Clause 7.1: Risk tiering and automated fraud score verification.
+• Clause 7.2: Mandatory debt consolidation disclosures and salary proof verifications.
+• Clause 7.3: Address verification protocols via geolocation and Digilocker electricity bill confirmation.
+• Clause 7.4: Maximum permissible debt ratio calculations and exceptions.
+• Clause 7.5: Customer notification workflows via SMS, email, and authenticated in-app push messages.
+• Clause 7.6: Secondary documentation review guidelines for high-value exposures exceeding ₹10,00,000.
+• Clause 7.7: Employer categorization matrix and list of non-serviceable pin codes.
+[TABLE]
+Metric Code | Parameter Name | Tolerance Level | Escalation Trigger | Remediation Time
+Metric Code: MET-PL-701 | Parameter Name: DTI Threshold | Tolerance Level: Under 50% | Escalation Trigger: Exceeds 55% | Remediation Time: 24 Hours
+Metric Code: MET-PL-702 | Parameter Name: Salary Variance | Tolerance Level: Under 5% | Escalation Trigger: Exceeds 10% | Remediation Time: 12 Hours
+Metric Code: MET-PL-703 | Parameter Name: Bureau Hard Inquiries | Tolerance Level: Under 3 in 30d | Escalation Trigger: Exceeds 4 in 30d | Remediation Time: Instant Rejection
+Metric Code: MET-PL-704 | Parameter Name: NACH Registration TAT | Tolerance Level: Under 48 Hours | Escalation Trigger: Over 72 Hours | Remediation Time: Re-initiate Mandate
+[/TABLE]
+
+=== sample_5.pdf | Pages: [9] | Sections: ['Section 21: Master Schedule of Personal Loan Fees and Charges'] | Clauses: [] | Merged: 1x ===
+Section 21: Master Schedule of Personal Loan Fees and Charges
+[TABLE]
+Fee Category | Standard Charge | Tax Applicability | Waiver Condition
+Fee Category: Application Processing Fee | Standard Charge: 1.5% of loan amount (Min ₹1,000, Max ₹15,000) | Tax Applicability: 18% GST Extra | Waiver Condition: Non-refundable
+Fee Category: Mandate Registration / E-sign | Standard Charge: ₹150 - ₹350 (State Stamp Duty) | Tax Applicability: Included | Waiver Condition: None
+Fee Category: Mandate / Cheque Bounce Fee | Standard Charge: ₹500 per bounce | Tax Applicability: 18% GST Extra | Waiver Condition: Incurred on payment failure
+Fee Category: Penal Overdue Interest | Standard Charge: 2.0% per month on overdue EMI | Tax Applicability: Exempt | Waiver Condition: Accrues until paid
+Fee Category: Part-Prepayment Charge | Standard Charge: 0% (up to 25% of principal / year after 6 EMIs) | Tax Applicability: Nil | Waiver Condition: Prepayment > 25% incurs 1%
+Fee Category: Foreclosure Charge (< 24 Months) | Standard Charge: 3.0% of outstanding principal | Tax Applicability: 18% GST Extra | Waiver Condition: Strictly non-waivable
+Fee Category: Foreclosure Charge (>= 24 Months) | Standard Charge: 1.5% of outstanding principal | Tax Applicability: 18% GST Extra | Waiver Condition: Standard rate
+Fee Category: Physical NOC Issuance Copy | Standard Charge: ₹250 (Digital NOC is 100% Free) | Tax Applicability: 18% GST Extra | Waiver Condition: Requested physical courier
+Fee Category: Duplicate Repayment Schedule | Standard Charge: ₹100 in branch (Free in App) | Tax Applicability: 18% GST Extra | Waiver Condition: App download is free
+Fee Category: Loan Cancellation / Reversal Fee | Standard Charge: ₹1,00,0 + Interest accrued during cooling days | Tax Applicability: 18% GST Extra | Waiver Condition: Within 3-day cooling period [Note: amount '₹1,00,0' appears malformed in source PDF and is unclear]
+[/TABLE]
+
+=== sample_5.pdf | Pages: [9] | Sections: ['Section 22: Dispute Arbitration and Customer Grievance Redressal'] | Clauses: [] | Merged: 1x ===
+Section 22: Dispute Arbitration and Customer Grievance Redressal
+FinBase enforces a strict 3-tier customer grievance escalation mechanism:
+• Level 1 (Support Executive): In-app chat ticket or email to support@finbase.com. Resolution TAT: 48 hours.
+• Level 2 (Grievance Officer): If unsatisfied with Level 1, escalate to grievance.loans@finbase.com. Resolution TAT: 5 working days.
+• Level 3 (Principal Nodal Officer & RBI Ombudsman): Unresolved disputes beyond 30 days can be appealed directly to the RBI CMS
+portal (cms.rbi.org.in).
+
+=== sample_5.pdf | Pages: [9] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: [] | Merged: 1x ===
+Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)
+
+=== sample_5.pdf | Pages: [9, 19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q001', 'PL-REG-001', 'PL-VAL-0001', 'Q061', 'PL-REG-061', 'PL-VAL-0061'] | Merged: 2x ===
+Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)
+According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure
+charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-001].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0001.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [9, 19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q002', 'PL-REG-002', 'PL-VAL-0002', 'Q062', 'PL-REG-062', 'PL-VAL-0062'] | Merged: 2x ===
+Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)
+As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding
+principal plus 18% GST. [Reference Policy Section: Clause PL-REG-002].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0002.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [10, 20] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q003', 'PL-REG-003', 'PL-VAL-0003', 'Q063', 'PL-REG-063', 'PL-VAL-0063'] | Merged: 2x ===
+Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)
+No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of
+loan disbursal. [Reference Policy Section: Clause PL-REG-003].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0003.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [10, 20] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q004', 'PL-REG-004', 'PL-VAL-0004', 'Q064', 'PL-REG-064', 'PL-VAL-0064'] | Merged: 2x ===
+Q004: How much part-prepayment can I make without paying any fee? (Operational case 4)
+Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided
+you have paid at least 6 consecutive EMIs. [Reference Policy Section: Clause PL-REG-004].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0004.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [10, 20] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q005', 'PL-REG-005', 'PL-VAL-0005', 'Q065', 'PL-REG-065', 'PL-VAL-0065'] | Merged: 2x ===
+Q005: What happens if my monthly EMI bounces due to insufficient funds? (Operational case 5)
+Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI
+amount until paid. [Reference Policy Section: Clause PL-REG-005].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0005.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [10, 20] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q006', 'PL-REG-006', 'PL-VAL-0006', 'Q066', 'PL-REG-066', 'PL-VAL-0066'] | Merged: 2x ===
+Q006: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 6)
+Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in
+Section 2.2. [Reference Policy Section: Clause PL-REG-006].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0006.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [10, 20] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q007', 'PL-REG-007', 'PL-VAL-0007', 'Q067', 'PL-REG-067', 'PL-VAL-0067'] | Merged: 2x ===
+Q007: What is the minimum credit score required by FinBase for personal loans? (Operational case 7)
+A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3. [Reference Policy Section: Clause PL-REG-007].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0007.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [10, 20] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q008', 'PL-REG-008', 'PL-VAL-0008', 'Q068', 'PL-REG-068', 'PL-VAL-0068'] | Merged: 2x ===
+Q008: What is the maximum personal loan amount available at FinBase? (Operational case 8)
+The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification. [Reference
+Policy Section: Clause PL-REG-008].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0008.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [11, 21] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q009', 'PL-REG-009', 'PL-VAL-0009', 'Q069', 'PL-REG-069', 'PL-VAL-0069'] | Merged: 2x ===
+Q009: What are the available loan repayment tenures? (Operational case 9)
+FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3. [Reference Policy Section: Clause PL-REG-009].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0009.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [11, 21] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q010', 'PL-REG-010', 'PL-VAL-0010', 'Q070', 'PL-REG-070', 'PL-VAL-0070'] | Merged: 2x ===
+Q010: What processing fee is charged on loan approval? (Operational case 10)
+Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).
+[Reference Policy Section: Clause PL-REG-010].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0010.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [11, 21] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q011', 'PL-REG-011', 'PL-VAL-0011', 'Q071', 'PL-REG-071', 'PL-VAL-0071'] | Merged: 2x ===
+Q011: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 11)
+According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure
+charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-011].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0011.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [11, 21] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q012', 'PL-REG-012', 'PL-VAL-0012', 'Q072', 'PL-REG-072', 'PL-VAL-0072'] | Merged: 2x ===
+Q012: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 12)
+As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding
+principal plus 18% GST. [Reference Policy Section: Clause PL-REG-012].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0012.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [11, 21] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q013', 'PL-REG-013', 'PL-VAL-0013', 'Q073', 'PL-REG-073', 'PL-VAL-0073'] | Merged: 2x ===
+Q013: Can I close my personal loan within 3 months of getting it? (Operational case 13)
+No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of
+loan disbursal. [Reference Policy Section: Clause PL-REG-013].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0013.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [11, 21] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q014', 'PL-REG-014', 'PL-VAL-0014', 'Q074', 'PL-REG-074', 'PL-VAL-0074'] | Merged: 2x ===
+Q014: How much part-prepayment can I make without paying any fee? (Operational case 14)
+Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided
+you have paid at least 6 consecutive EMIs. [Reference Policy Section: Clause PL-REG-014].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0014.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [12, 22] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q015', 'PL-REG-015', 'PL-VAL-0015', 'Q075', 'PL-REG-075', 'PL-VAL-0075'] | Merged: 2x ===
+Q015: What happens if my monthly EMI bounces due to insufficient funds? (Operational case 15)
+Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI
+amount until paid. [Reference Policy Section: Clause PL-REG-015].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0015.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [12, 22] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q016', 'PL-REG-016', 'PL-VAL-0016', 'Q076', 'PL-REG-076', 'PL-VAL-0076'] | Merged: 2x ===
+Q016: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 16)
+Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in
+Section 2.2. [Reference Policy Section: Clause PL-REG-016].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0016.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [12, 22] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q017', 'PL-REG-017', 'PL-VAL-0017', 'Q077', 'PL-REG-077', 'PL-VAL-0077'] | Merged: 2x ===
+Q017: What is the minimum credit score required by FinBase for personal loans? (Operational case 17)
+A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3. [Reference Policy Section: Clause PL-REG-017].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0017.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [12, 22] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q018', 'PL-REG-018', 'PL-VAL-0018', 'Q078', 'PL-REG-078', 'PL-VAL-0078'] | Merged: 2x ===
+Q018: What is the maximum personal loan amount available at FinBase? (Operational case 18)
+The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification. [Reference
+Policy Section: Clause PL-REG-018].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0018.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [12, 22] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q019', 'PL-REG-019', 'PL-VAL-0019', 'Q079', 'PL-REG-079', 'PL-VAL-0079'] | Merged: 2x ===
+Q019: What are the available loan repayment tenures? (Operational case 19)
+FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3. [Reference Policy Section: Clause PL-REG-019].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0019.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [12, 22] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q020', 'PL-REG-020', 'PL-VAL-0020', 'Q080', 'PL-REG-080', 'PL-VAL-0080'] | Merged: 2x ===
+Q020: What processing fee is charged on loan approval? (Operational case 20)
+Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).
+[Reference Policy Section: Clause PL-REG-020].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0020.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [13, 23] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q021', 'PL-REG-021', 'PL-VAL-0021', 'Q081', 'PL-REG-081', 'PL-VAL-0081'] | Merged: 2x ===
+Q021: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 21)
+According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure
+charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-021].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0021.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [13, 23] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q022', 'PL-REG-022', 'PL-VAL-0022', 'Q082', 'PL-REG-082', 'PL-VAL-0082'] | Merged: 2x ===
+Q022: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 22)
+As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding
+principal plus 18% GST. [Reference Policy Section: Clause PL-REG-022].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0022.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [13, 23] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q023', 'PL-REG-023', 'PL-VAL-0023', 'Q083', 'PL-REG-083', 'PL-VAL-0083'] | Merged: 2x ===
+Q023: Can I close my personal loan within 3 months of getting it? (Operational case 23)
+No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of
+loan disbursal. [Reference Policy Section: Clause PL-REG-023].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0023.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [13, 23] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q024', 'PL-REG-024', 'PL-VAL-0024', 'Q084', 'PL-REG-084', 'PL-VAL-0084'] | Merged: 2x ===
+Q024: How much part-prepayment can I make without paying any fee? (Operational case 24)
+Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided
+you have paid at least 6 consecutive EMIs. [Reference Policy Section: Clause PL-REG-024].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0024.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [13, 23] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q025', 'PL-REG-025', 'PL-VAL-0025', 'Q085', 'PL-REG-085', 'PL-VAL-0085'] | Merged: 2x ===
+Q025: What happens if my monthly EMI bounces due to insufficient funds? (Operational case 25)
+Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI
+amount until paid. [Reference Policy Section: Clause PL-REG-025].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0025.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [13, 14, 23, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q026', 'PL-REG-026', 'PL-VAL-0026', 'Q086', 'PL-REG-086', 'PL-VAL-0086'] | Merged: 2x ===
+Q026: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 26)
+Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in
+Section 2.2. [Reference Policy Section: Clause PL-REG-026].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0026.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [14, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q027', 'PL-REG-027', 'PL-VAL-0027', 'Q087', 'PL-REG-087', 'PL-VAL-0087'] | Merged: 2x ===
+Q027: What is the minimum credit score required by FinBase for personal loans? (Operational case 27)
+A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3. [Reference Policy Section: Clause PL-REG-027].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0027.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [14, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q028', 'PL-REG-028', 'PL-VAL-0028', 'Q088', 'PL-REG-088', 'PL-VAL-0088'] | Merged: 2x ===
+Q028: What is the maximum personal loan amount available at FinBase? (Operational case 28)
+The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification. [Reference
+Policy Section: Clause PL-REG-028].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0028.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [14, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q029', 'PL-REG-029', 'PL-VAL-0029', 'Q089', 'PL-REG-089', 'PL-VAL-0089'] | Merged: 2x ===
+Q029: What are the available loan repayment tenures? (Operational case 29)
+FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3. [Reference Policy Section: Clause PL-REG-029].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0029.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [14, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q030', 'PL-REG-030', 'PL-VAL-0030', 'Q090', 'PL-REG-090', 'PL-VAL-0090'] | Merged: 2x ===
+Q030: What processing fee is charged on loan approval? (Operational case 30)
+Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).
+[Reference Policy Section: Clause PL-REG-030].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0030.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [14, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q031', 'PL-REG-031', 'PL-VAL-0031', 'Q091', 'PL-REG-091', 'PL-VAL-0091'] | Merged: 2x ===
+Q031: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 31)
+According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure
+charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-031].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0031.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [14, 24] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q032', 'PL-REG-032', 'PL-VAL-0032', 'Q092', 'PL-REG-092', 'PL-VAL-0092'] | Merged: 2x ===
+Q032: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 32)
+As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding
+principal plus 18% GST. [Reference Policy Section: Clause PL-REG-032].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0032.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [15, 25] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q033', 'PL-REG-033', 'PL-VAL-0033', 'Q093', 'PL-REG-093', 'PL-VAL-0093'] | Merged: 2x ===
+Q033: Can I close my personal loan within 3 months of getting it? (Operational case 33)
+No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of
+loan disbursal. [Reference Policy Section: Clause PL-REG-033].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0033.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [15, 25] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q034', 'PL-REG-034', 'PL-VAL-0034', 'Q094', 'PL-REG-094', 'PL-VAL-0094'] | Merged: 2x ===
+Q034: How much part-prepayment can I make without paying any fee? (Operational case 34)
+Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided
+you have paid at least 6 consecutive EMIs. [Reference Policy Section: Clause PL-REG-034].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0034.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [15, 25] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q035', 'PL-REG-035', 'PL-VAL-0035', 'Q095', 'PL-REG-095', 'PL-VAL-0095'] | Merged: 2x ===
+Q035: What happens if my monthly EMI bounces due to insufficient funds? (Operational case 35)
+Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI
+amount until paid. [Reference Policy Section: Clause PL-REG-035].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0035.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [15, 25] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q036', 'PL-REG-036', 'PL-VAL-0036', 'Q096', 'PL-REG-096', 'PL-VAL-0096'] | Merged: 2x ===
+Q036: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 36)
+Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in
+Section 2.2. [Reference Policy Section: Clause PL-REG-036].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0036.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [15, 25] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q037', 'PL-REG-037', 'PL-VAL-0037', 'Q097', 'PL-REG-097', 'PL-VAL-0097'] | Merged: 2x ===
+Q037: What is the minimum credit score required by FinBase for personal loans? (Operational case 37)
+A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3. [Reference Policy Section: Clause PL-REG-037].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0037.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [15, 25] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q038', 'PL-REG-038', 'PL-VAL-0038', 'Q098', 'PL-REG-098', 'PL-VAL-0098'] | Merged: 2x ===
+Q038: What is the maximum personal loan amount available at FinBase? (Operational case 38)
+The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification. [Reference
+Policy Section: Clause PL-REG-038].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0038.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [16, 26] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q039', 'PL-REG-039', 'PL-VAL-0039', 'Q099', 'PL-REG-099', 'PL-VAL-0099'] | Merged: 2x ===
+Q039: What are the available loan repayment tenures? (Operational case 39)
+FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3. [Reference Policy Section: Clause PL-REG-039].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0039.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [16, 26] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q040', 'PL-REG-040', 'PL-VAL-0040', 'Q100', 'PL-REG-100', 'PL-VAL-0100'] | Merged: 2x ===
+Q040: What processing fee is charged on loan approval? (Operational case 40)
+Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).
+[Reference Policy Section: Clause PL-REG-040].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0040.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [16] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q041', 'PL-REG-041', 'PL-VAL-0041'] | Merged: 1x ===
+Q041: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 41)
+According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure
+charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-041].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0041.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [16] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q042', 'PL-REG-042', 'PL-VAL-0042'] | Merged: 1x ===
+Q042: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 42)
+As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding
+principal plus 18% GST. [Reference Policy Section: Clause PL-REG-042].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0042.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [16] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q043', 'PL-REG-043', 'PL-VAL-0043'] | Merged: 1x ===
+Q043: Can I close my personal loan within 3 months of getting it? (Operational case 43)
+No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of
+loan disbursal. [Reference Policy Section: Clause PL-REG-043].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0043.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [16] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q044', 'PL-REG-044', 'PL-VAL-0044'] | Merged: 1x ===
+Q044: How much part-prepayment can I make without paying any fee? (Operational case 44)
+Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided
+you have paid at least 6 consecutive EMIs. [Reference Policy Section: Clause PL-REG-044].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0044.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [17] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q045', 'PL-REG-045', 'PL-VAL-0045'] | Merged: 1x ===
+Q045: What happens if my monthly EMI bounces due to insufficient funds? (Operational case 45)
+Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI
+amount until paid. [Reference Policy Section: Clause PL-REG-045].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0045.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [17] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q046', 'PL-REG-046', 'PL-VAL-0046'] | Merged: 1x ===
+Q046: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 46)
+Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in
+Section 2.2. [Reference Policy Section: Clause PL-REG-046].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0046.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [17] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q047', 'PL-REG-047', 'PL-VAL-0047'] | Merged: 1x ===
+Q047: What is the minimum credit score required by FinBase for personal loans? (Operational case 47)
+A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3. [Reference Policy Section: Clause PL-REG-047].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0047.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [17] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q048', 'PL-REG-048', 'PL-VAL-0048'] | Merged: 1x ===
+Q048: What is the maximum personal loan amount available at FinBase? (Operational case 48)
+The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification. [Reference
+Policy Section: Clause PL-REG-048].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0048.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [17] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q049', 'PL-REG-049', 'PL-VAL-0049'] | Merged: 1x ===
+Q049: What are the available loan repayment tenures? (Operational case 49)
+FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3. [Reference Policy Section: Clause PL-REG-049].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0049.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [17] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q050', 'PL-REG-050', 'PL-VAL-0050'] | Merged: 1x ===
+Q050: What processing fee is charged on loan approval? (Operational case 50)
+Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).
+[Reference Policy Section: Clause PL-REG-050].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0050.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [18] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q051', 'PL-REG-051', 'PL-VAL-0051'] | Merged: 1x ===
+Q051: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 51)
+According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure
+charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-051].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0051.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [18] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q052', 'PL-REG-052', 'PL-VAL-0052'] | Merged: 1x ===
+Q052: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 52)
+As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding
+principal plus 18% GST. [Reference Policy Section: Clause PL-REG-052].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0052.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [18] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q053', 'PL-REG-053', 'PL-VAL-0053'] | Merged: 1x ===
+Q053: Can I close my personal loan within 3 months of getting it? (Operational case 53)
+No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of
+loan disbursal. [Reference Policy Section: Clause PL-REG-053].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0053.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [18] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q054', 'PL-REG-054', 'PL-VAL-0054'] | Merged: 1x ===
+Q054: How much part-prepayment can I make without paying any fee? (Operational case 54)
+Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided
+you have paid at least 6 consecutive EMIs. [Reference Policy Section: Clause PL-REG-054].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0054.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [18] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q055', 'PL-REG-055', 'PL-VAL-0055'] | Merged: 1x ===
+Q055: What happens if my monthly EMI bounces due to insufficient funds? (Operational case 55)
+Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI
+amount until paid. [Reference Policy Section: Clause PL-REG-055].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0055.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [18, 19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q056', 'PL-REG-056', 'PL-VAL-0056'] | Merged: 1x ===
+Q056: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 56)
+Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in
+Section 2.2. [Reference Policy Section: Clause PL-REG-056].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0056.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q057', 'PL-REG-057', 'PL-VAL-0057'] | Merged: 1x ===
+Q057: What is the minimum credit score required by FinBase for personal loans? (Operational case 57)
+A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3. [Reference Policy Section: Clause PL-REG-057].
+• Applicability: All retail borrowers under loan tier code PL-02.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0057.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q058', 'PL-REG-058', 'PL-VAL-0058'] | Merged: 1x ===
+Q058: What is the maximum personal loan amount available at FinBase? (Operational case 58)
+The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification. [Reference
+Policy Section: Clause PL-REG-058].
+• Applicability: All retail borrowers under loan tier code PL-03.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0058.
+• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q059', 'PL-REG-059', 'PL-VAL-0059'] | Merged: 1x ===
+Q059: What are the available loan repayment tenures? (Operational case 59)
+FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3. [Reference Policy Section: Clause PL-REG-059].
+• Applicability: All retail borrowers under loan tier code PL-04.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0059.
+• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.
+
+=== sample_5.pdf | Pages: [19] | Sections: ['Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)'] | Clauses: ['Q060', 'PL-REG-060', 'PL-VAL-0060'] | Merged: 1x ===
+Q060: What processing fee is charged on loan approval? (Operational case 60)
+Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).
+[Reference Policy Section: Clause PL-REG-060].
+• Applicability: All retail borrowers under loan tier code PL-01.
+• Verification note: Checked automatically via core lending system rule PL-VAL-0060.
+• Exception criteria: Any deviation requires approval from Risk Level 1 Underwriting Manager.
+• Escalation SLA: 24 business hours for credit review.

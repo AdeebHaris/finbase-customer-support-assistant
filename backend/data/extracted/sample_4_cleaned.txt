@@ -1,0 +1,360 @@
+=== sample_4.pdf | Pages: [1] | Sections: ['Section 1: Account Features and Minimum Balance Terms'] | Clauses: [] | Merged: 1x ===
+Section 1: Account Features and Minimum Balance Terms
+• Zero Minimum Balance: The FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum
+Average Balance (MAB) requirement.
+• Zero Penalty: Customers face zero penalty fees or account maintenance charges for maintaining a low or zero balance.
+• Account Opening: Paperless digital onboarding via Aadhaar OTP and Video KYC in under 5 minutes.
+• Virtual Debit Card: Instant free virtual RuPay/Visa Platinum debit card issued upon account creation.
+
+=== sample_4.pdf | Pages: [1, 2] | Sections: ['Section 2: Tiered Savings Account Interest Rate Slabs'] | Clauses: [] | Merged: 1x ===
+Section 2: Tiered Savings Account Interest Rate Slabs
+FinBase calculates interest on daily end-of-day balances, credited quarterly to the account on March 31, June 30, September 30, and
+December 31:
+[TABLE]
+Daily Balance Slab | Annual Interest Rate (p.a.) | Calculation Basis
+Daily Balance Slab: Up to ₹1,00,000 | Annual Interest Rate (p.a.): 3.50% p.a. | Calculation Basis: Daily ledger closing balance
+Daily Balance Slab: Above ₹1,00,000 and up to ₹10,00,000 | Annual Interest Rate (p.a.): 6.00% p.a. | Calculation Basis: Incremental balance above ₹1L
+Daily Balance Slab: Above ₹10,00,000 | Annual Interest Rate (p.a.): 7.00% p.a. | Calculation Basis: Incremental balance above ₹10L
+[/TABLE]
+Interest is compounded on a quarterly basis and deposited directly into the savings account.
+
+=== sample_4.pdf | Pages: [2] | Sections: ['Section 3: Electronic Fund Transfer Limits & Charges'] | Clauses: [] | Merged: 1x ===
+Section 3: Electronic Fund Transfer Limits & Charges
+• UPI Transfers: 100% Free. Daily cumulative limit of ₹1,00,000 with a maximum of 20 outbound transactions per rolling 24-hour window.
+• IMPS (Immediate Payment Service): Free for all active account holders, up to ₹5,00,000 per calendar day.
+• NEFT & RTGS Transfers: Completely free with zero transaction fees and no upper limit for Full-KYC accounts.
+• ATM Cash Withdrawals:
+• FinBase Partner ATMs: 5 free cash withdrawals per calendar month.
+• Non-Partner ATMs: 3 free withdrawals per month in metro cities (5 in non-metro locations).
+• Subsequent ATM cash withdrawals beyond the free allowance incur a fee of ₹21 + 18% GST per transaction.
+
+=== sample_4.pdf | Pages: [2, 3, 4, 5, 6, 7, 8] | Sections: ['Section 4: Savings Account Telemetry & Operational Standards 4', 'Section 5: Savings Account Telemetry & Operational Standards 5', 'Section 6: Savings Account Telemetry & Operational Standards 6', 'Section 7: Savings Account Telemetry & Operational Standards 7', 'Section 8: Savings Account Telemetry & Operational Standards 8', 'Section 9: Savings Account Telemetry & Operational Standards 9', 'Section 10: Savings Account Telemetry & Operational Standards 10', 'Section 11: Savings Account Telemetry & Operational Standards 11', 'Section 12: Savings Account Telemetry & Operational Standards 12', 'Section 13: Savings Account Telemetry & Operational Standards 13', 'Section 14: Savings Account Telemetry & Operational Standards 14', 'Section 15: Savings Account Telemetry & Operational Standards 15', 'Section 16: Savings Account Telemetry & Operational Standards 16', 'Section 17: Savings Account Telemetry & Operational Standards 17', 'Section 19: Savings Account Telemetry & Operational Standards 19', 'Section 20: Savings Account Telemetry & Operational Standards 20'] | Clauses: ['FB-SAV-OPS-004', 'SAV-OPS-401', 'SAV-OPS-402', 'SAV-OPS-403', 'SAV-OPS-404', 'FB-SAV-OPS-005', 'SAV-OPS-501', 'SAV-OPS-502', 'SAV-OPS-503', 'SAV-OPS-504', 'FB-SAV-OPS-006', 'SAV-OPS-601', 'SAV-OPS-602', 'SAV-OPS-603', 'SAV-OPS-604', 'FB-SAV-OPS-007', 'SAV-OPS-701', 'SAV-OPS-702', 'SAV-OPS-703', 'SAV-OPS-704', 'FB-SAV-OPS-008', 'SAV-OPS-801', 'SAV-OPS-802', 'SAV-OPS-803', 'SAV-OPS-804', 'FB-SAV-OPS-009', 'SAV-OPS-901', 'SAV-OPS-902', 'SAV-OPS-903', 'SAV-OPS-904', 'FB-SAV-OPS-010', 'SAV-OPS-1001', 'SAV-OPS-1002', 'SAV-OPS-1003', 'SAV-OPS-1004', 'FB-SAV-OPS-011', 'SAV-OPS-1101', 'SAV-OPS-1102', 'SAV-OPS-1103', 'SAV-OPS-1104', 'FB-SAV-OPS-012', 'SAV-OPS-1201', 'SAV-OPS-1202', 'SAV-OPS-1203', 'SAV-OPS-1204', 'FB-SAV-OPS-013', 'SAV-OPS-1301', 'SAV-OPS-1302', 'SAV-OPS-1303', 'SAV-OPS-1304', 'FB-SAV-OPS-014', 'SAV-OPS-1401', 'SAV-OPS-1402', 'SAV-OPS-1403', 'SAV-OPS-1404', 'FB-SAV-OPS-015', 'SAV-OPS-1501', 'SAV-OPS-1502', 'SAV-OPS-1503', 'SAV-OPS-1504', 'FB-SAV-OPS-016', 'SAV-OPS-1601', 'SAV-OPS-1602', 'SAV-OPS-1603', 'SAV-OPS-1604', 'FB-SAV-OPS-017', 'SAV-OPS-1701', 'SAV-OPS-1702', 'SAV-OPS-1703', 'SAV-OPS-1704', 'FB-SAV-OPS-019', 'SAV-OPS-1901', 'SAV-OPS-1902', 'SAV-OPS-1903', 'SAV-OPS-1904', 'FB-SAV-OPS-020', 'SAV-OPS-2001', 'SAV-OPS-2002', 'SAV-OPS-2003', 'SAV-OPS-2004'] | Merged: 16x ===
+Section 4: Savings Account Telemetry & Operational Standards 4
+Standard FB-SAV-OPS-004 governs account maintenance, nominee registration, and interest withholding compliance.
+Every savings account is integrated with automated sweep-in facilities, biometric security bindings, and daily interest ledger calculations.
+• Rule 4.1: Auto-sweep facility threshold customization and liquid fund linkage.
+• Rule 4.2: Nomination updates and succession claim documentation protocols.
+• Rule 4.3: Foreign inward remittance reporting under FEMA regulations.
+• Rule 4.4: Direct Benefit Transfer (DBT) and Aadhaar seeding procedures.
+• Rule 4.5: Branchless doorstep banking requests for senior citizens and differently-abled customers.
+• Rule 4.6: Joint account holder mandate requirements and survivorship clauses.
+• Rule 4.7: Periodic e-statement generation and cryptographic hash validation.
+[TABLE]
+Standard Code | Service Type | Daily Limit | Monthly Cap | Fee Beyond Limit
+Standard Code: SAV-OPS-401 | Service Type: POS E-commerce | Daily Limit: ₹2,00,000 | Monthly Cap: No Cap | Fee Beyond Limit: Free
+Standard Code: SAV-OPS-402 | Service Type: International POS | Daily Limit: ₹1,00,000 | Monthly Cap: ₹5,00,000 | Fee Beyond Limit: 1.5% Forex Fee
+Standard Code: SAV-OPS-403 | Service Type: Contactless Tap | Daily Limit: ₹5,00,0 | Monthly Cap: ₹25,000 | Fee Beyond Limit: Free [Note: amount '₹5,00,0' appears malformed in source PDF and is unclear]
+Standard Code: SAV-OPS-404 | Service Type: Cash Deposit Partner | Daily Limit: ₹50,000 | Monthly Cap: ₹2,00,000 | Fee Beyond Limit: ₹50 per transaction
+[/TABLE]
+
+=== sample_4.pdf | Pages: [7, 8] | Sections: ['Section 18: Savings Account Telemetry & Operational Standards 18'] | Clauses: ['FB-SAV-OPS-018', 'SAV-OPS-1801', 'SAV-OPS-1802', 'SAV-OPS-1803', 'SAV-OPS-1804'] | Merged: 1x ===
+Section 18: Savings Account Telemetry & Operational Standards 18
+Standard FB-SAV-OPS-018 governs account maintenance, nominee registration, and interest withholding compliance.
+Every savings account is integrated with automated sweep-in facilities, biometric security bindings, and daily interest ledger calculations.
+• Rule 18.1: Auto-sweep facility threshold customization and liquid fund linkage.
+• Rule 18.2: Nomination updates and succession claim documentation protocols.
+• Rule 18.3: Foreign inward remittance reporting under FEMA regulations.
+• Rule 18.4: Direct Benefit Transfer (DBT) and Aadhaar seeding procedures.
+• Rule 18.5: Branchless doorstep banking requests for senior citizens and differently-abled customers.
+• Rule 18.6: Joint account holder mandate requirements and survivorship clauses.
+• Rule 18.7: Periodic e-statement generation and cryptographic hash validation.
+[TABLE]
+Standard Code | Service Type | Daily Limit | Monthly Cap | Fee Beyond Limit
+Standard Code: SAV-OPS-1801 | Service Type: POS E-commerce | Daily Limit: ₹2,00,000 | Monthly Cap: No Cap | Fee Beyond Limit: Free
+Standard Code: SAV-OPS-1802 | Service Type: International POS | Daily Limit: ₹1,00,000 | Monthly Cap: ₹5,00,000 | Fee Beyond Limit: 1.5% Forex Fee
+Standard Code: SAV-OPS-1803 | Service Type: Contactless Tap | Daily Limit: ₹5,00,0 | Monthly Cap: ₹25,000 | Fee Beyond Limit: Free [Note: amount '₹5,00,0' appears malformed in source PDF and is unclear]
+[/TABLE]
+[TABLE]
+Standard Code | Service Type | Daily Limit | Monthly Cap | Fee Beyond Limit
+Standard Code: SAV-OPS-1804 | Service Type: Cash Deposit Partner | Daily Limit: ₹50,000 | Monthly Cap: ₹2,00,000 | Fee Beyond Limit: ₹50 per transaction
+[/TABLE]
+
+=== sample_4.pdf | Pages: [8, 9] | Sections: ['Section 21: Master Schedule of Savings Account Charges'] | Clauses: [] | Merged: 1x ===
+Section 21: Master Schedule of Savings Account Charges
+[TABLE]
+Banking Service | Standard Charge | Notes
+Banking Service: Minimum Average Balance (MAB) Non-maintenance | Standard Charge: ₹0 (Zero) | Notes: No penalty forever
+Banking Service: Virtual Platinum Debit Card | Standard Charge: ₹0 (Free) | Notes: Generated instantly in-app
+Banking Service: Physical Debit Card Issuance | Standard Charge: ₹199 + GST | Notes: One-time courier & personalization
+Banking Service: Physical Debit Card Annual Fee | Standard Charge: ₹199 + GST | Notes: Billed on card anniversary
+Banking Service: Free ATM Withdrawals (Partner) | Standard Charge: 5 per month | Notes: Free of cost
+Banking Service: Subsequent ATM Withdrawals | Standard Charge: ₹21 + GST | Notes: Per successful financial transaction
+Banking Service: ATM Balance Inquiry beyond free quota | Standard Charge: ₹10 + GST | Notes: Non-financial transaction
+[/TABLE]
+[TABLE]
+Banking Service | Standard Charge | Notes
+Banking Service: UPI & IMPS Outward Transfers | Standard Charge: ₹0 (Free) | Notes: No platform fee
+Banking Service: NEFT & RTGS Transfers | Standard Charge: ₹0 (Free) | Notes: Digital channels
+Banking Service: Account Closure Fee (within 14 days) | Standard Charge: ₹0 (Free) | Notes: Cooling-off period
+Banking Service: Account Closure Fee (15 days to 12 months) | Standard Charge: ₹0 (Free) | Notes: Zero closure charges
+[/TABLE]
+
+=== sample_4.pdf | Pages: [9] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: [] | Merged: 1x ===
+Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)
+
+=== sample_4.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q001', 'SAV-RULE-001', 'SAV-AUD-0001', 'Q031', 'SAV-RULE-031', 'SAV-AUD-0031', 'Q061', 'SAV-RULE-061', 'SAV-AUD-0061', 'Q091', 'SAV-RULE-091', 'SAV-AUD-0091'] | Merged: 4x ===
+Q001: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 1)
+Under Section 1, the account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for
+maintaining a zero balance. [Reference Savings Account Manual Section: Clause SAV-RULE-001].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0001.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q002', 'SAV-RULE-002', 'SAV-AUD-0002', 'Q032', 'SAV-RULE-032', 'SAV-AUD-0032', 'Q062', 'SAV-RULE-062', 'SAV-AUD-0062', 'Q092', 'SAV-RULE-092', 'SAV-AUD-0092'] | Merged: 4x ===
+Q002: What interest rate do I get if my account balance is ₹5,00,000? (Operational inquiry 2)
+Under Section 2, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on daily
+closing balance. [Reference Savings Account Manual Section: Clause SAV-RULE-002].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0002.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q003', 'SAV-RULE-003', 'SAV-AUD-0003', 'Q033', 'SAV-RULE-033', 'SAV-AUD-0033', 'Q063', 'SAV-RULE-063', 'SAV-AUD-0063', 'Q093', 'SAV-RULE-093', 'SAV-AUD-0093'] | Merged: 4x ===
+Q003: What is the maximum interest rate offered on savings accounts? (Operational inquiry 3)
+Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs. [Reference Savings
+Account Manual Section: Clause SAV-RULE-003].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0003.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q004', 'SAV-RULE-004', 'SAV-AUD-0004', 'Q034', 'SAV-RULE-034', 'SAV-AUD-0034', 'Q064', 'SAV-RULE-064', 'SAV-AUD-0064', 'Q094', 'SAV-RULE-094', 'SAV-AUD-0094'] | Merged: 4x ===
+Q004: How many free ATM withdrawals are available each month? (Operational inquiry 4)
+Under Section 3, customers receive 5 free cash withdrawals per month at partner ATMs (3 free per month at other metro ATMs). Subsequent
+withdrawals cost ₹21 + GST. [Reference Savings Account Manual Section: Clause SAV-RULE-004].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0004.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [9, 14, 15, 19, 20, 24, 25] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q005', 'SAV-RULE-005', 'SAV-AUD-0005', 'Q035', 'SAV-RULE-035', 'SAV-AUD-0035', 'Q065', 'SAV-RULE-065', 'SAV-AUD-0065', 'Q095', 'SAV-RULE-095', 'SAV-AUD-0095'] | Merged: 4x ===
+Q005: Are IMPS or NEFT fund transfers chargeable? (Operational inquiry 5)
+No. Under Section 3, all digital IMPS, NEFT, and RTGS outward transfers are 100% free with zero transaction fees. [Reference Savings
+Account Manual Section: Clause SAV-RULE-005].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0005.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [10, 15, 20, 25] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q006', 'SAV-RULE-006', 'SAV-AUD-0006', 'Q036', 'SAV-RULE-036', 'SAV-AUD-0036', 'Q066', 'SAV-RULE-066', 'SAV-AUD-0066', 'Q096', 'SAV-RULE-096', 'SAV-AUD-0096'] | Merged: 4x ===
+Q006: What is the daily transaction limit for UPI payments? (Operational inquiry 6)
+Under Section 3, the standard daily UPI transaction limit is ₹1,00,000 or a maximum of 20 outbound transactions per rolling 24-hour window.
+[Reference Savings Account Manual Section: Clause SAV-RULE-006].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0006.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [10, 15, 20, 25] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q007', 'SAV-RULE-007', 'SAV-AUD-0007', 'Q037', 'SAV-RULE-037', 'SAV-AUD-0037', 'Q067', 'SAV-RULE-067', 'SAV-AUD-0067', 'Q097', 'SAV-RULE-097', 'SAV-AUD-0097'] | Merged: 4x ===
+Q007: When is savings account interest credited? (Operational inquiry 7)
+Under Section 2, interest is credited quarterly into the account on March 31, June 30, September 30, and December 31. [Reference Savings
+Account Manual Section: Clause SAV-RULE-007].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0007.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [10, 15, 20, 25] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q008', 'SAV-RULE-008', 'SAV-AUD-0008', 'Q038', 'SAV-RULE-038', 'SAV-AUD-0038', 'Q068', 'SAV-RULE-068', 'SAV-AUD-0068', 'Q098', 'SAV-RULE-098', 'SAV-AUD-0098'] | Merged: 4x ===
+Q008: What is the cost of the virtual debit card? (Operational inquiry 8)
+The virtual debit card is 100% free and generated instantly in the FinBase app upon account creation. [Reference Savings Account Manual
+Section: Clause SAV-RULE-008].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0008.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [10, 15, 20, 25] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q009', 'SAV-RULE-009', 'SAV-AUD-0009', 'Q039', 'SAV-RULE-039', 'SAV-AUD-0039', 'Q069', 'SAV-RULE-069', 'SAV-AUD-0069', 'Q099', 'SAV-RULE-099', 'SAV-AUD-0099'] | Merged: 4x ===
+Q009: Can I request a physical debit card? (Operational inquiry 9)
+Yes, a physical debit card can be ordered via the app for a one-time issuance fee of ₹199 + GST. [Reference Savings Account Manual
+Section: Clause SAV-RULE-009].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0009.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [10, 15, 20, 25] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q010', 'SAV-RULE-010', 'SAV-AUD-0010', 'Q040', 'SAV-RULE-040', 'SAV-AUD-0040', 'Q070', 'SAV-RULE-070', 'SAV-AUD-0070', 'Q100', 'SAV-RULE-100', 'SAV-AUD-0100'] | Merged: 4x ===
+Q010: Is there any fee for closing my savings account? (Operational inquiry 10)
+No, FinBase does not levy any account closure fee at any time. [Reference Savings Account Manual Section: Clause SAV-RULE-010].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0010.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [10, 15, 16, 20, 21] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q011', 'SAV-RULE-011', 'SAV-AUD-0011', 'Q041', 'SAV-RULE-041', 'SAV-AUD-0041', 'Q071', 'SAV-RULE-071', 'SAV-AUD-0071'] | Merged: 3x ===
+Q011: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 11)
+Under Section 1, the account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for
+maintaining a zero balance. [Reference Savings Account Manual Section: Clause SAV-RULE-011].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0011.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q012', 'SAV-RULE-012', 'SAV-AUD-0012', 'Q042', 'SAV-RULE-042', 'SAV-AUD-0042', 'Q072', 'SAV-RULE-072', 'SAV-AUD-0072'] | Merged: 3x ===
+Q012: What interest rate do I get if my account balance is ₹5,00,000? (Operational inquiry 12)
+Under Section 2, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on daily
+closing balance. [Reference Savings Account Manual Section: Clause SAV-RULE-012].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0012.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q013', 'SAV-RULE-013', 'SAV-AUD-0013', 'Q043', 'SAV-RULE-043', 'SAV-AUD-0043', 'Q073', 'SAV-RULE-073', 'SAV-AUD-0073'] | Merged: 3x ===
+Q013: What is the maximum interest rate offered on savings accounts? (Operational inquiry 13)
+Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs. [Reference Savings
+Account Manual Section: Clause SAV-RULE-013].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0013.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q014', 'SAV-RULE-014', 'SAV-AUD-0014', 'Q044', 'SAV-RULE-044', 'SAV-AUD-0044', 'Q074', 'SAV-RULE-074', 'SAV-AUD-0074'] | Merged: 3x ===
+Q014: How many free ATM withdrawals are available each month? (Operational inquiry 14)
+Under Section 3, customers receive 5 free cash withdrawals per month at partner ATMs (3 free per month at other metro ATMs). Subsequent
+withdrawals cost ₹21 + GST. [Reference Savings Account Manual Section: Clause SAV-RULE-014].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0014.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q015', 'SAV-RULE-015', 'SAV-AUD-0015', 'Q045', 'SAV-RULE-045', 'SAV-AUD-0045', 'Q075', 'SAV-RULE-075', 'SAV-AUD-0075'] | Merged: 3x ===
+Q015: Are IMPS or NEFT fund transfers chargeable? (Operational inquiry 15)
+No. Under Section 3, all digital IMPS, NEFT, and RTGS outward transfers are 100% free with zero transaction fees. [Reference Savings
+Account Manual Section: Clause SAV-RULE-015].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0015.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q016', 'SAV-RULE-016', 'SAV-AUD-0016', 'Q046', 'SAV-RULE-046', 'SAV-AUD-0046', 'Q076', 'SAV-RULE-076', 'SAV-AUD-0076'] | Merged: 3x ===
+Q016: What is the daily transaction limit for UPI payments? (Operational inquiry 16)
+Under Section 3, the standard daily UPI transaction limit is ₹1,00,000 or a maximum of 20 outbound transactions per rolling 24-hour window.
+[Reference Savings Account Manual Section: Clause SAV-RULE-016].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0016.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [11, 12, 16, 17, 21, 22] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q017', 'SAV-RULE-017', 'SAV-AUD-0017', 'Q047', 'SAV-RULE-047', 'SAV-AUD-0047', 'Q077', 'SAV-RULE-077', 'SAV-AUD-0077'] | Merged: 3x ===
+Q017: When is savings account interest credited? (Operational inquiry 17)
+Under Section 2, interest is credited quarterly into the account on March 31, June 30, September 30, and December 31. [Reference Savings
+Account Manual Section: Clause SAV-RULE-017].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0017.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q018', 'SAV-RULE-018', 'SAV-AUD-0018', 'Q048', 'SAV-RULE-048', 'SAV-AUD-0048', 'Q078', 'SAV-RULE-078', 'SAV-AUD-0078'] | Merged: 3x ===
+Q018: What is the cost of the virtual debit card? (Operational inquiry 18)
+The virtual debit card is 100% free and generated instantly in the FinBase app upon account creation. [Reference Savings Account Manual
+Section: Clause SAV-RULE-018].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0018.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q019', 'SAV-RULE-019', 'SAV-AUD-0019', 'Q049', 'SAV-RULE-049', 'SAV-AUD-0049', 'Q079', 'SAV-RULE-079', 'SAV-AUD-0079'] | Merged: 3x ===
+Q019: Can I request a physical debit card? (Operational inquiry 19)
+Yes, a physical debit card can be ordered via the app for a one-time issuance fee of ₹199 + GST. [Reference Savings Account Manual
+Section: Clause SAV-RULE-019].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0019.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q020', 'SAV-RULE-020', 'SAV-AUD-0020', 'Q050', 'SAV-RULE-050', 'SAV-AUD-0050', 'Q080', 'SAV-RULE-080', 'SAV-AUD-0080'] | Merged: 3x ===
+Q020: Is there any fee for closing my savings account? (Operational inquiry 20)
+No, FinBase does not levy any account closure fee at any time. [Reference Savings Account Manual Section: Clause SAV-RULE-020].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0020.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q021', 'SAV-RULE-021', 'SAV-AUD-0021', 'Q051', 'SAV-RULE-051', 'SAV-AUD-0051', 'Q081', 'SAV-RULE-081', 'SAV-AUD-0081'] | Merged: 3x ===
+Q021: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 21)
+Under Section 1, the account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for
+maintaining a zero balance. [Reference Savings Account Manual Section: Clause SAV-RULE-021].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0021.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q022', 'SAV-RULE-022', 'SAV-AUD-0022', 'Q052', 'SAV-RULE-052', 'SAV-AUD-0052', 'Q082', 'SAV-RULE-082', 'SAV-AUD-0082'] | Merged: 3x ===
+Q022: What interest rate do I get if my account balance is ₹5,00,000? (Operational inquiry 22)
+Under Section 2, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on daily
+closing balance. [Reference Savings Account Manual Section: Clause SAV-RULE-022].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0022.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [12, 13, 17, 18, 22, 23] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q023', 'SAV-RULE-023', 'SAV-AUD-0023', 'Q053', 'SAV-RULE-053', 'SAV-AUD-0053', 'Q083', 'SAV-RULE-083', 'SAV-AUD-0083'] | Merged: 3x ===
+Q023: What is the maximum interest rate offered on savings accounts? (Operational inquiry 23)
+Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs. [Reference Savings
+Account Manual Section: Clause SAV-RULE-023].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0023.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q024', 'SAV-RULE-024', 'SAV-AUD-0024', 'Q054', 'SAV-RULE-054', 'SAV-AUD-0054', 'Q084', 'SAV-RULE-084', 'SAV-AUD-0084'] | Merged: 3x ===
+Q024: How many free ATM withdrawals are available each month? (Operational inquiry 24)
+Under Section 3, customers receive 5 free cash withdrawals per month at partner ATMs (3 free per month at other metro ATMs). Subsequent
+withdrawals cost ₹21 + GST. [Reference Savings Account Manual Section: Clause SAV-RULE-024].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0024.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q025', 'SAV-RULE-025', 'SAV-AUD-0025', 'Q055', 'SAV-RULE-055', 'SAV-AUD-0055', 'Q085', 'SAV-RULE-085', 'SAV-AUD-0085'] | Merged: 3x ===
+Q025: Are IMPS or NEFT fund transfers chargeable? (Operational inquiry 25)
+No. Under Section 3, all digital IMPS, NEFT, and RTGS outward transfers are 100% free with zero transaction fees. [Reference Savings
+Account Manual Section: Clause SAV-RULE-025].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0025.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q026', 'SAV-RULE-026', 'SAV-AUD-0026', 'Q056', 'SAV-RULE-056', 'SAV-AUD-0056', 'Q086', 'SAV-RULE-086', 'SAV-AUD-0086'] | Merged: 3x ===
+Q026: What is the daily transaction limit for UPI payments? (Operational inquiry 26)
+Under Section 3, the standard daily UPI transaction limit is ₹1,00,000 or a maximum of 20 outbound transactions per rolling 24-hour window.
+[Reference Savings Account Manual Section: Clause SAV-RULE-026].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0026.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q027', 'SAV-RULE-027', 'SAV-AUD-0027', 'Q057', 'SAV-RULE-057', 'SAV-AUD-0057', 'Q087', 'SAV-RULE-087', 'SAV-AUD-0087'] | Merged: 3x ===
+Q027: When is savings account interest credited? (Operational inquiry 27)
+Under Section 2, interest is credited quarterly into the account on March 31, June 30, September 30, and December 31. [Reference Savings
+Account Manual Section: Clause SAV-RULE-027].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0027.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q028', 'SAV-RULE-028', 'SAV-AUD-0028', 'Q058', 'SAV-RULE-058', 'SAV-AUD-0058', 'Q088', 'SAV-RULE-088', 'SAV-AUD-0088'] | Merged: 3x ===
+Q028: What is the cost of the virtual debit card? (Operational inquiry 28)
+The virtual debit card is 100% free and generated instantly in the FinBase app upon account creation. [Reference Savings Account Manual
+Section: Clause SAV-RULE-028].
+• Account Classification: Retail savings tier SAV-CAT-02.
+• Verification engine: Real-time ledger audit module SAV-AUD-0028.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [13, 14, 18, 19, 23, 24] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q029', 'SAV-RULE-029', 'SAV-AUD-0029', 'Q059', 'SAV-RULE-059', 'SAV-AUD-0059', 'Q089', 'SAV-RULE-089', 'SAV-AUD-0089'] | Merged: 3x ===
+Q029: Can I request a physical debit card? (Operational inquiry 29)
+Yes, a physical debit card can be ordered via the app for a one-time issuance fee of ₹199 + GST. [Reference Savings Account Manual
+Section: Clause SAV-RULE-029].
+• Account Classification: Retail savings tier SAV-CAT-03.
+• Verification engine: Real-time ledger audit module SAV-AUD-0029.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.
+
+=== sample_4.pdf | Pages: [14, 19, 24] | Sections: ['Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)'] | Clauses: ['Q030', 'SAV-RULE-030', 'SAV-AUD-0030', 'Q060', 'SAV-RULE-060', 'SAV-AUD-0060', 'Q090', 'SAV-RULE-090', 'SAV-AUD-0090'] | Merged: 3x ===
+Q030: Is there any fee for closing my savings account? (Operational inquiry 30)
+No, FinBase does not levy any account closure fee at any time. [Reference Savings Account Manual Section: Clause SAV-RULE-030].
+• Account Classification: Retail savings tier SAV-CAT-01.
+• Verification engine: Real-time ledger audit module SAV-AUD-0030.
+• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.
+• Support resolution SLA: Immediate resolution via automated banking chatbot.

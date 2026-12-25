@@ -1,0 +1,312 @@
+=== sample_3.pdf | Pages: [1, 2] | Sections: ['Section 1: Introduction and Card Tiers Overview'] | Clauses: [] | Merged: 1x ===
+Section 1: Introduction and Card Tiers Overview
+FinBase issues credit cards on the Visa and RuPay payment networks. This handbook outlines the contractual terms, charges, credit limits,
+grace periods, and reward structures governing all card variants.
+1.1 FinBase Neo Credit Card (Lifetime Free)
+• Joining & Renewal Fee: Lifetime Free (Zero joining fee, Zero annual fee forever).
+• Rewards & Cashback: Flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions.
+• Exclusions: Fuel purchases, wallet reload transactions, cash withdrawals, and government utility payments do not earn cashback.
+• Airport Lounge Access: No complimentary airport lounge access is included on the Neo tier.
+• Foreign Currency Markup: 3.50% on all cross-border and foreign currency transactions.
+1.2 FinBase Luxe Credit Card (Lifestyle & Travel)
+• Joining & Annual Fee: ₹999 + 18% GST.
+• Annual Fee Waiver: The annual fee for subsequent years is 100% waived if the total annual card spend exceeds ₹1,20,000 in the
+preceding membership year.
+• Rewards: 2.0% cashback on online e-commerce transactions, 1.0% cashback on in-store offline POS swipes.
+• Airport Lounge Access: 4 complimentary domestic airport lounge visits per calendar year (strictly capped at 1 visit per calendar
+quarter).
+• Foreign Currency Markup Fee: Reduced markup of 1.50% on all international and foreign currency payments (industry standard is
+3.50%).
+1.3 FinBase Metal Credit Card (Ultra-Premium)
+• Joining & Annual Fee: ₹4,999 + 18% GST.
+• Annual Fee Waiver: Waived upon crossing ₹5,00,000 in annual retail spending.
+• Rewards: 3.5% reward points on flights, hotels, fine dining, and international transactions; 1.5% on other retail categories.
+• Lounge Privileges: Unlimited complimentary domestic airport lounge access for primary cardholder, plus 4 complimentary international
+lounge visits per calendar year via Priority Pass.
+• Foreign Currency Markup Fee: Industry-leading 1.00% markup on international transactions.
+• Concierge: 24/7 global lifestyle and travel concierge desk.
+
+=== sample_3.pdf | Pages: [2] | Sections: ['Section 2: Credit Limit Assignment and Enhancement'] | Clauses: [] | Merged: 1x ===
+Section 2: Credit Limit Assignment and Enhancement
+• Initial credit limits are determined based on bureau score, verifiable income, and existing credit lines.
+• Automated Limit Enhancement: Evaluated every 6 months for accounts demonstrating 100% on-time minimum payment track record
+and credit utilization maintained below 40%.
+• Temporary Limit Enhancements: Available for festive or medical emergencies through in-app approval for up to 30 days.
+
+=== sample_3.pdf | Pages: [2] | Sections: ['Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)'] | Clauses: [] | Merged: 1x ===
+Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)
+3.1 Interest-Free Grace Period
+Cardholders enjoy an interest-free credit grace period ranging between 45 to 50 days, depending on transaction date.
+The grace period is applicable ONLY if the Total Amount Due from the previous billing cycle was settled in full by the due date.
+3.2 Minimum Amount Due (MAD) Calculation
+• MAD is calculated as 5% of the total outstanding balance, or ₹250 (whichever is higher), plus all applicable taxes, EMI installments, and
+overdue amounts from prior cycles.
+• Paying only the Minimum Amount Due keeps the account in good standing with credit bureaus but attracts finance charges on the
+remaining unpaid balance.
+3.3 Finance Charges and Annual Percentage Rate (APR)
+• Unpaid statement balances attract interest at 3.49% per month (effective 41.88% per annum), calculated from transaction date until full
+realization.
+• Cash advances from ATMs do not enjoy any grace period; interest accrues from the timestamp of cash withdrawal at 3.49% per month.
+
+=== sample_3.pdf | Pages: [2, 3, 4, 5, 6, 7, 8, 9] | Sections: ['Section 4: Credit Card Processing Rules & Security Standards 4', 'Section 5: Credit Card Processing Rules & Security Standards 5', 'Section 7: Credit Card Processing Rules & Security Standards 7', 'Section 8: Credit Card Processing Rules & Security Standards 8', 'Section 9: Credit Card Processing Rules & Security Standards 9', 'Section 10: Credit Card Processing Rules & Security Standards 10', 'Section 12: Credit Card Processing Rules & Security Standards 12', 'Section 13: Credit Card Processing Rules & Security Standards 13', 'Section 14: Credit Card Processing Rules & Security Standards 14', 'Section 15: Credit Card Processing Rules & Security Standards 15', 'Section 16: Credit Card Processing Rules & Security Standards 16', 'Section 17: Credit Card Processing Rules & Security Standards 17', 'Section 18: Credit Card Processing Rules & Security Standards 18', 'Section 19: Credit Card Processing Rules & Security Standards 19', 'Section 20: Credit Card Processing Rules & Security Standards 20'] | Clauses: ['FB-CCO-004', 'CC-SEC-401', 'CC-SEC-402', 'CC-SEC-403', 'CC-SEC-404', 'FB-CCO-005', 'CC-SEC-501', 'CC-SEC-502', 'CC-SEC-503', 'CC-SEC-504', 'FB-CCO-007', 'CC-SEC-701', 'CC-SEC-702', 'CC-SEC-703', 'CC-SEC-704', 'FB-CCO-008', 'CC-SEC-801', 'CC-SEC-802', 'CC-SEC-803', 'CC-SEC-804', 'FB-CCO-009', 'CC-SEC-901', 'CC-SEC-902', 'CC-SEC-903', 'CC-SEC-904', 'FB-CCO-010', 'CC-SEC-1001', 'CC-SEC-1002', 'CC-SEC-1003', 'CC-SEC-1004', 'FB-CCO-012', 'CC-SEC-1201', 'CC-SEC-1202', 'CC-SEC-1203', 'CC-SEC-1204', 'FB-CCO-013', 'CC-SEC-1301', 'CC-SEC-1302', 'CC-SEC-1303', 'CC-SEC-1304', 'FB-CCO-014', 'CC-SEC-1401', 'CC-SEC-1402', 'CC-SEC-1403', 'CC-SEC-1404', 'FB-CCO-015', 'CC-SEC-1501', 'CC-SEC-1502', 'CC-SEC-1503', 'CC-SEC-1504', 'FB-CCO-016', 'CC-SEC-1601', 'CC-SEC-1602', 'CC-SEC-1603', 'CC-SEC-1604', 'FB-CCO-017', 'CC-SEC-1701', 'CC-SEC-1702', 'CC-SEC-1703', 'CC-SEC-1704', 'FB-CCO-018', 'CC-SEC-1801', 'CC-SEC-1802', 'CC-SEC-1803', 'CC-SEC-1804', 'FB-CCO-019', 'CC-SEC-1901', 'CC-SEC-1902', 'CC-SEC-1903', 'CC-SEC-1904', 'FB-CCO-020', 'CC-SEC-2001', 'CC-SEC-2002', 'CC-SEC-2003', 'CC-SEC-2004'] | Merged: 15x ===
+Section 4: Credit Card Processing Rules & Security Standards 4
+FinBase Credit Card Operations Standard FB-CCO-004 outlines tokenization, fraud scoring, and chargeback protocols.
+Every transaction is analyzed in real-time by the neural risk engine for geographic anomalies, velocity bursts, and merchant category risks.
+• Rule 4.1: Contactless tap-to-pay transaction limits without PIN capped at ₹5,000 per transaction.
+• Rule 4.2: Mandatory dynamic CVV generation for online merchant tokenization.
+• Rule 4.3: Dynamic currency conversion (DCC) warnings and merchant markup transparency.
+• Rule 4.4: Fraud alert telemetry and automatic risk step-up authentication.
+• Rule 4.5: Merchant dispute filing workflows under Visa and RuPay chargeback rules.
+• Rule 4.6: Virtual add-on card issuance limits for family members.
+• Rule 4.7: EMI conversion interest rates starting from 14% p.a. for transactions above ₹2,500.
+[TABLE]
+Rule ID | Category | Parameter Check | Standard Limit | Risk Action
+Rule ID: CC-SEC-401 | Category: Velocity | Parameter Check: Max transactions per hour | Standard Limit: 5 swipes | Risk Action: SMS Verification Step-up
+Rule ID: CC-SEC-402 | Category: High Value | Parameter Check: Single transaction size | Standard Limit: > ₹1,00,000 | Risk Action: App Biometric Push Prompt
+Rule ID: CC-SEC-403 | Category: Cross Border | Parameter Check: International online attempt | Standard Limit: Active toggle | Risk Action: Auto-decline if disabled
+Rule ID: CC-SEC-404 | Category: ATM Cash | Parameter Check: Daily cash withdrawal cap | Standard Limit: ₹25,000 | Risk Action: PIN block after 3 invalid attempts
+[/TABLE]
+
+=== sample_3.pdf | Pages: [3, 4] | Sections: ['Section 6: Credit Card Processing Rules & Security Standards 6'] | Clauses: ['FB-CCO-006', 'CC-SEC-601', 'CC-SEC-602', 'CC-SEC-603', 'CC-SEC-604'] | Merged: 1x ===
+Section 6: Credit Card Processing Rules & Security Standards 6
+FinBase Credit Card Operations Standard FB-CCO-006 outlines tokenization, fraud scoring, and chargeback protocols.
+Every transaction is analyzed in real-time by the neural risk engine for geographic anomalies, velocity bursts, and merchant category risks.
+• Rule 6.1: Contactless tap-to-pay transaction limits without PIN capped at ₹5,000 per transaction.
+• Rule 6.2: Mandatory dynamic CVV generation for online merchant tokenization.
+• Rule 6.3: Dynamic currency conversion (DCC) warnings and merchant markup transparency.
+• Rule 6.4: Fraud alert telemetry and automatic risk step-up authentication.
+• Rule 6.5: Merchant dispute filing workflows under Visa and RuPay chargeback rules.
+• Rule 6.6: Virtual add-on card issuance limits for family members.
+• Rule 6.7: EMI conversion interest rates starting from 14% p.a. for transactions above ₹2,500.
+[TABLE]
+Rule ID | Category | Parameter Check | Standard Limit | Risk Action
+Rule ID: CC-SEC-601 | Category: Velocity | Parameter Check: Max transactions per hour | Standard Limit: 5 swipes | Risk Action: SMS Verification Step-up
+Rule ID: CC-SEC-602 | Category: High Value | Parameter Check: Single transaction size | Standard Limit: > ₹1,00,000 | Risk Action: App Biometric Push Prompt
+[/TABLE]
+[TABLE]
+Rule ID | Category | Parameter Check | Standard Limit | Risk Action
+Rule ID: CC-SEC-603 | Category: Cross Border | Parameter Check: International online attempt | Standard Limit: Active toggle | Risk Action: Auto-decline if disabled
+Rule ID: CC-SEC-604 | Category: ATM Cash | Parameter Check: Daily cash withdrawal cap | Standard Limit: ₹25,000 | Risk Action: PIN block after 3 invalid attempts
+[/TABLE]
+
+=== sample_3.pdf | Pages: [5, 6] | Sections: ['Section 11: Credit Card Processing Rules & Security Standards 11'] | Clauses: ['FB-CCO-011', 'CC-SEC-1101', 'CC-SEC-1102', 'CC-SEC-1103', 'CC-SEC-1104'] | Merged: 1x ===
+Section 11: Credit Card Processing Rules & Security Standards 11
+FinBase Credit Card Operations Standard FB-CCO-011 outlines tokenization, fraud scoring, and chargeback protocols.
+Every transaction is analyzed in real-time by the neural risk engine for geographic anomalies, velocity bursts, and merchant category risks.
+• Rule 11.1: Contactless tap-to-pay transaction limits without PIN capped at ₹5,000 per transaction.
+• Rule 11.2: Mandatory dynamic CVV generation for online merchant tokenization.
+• Rule 11.3: Dynamic currency conversion (DCC) warnings and merchant markup transparency.
+• Rule 11.4: Fraud alert telemetry and automatic risk step-up authentication.
+• Rule 11.5: Merchant dispute filing workflows under Visa and RuPay chargeback rules.
+• Rule 11.6: Virtual add-on card issuance limits for family members.
+• Rule 11.7: EMI conversion interest rates starting from 14% p.a. for transactions above ₹2,500.
+[TABLE]
+Rule ID | Category | Parameter Check | Standard Limit | Risk Action
+Rule ID: CC-SEC-1101 | Category: Velocity | Parameter Check: Max transactions per hour | Standard Limit: 5 swipes | Risk Action: SMS Verification Step-up
+Rule ID: CC-SEC-1102 | Category: High Value | Parameter Check: Single transaction size | Standard Limit: > ₹1,00,000 | Risk Action: App Biometric Push Prompt
+Rule ID: CC-SEC-1103 | Category: Cross Border | Parameter Check: International online attempt | Standard Limit: Active toggle | Risk Action: Auto-decline if disabled
+[/TABLE]
+[TABLE]
+Rule ID | Category | Parameter Check | Standard Limit | Risk Action
+Rule ID: CC-SEC-1104 | Category: ATM Cash | Parameter Check: Daily cash withdrawal cap | Standard Limit: ₹25,000 | Risk Action: PIN block after 3 invalid attempts
+[/TABLE]
+
+=== sample_3.pdf | Pages: [9] | Sections: ['Section 21: Master Schedule of Credit Card Fees and Penalties'] | Clauses: [] | Merged: 1x ===
+Section 21: Master Schedule of Credit Card Fees and Penalties
+[TABLE]
+Fee Item | FinBase Neo | FinBase Luxe | FinBase Metal
+Fee Item: Annual Membership Fee | FinBase Neo: ₹0 (Lifetime Free) | FinBase Luxe: ₹999 + GST (Waived at ₹1.2L spend) | FinBase Metal: ₹4,999 + GST (Waived at ₹5L spend)
+Fee Item: Monthly Finance Charge (APR) | FinBase Neo: 3.49% per month (41.88% p.a.) | FinBase Luxe: 3.49% per month (41.88% p.a.) | FinBase Metal: 3.49% per month (41.88% p.a.)
+Fee Item: Foreign Currency Markup Fee | FinBase Neo: 3.50% + GST | FinBase Luxe: 1.50% + GST | FinBase Metal: 1.00% + GST
+Fee Item: Cash Advance Transaction Fee | FinBase Neo: 2.5% of amount (Min ₹300) | FinBase Luxe: 2.5% of amount (Min ₹300) | FinBase Metal: 2.5% of amount (Min ₹300)
+Fee Item: Late Payment Fee (< ₹500 balance) | FinBase Neo: ₹0 | FinBase Luxe: ₹0 | FinBase Metal: ₹0
+Fee Item: Late Payment Fee (₹501 - ₹5,000) | FinBase Neo: ₹400 + GST | FinBase Luxe: ₹400 + GST | FinBase Metal: ₹400 + GST
+Fee Item: Late Payment Fee (₹5,001 - ₹10,000) | FinBase Neo: ₹750 + GST | FinBase Luxe: ₹750 + GST | FinBase Metal: ₹750 + GST
+Fee Item: Late Payment Fee (> ₹10,000) | FinBase Neo: ₹1,000 + GST | FinBase Luxe: ₹1,000 + GST | FinBase Metal: ₹1,000 + GST
+Fee Item: Over-limit Fee | FinBase Neo: 2.5% of over-limit (Min ₹500) | FinBase Luxe: 2.5% of over-limit (Min ₹500) | FinBase Metal: 2.5% of over-limit (Min ₹500)
+Fee Item: Card Replacement Fee | FinBase Neo: ₹199 + GST | FinBase Luxe: ₹199 + GST | FinBase Metal: ₹999 + GST (Metal card replacement)
+[/TABLE]
+
+=== sample_3.pdf | Pages: [9] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: [] | Merged: 1x ===
+Section 23: Cardholder FAQ Directory (Items 1 - 100)
+
+=== sample_3.pdf | Pages: [9, 10, 11, 13, 15, 16, 18, 20, 21, 23, 25] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q001', 'CC-RULE-001', 'CC-BILL-0001', 'Q011', 'CC-RULE-011', 'CC-BILL-0011', 'Q021', 'CC-RULE-021', 'CC-BILL-0021', 'Q031', 'CC-RULE-031', 'CC-BILL-0031', 'Q041', 'CC-RULE-041', 'CC-BILL-0041', 'Q051', 'CC-RULE-051', 'CC-BILL-0051', 'Q061', 'CC-RULE-061', 'CC-BILL-0061', 'Q071', 'CC-RULE-071', 'CC-BILL-0071', 'Q081', 'CC-RULE-081', 'CC-BILL-0081', 'Q091', 'CC-RULE-091', 'CC-BILL-0091'] | Merged: 10x ===
+Q001: What is the foreign currency markup on the FinBase Luxe card? (Card operational case 1)
+Under Section 1.2, the foreign currency markup fee on the FinBase Luxe Credit Card is 1.50% on all international transactions. [Reference
+Cardholder Agreement Section: Clause CC-RULE-001].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0001.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [10, 11, 13, 15, 16, 17, 18, 20, 21, 22, 23, 25] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q002', 'CC-RULE-002', 'CC-BILL-0002', 'Q012', 'CC-RULE-012', 'CC-BILL-0012', 'Q022', 'CC-RULE-022', 'CC-BILL-0022', 'Q032', 'CC-RULE-032', 'CC-BILL-0032', 'Q042', 'CC-RULE-042', 'CC-BILL-0042', 'Q052', 'CC-RULE-052', 'CC-BILL-0052', 'Q062', 'CC-RULE-062', 'CC-BILL-0062', 'Q072', 'CC-RULE-072', 'CC-BILL-0072', 'Q082', 'CC-RULE-082', 'CC-BILL-0082', 'Q092', 'CC-RULE-092', 'CC-BILL-0092'] | Merged: 10x ===
+Q002: What is the annual fee for the FinBase Luxe card and how can I get it waived? (Card operational case 2)
+The annual fee is ₹999 + 18% GST. As per Section 1.2, it is 100% waived if your total annual spends exceed ₹1,20,000 in the previous
+calendar year. [Reference Cardholder Agreement Section: Clause CC-RULE-002].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0002.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [10, 11, 12, 13, 15, 17, 18, 20, 22, 23, 24, 25] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q003', 'CC-RULE-003', 'CC-BILL-0003', 'Q013', 'CC-RULE-013', 'CC-BILL-0013', 'Q023', 'CC-RULE-023', 'CC-BILL-0023', 'Q033', 'CC-RULE-033', 'CC-BILL-0033', 'Q043', 'CC-RULE-043', 'CC-BILL-0043', 'Q053', 'CC-RULE-053', 'CC-BILL-0053', 'Q063', 'CC-RULE-063', 'CC-BILL-0063', 'Q073', 'CC-RULE-073', 'CC-BILL-0073', 'Q083', 'CC-RULE-083', 'CC-BILL-0083', 'Q093', 'CC-RULE-093', 'CC-BILL-0093'] | Merged: 10x ===
+Q003: Does the FinBase Neo card have any annual or joining fees? (Card operational case 3)
+No. Under Section 1.1, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees. [Reference Cardholder
+Agreement Section: Clause CC-RULE-003].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0003.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [10] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q004', 'CC-RULE-004', 'CC-BILL-0004'] | Merged: 1x ===
+Q004: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 4)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-004].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0004.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [10, 12, 14, 15, 17, 19, 20, 22, 24, 25, 26] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q005', 'CC-RULE-005', 'CC-BILL-0005', 'Q015', 'CC-RULE-015', 'CC-BILL-0015', 'Q025', 'CC-RULE-025', 'CC-BILL-0025', 'Q035', 'CC-RULE-035', 'CC-BILL-0035', 'Q045', 'CC-RULE-045', 'CC-BILL-0045', 'Q055', 'CC-RULE-055', 'CC-BILL-0055', 'Q065', 'CC-RULE-065', 'CC-BILL-0065', 'Q075', 'CC-RULE-075', 'CC-BILL-0075', 'Q085', 'CC-RULE-085', 'CC-BILL-0085', 'Q095', 'CC-RULE-095', 'CC-BILL-0095'] | Merged: 10x ===
+Q005: What is the interest rate charged on unpaid credit card bills? (Card operational case 5)
+Under Section 3.3, finance charges are levied at 3.49% per month (effective 41.88% per annum) on the unpaid balance. [Reference
+Cardholder Agreement Section: Clause CC-RULE-005].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0005.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [10, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 26] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q006', 'CC-RULE-006', 'CC-BILL-0006', 'Q016', 'CC-RULE-016', 'CC-BILL-0016', 'Q026', 'CC-RULE-026', 'CC-BILL-0026', 'Q036', 'CC-RULE-036', 'CC-BILL-0036', 'Q046', 'CC-RULE-046', 'CC-BILL-0046', 'Q056', 'CC-RULE-056', 'CC-BILL-0056', 'Q066', 'CC-RULE-066', 'CC-BILL-0066', 'Q076', 'CC-RULE-076', 'CC-BILL-0076', 'Q086', 'CC-RULE-086', 'CC-BILL-0086', 'Q096', 'CC-RULE-096', 'CC-BILL-0096'] | Merged: 10x ===
+Q006: What is the foreign currency markup fee on the FinBase Metal card? (Card operational case 6)
+Under Section 1.3, the FinBase Metal card features an industry-leading foreign currency markup of only 1.00%. [Reference Cardholder
+Agreement Section: Clause CC-RULE-006].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0006.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [10, 11, 12, 14, 16, 17, 19, 21, 22, 24, 26] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q007', 'CC-RULE-007', 'CC-BILL-0007', 'Q017', 'CC-RULE-017', 'CC-BILL-0017', 'Q027', 'CC-RULE-027', 'CC-BILL-0027', 'Q037', 'CC-RULE-037', 'CC-BILL-0037', 'Q047', 'CC-RULE-047', 'CC-BILL-0047', 'Q057', 'CC-RULE-057', 'CC-BILL-0057', 'Q067', 'CC-RULE-067', 'CC-BILL-0067', 'Q077', 'CC-RULE-077', 'CC-BILL-0077', 'Q087', 'CC-RULE-087', 'CC-BILL-0087', 'Q097', 'CC-RULE-097', 'CC-BILL-0097'] | Merged: 10x ===
+Q007: Can I freeze my credit card temporarily if I lose it? (Card operational case 7)
+Yes, cardholders can instantly freeze or unfreeze their card at any time via FinBase App -> Cards -> Controls. [Reference Cardholder
+Agreement Section: Clause CC-RULE-007].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0007.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [11, 12, 14, 16, 17, 18, 19, 21, 23, 24, 26] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q008', 'CC-RULE-008', 'CC-BILL-0008', 'Q018', 'CC-RULE-018', 'CC-BILL-0018', 'Q028', 'CC-RULE-028', 'CC-BILL-0028', 'Q038', 'CC-RULE-038', 'CC-BILL-0038', 'Q048', 'CC-RULE-048', 'CC-BILL-0048', 'Q058', 'CC-RULE-058', 'CC-BILL-0058', 'Q068', 'CC-RULE-068', 'CC-BILL-0068', 'Q078', 'CC-RULE-078', 'CC-BILL-0078', 'Q088', 'CC-RULE-088', 'CC-BILL-0088', 'Q098', 'CC-RULE-098', 'CC-BILL-0098'] | Merged: 10x ===
+Q008: How is the Minimum Amount Due (MAD) calculated? (Card operational case 8)
+Under Section 3.2, MAD is 5% of total outstanding balance or ₹250 (whichever is greater), plus all taxes, EMI installments, and past overdue
+amounts. [Reference Cardholder Agreement Section: Clause CC-RULE-008].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0008.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [11, 12, 13, 14, 16, 18, 19, 21, 23, 24, 25, 26] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q009', 'CC-RULE-009', 'CC-BILL-0009', 'Q019', 'CC-RULE-019', 'CC-BILL-0019', 'Q029', 'CC-RULE-029', 'CC-BILL-0029', 'Q039', 'CC-RULE-039', 'CC-BILL-0039', 'Q049', 'CC-RULE-049', 'CC-BILL-0049', 'Q059', 'CC-RULE-059', 'CC-BILL-0059', 'Q069', 'CC-RULE-069', 'CC-BILL-0069', 'Q079', 'CC-RULE-079', 'CC-BILL-0079', 'Q089', 'CC-RULE-089', 'CC-BILL-0089', 'Q099', 'CC-RULE-099', 'CC-BILL-0099'] | Merged: 10x ===
+Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)
+Under Section 21, ATM cash advance incurs a transaction fee of 2.5% of the withdrawn amount (minimum ₹300), plus immediate interest at
+3.49% per month. [Reference Cardholder Agreement Section: Clause CC-RULE-009].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0009.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [11, 13, 14, 15, 16, 18, 19, 20, 21, 23, 25, 26] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q010', 'CC-RULE-010', 'CC-BILL-0010', 'Q020', 'CC-RULE-020', 'CC-BILL-0020', 'Q030', 'CC-RULE-030', 'CC-BILL-0030', 'Q040', 'CC-RULE-040', 'CC-BILL-0040', 'Q050', 'CC-RULE-050', 'CC-BILL-0050', 'Q060', 'CC-RULE-060', 'CC-BILL-0060', 'Q070', 'CC-RULE-070', 'CC-BILL-0070', 'Q080', 'CC-RULE-080', 'CC-BILL-0080', 'Q090', 'CC-RULE-090', 'CC-BILL-0090', 'Q100', 'CC-RULE-100', 'CC-BILL-0100'] | Merged: 10x ===
+Q010: When is credit limit enhancement reviewed? (Card operational case 10)
+Under Section 2, credit limit enhancement eligibility is reviewed automatically every 6 months based on payment history and low utilization.
+[Reference Cardholder Agreement Section: Clause CC-RULE-010].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0010.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [12] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q014', 'CC-RULE-014', 'CC-BILL-0014'] | Merged: 1x ===
+Q014: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 14)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-014].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0014.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [13] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q024', 'CC-RULE-024', 'CC-BILL-0024'] | Merged: 1x ===
+Q024: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 24)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-024].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0024.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [15] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q034', 'CC-RULE-034', 'CC-BILL-0034'] | Merged: 1x ===
+Q034: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 34)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-034].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0034.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [17] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q044', 'CC-RULE-044', 'CC-BILL-0044'] | Merged: 1x ===
+Q044: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 44)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-044].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0044.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [18, 19] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q054', 'CC-RULE-054', 'CC-BILL-0054'] | Merged: 1x ===
+Q054: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 54)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-054].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0054.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [20] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q064', 'CC-RULE-064', 'CC-BILL-0064'] | Merged: 1x ===
+Q064: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 64)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-064].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0064.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [22] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q074', 'CC-RULE-074', 'CC-BILL-0074'] | Merged: 1x ===
+Q074: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 74)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-074].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0074.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [24] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q084', 'CC-RULE-084', 'CC-BILL-0084'] | Merged: 1x ===
+Q084: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 84)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-084].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0084.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.
+
+=== sample_3.pdf | Pages: [25] | Sections: ['Section 23: Cardholder FAQ Directory (Items 1 - 100)'] | Clauses: ['Q094', 'CC-RULE-094', 'CC-BILL-0094'] | Merged: 1x ===
+Q094: How many complimentary airport lounge visits come with the FinBase Luxe card? (Card operational
+case 94)
+Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar
+quarter. [Reference Cardholder Agreement Section: Clause CC-RULE-094].
+• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.
+• Billing Engine Code: Verified under automated billing script CC-BILL-0094.
+• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.
+• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.

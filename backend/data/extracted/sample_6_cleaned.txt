@@ -1,0 +1,395 @@
+=== sample_6.pdf | Pages: [1] | Sections: ['Section 1: Customer Identification and KYC Tiers'] | Clauses: [] | Merged: 1x ===
+Section 1: Customer Identification and KYC Tiers
+• Minimum KYC (Digital Onboarding):
+• Completed instantly via Aadhaar OTP validation.
+• Monthly credit transaction limit: ₹10,000. Annual cumulative limit: ₹1,00,000.
+• Validity: Strictly valid for 12 months, within which Full Video KYC must be completed to prevent account restriction.
+• Full KYC (Unrestricted):
+• Completed via Video KYC (V-KYC) or in-person verification.
+• Removes all balance and transaction limits; unlocks personal loans, credit cards, and wealth management.
+
+=== sample_6.pdf | Pages: [2] | Sections: ['Section 2: Officially Valid Documents (OVD) Accepted'] | Clauses: [] | Merged: 1x ===
+Section 2: Officially Valid Documents (OVD) Accepted
+In accordance with RBI Master Directions on KYC, FinBase accepts the following 5 Officially Valid Documents for identity and address
+verification:
+1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar).
+2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding ₹50,000).
+3. Indian Passport (Must be valid and unexpired).
+4. Driving License (Smart card or verifiable DigiLocker document).
+5. Voter ID Card (Issued by the Election Commission of India).
+
+=== sample_6.pdf | Pages: [2] | Sections: ['Section 3: Video KYC Process, Timings, and Prerequisites'] | Clauses: [] | Merged: 1x ===
+Section 3: Video KYC Process, Timings, and Prerequisites
+• Operating Hours: Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (closed on national
+holidays).
+• Prerequisites for the Customer:
+• Original physical PAN card in hand (laminated original card; screenshots or photocopies are strictly rejected).
+• A blank white sheet of paper and a black or blue pen for live on-camera signature capture.
+• High-speed internet connection and active smartphone/laptop camera and microphone.
+• Device geolocation (GPS) must be enabled to verify physical presence within India during the video session.
+
+=== sample_6.pdf | Pages: [2] | Sections: ['Section 4: Account Inactivity, Dormancy, and Reactivation'] | Clauses: [] | Merged: 1x ===
+Section 4: Account Inactivity, Dormancy, and Reactivation
+• Inactive Account: An account with no customer-initiated financial transactions for 12 continuous months is classified as Inactive.
+• Dormant Account: If no customer transactions occur for 24 continuous months, the account automatically transitions to Dormant
+status.
+• Reactivation Procedure: Reactivation cannot be performed over phone support. The customer must complete a 1-minute digital re-KYC
+self-declaration and video verification via the FinBase App.
+
+=== sample_6.pdf | Pages: [2] | Sections: ['Section 5: Electronic Fraud & Zero Liability Policy'] | Clauses: [] | Merged: 1x ===
+Section 5: Electronic Fraud & Zero Liability Policy
+FinBase enforces RBI Customer Protection Guidelines regarding unauthorized electronic banking transactions:
+• Zero Liability (100% Refund):
+• Applies when unauthorized fraud occurs due to contributory negligence, fraud, or deficiency on the part of FinBase.
+• Applies in third-party breaches where the customer notifies FinBase within 3 calendar days of receiving the transaction alert.
+• Limited Liability:
+• If reported between 4 to 7 calendar days, customer liability is capped at ₹5,000 (or transaction value, whichever is lower).
+• Beyond 7 Days:
+• Customer liability is determined based on bank board-approved dispute review and case investigation.
+
+=== sample_6.pdf | Pages: [2] | Sections: ['Section 6: Emergency Account & Card Blocking Protocols'] | Clauses: [] | Merged: 1x ===
+Section 6: Emergency Account & Card Blocking Protocols
+• Instant In-App Freeze: Open FinBase App -> Security -> Toggle 'Freeze All Cards' to immediately disable POS, online, and ATM
+transactions.
+• 24/7 Dedicated Fraud Helpline: Call toll-free 1800-FIN-BASE (1800-346-2273) or email fraud-alert@finbase.com.
+
+=== sample_6.pdf | Pages: [2, 3, 4, 5, 6, 7, 8] | Sections: ['Section 7: Information Security Architecture & Telemetry Standards 7', 'Section 8: Information Security Architecture & Telemetry Standards 8', 'Section 10: Information Security Architecture & Telemetry Standards 10', 'Section 11: Information Security Architecture & Telemetry Standards 11', 'Section 12: Information Security Architecture & Telemetry Standards 12', 'Section 13: Information Security Architecture & Telemetry Standards 13', 'Section 14: Information Security Architecture & Telemetry Standards 14', 'Section 15: Information Security Architecture & Telemetry Standards 15', 'Section 16: Information Security Architecture & Telemetry Standards 16', 'Section 17: Information Security Architecture & Telemetry Standards 17', 'Section 18: Information Security Architecture & Telemetry Standards 18', 'Section 19: Information Security Architecture & Telemetry Standards 19', 'Section 20: Information Security Architecture & Telemetry Standards 20'] | Clauses: ['FB-SEC-STD-007', 'FB-SEC-STD-008', 'FB-SEC-STD-010', 'FB-SEC-STD-011', 'FB-SEC-STD-012', 'FB-SEC-STD-013', 'FB-SEC-STD-014', 'FB-SEC-STD-015', 'FB-SEC-STD-016', 'FB-SEC-STD-017', 'FB-SEC-STD-018', 'FB-SEC-STD-019', 'FB-SEC-STD-020'] | Merged: 13x ===
+Section 7: Information Security Architecture & Telemetry Standards 7
+Information Security Standard FB-SEC-STD-007 mandates AES-256 encryption at rest and TLS 1.3 encryption in transit.
+All customer interaction sessions are audited via tamper-evident cryptographic append-only logs.
+• Standard 7.1: Biometric authentication key exchange and hardware security module (HSM) isolation.
+• Standard 7.2: Two-Factor Authentication (2FA) enforcement for transactions above ₹2,000.
+• Standard 7.3: Device binding protocol via cellular SMS cryptographic challenge-response.
+• Standard 7.4: Root and jailbreak detection preventing app execution on compromised operating systems.
+• Standard 7.5: Periodic cyber resilience testing and vulnerability disclosure program.
+• Standard 7.6: Insider threat monitoring and privileged access workstation segregation.
+• Standard 7.7: Incident reporting to Indian Computer Emergency Response Team (CERT-In).
+[TABLE]
+Security Layer | Standard Implemented | Frequency | Audit Body | Certification
+Security Layer: Data at Rest | Standard Implemented: AES-256 GCM | Frequency: Continuous | Audit Body: CERT-In Empaneled | Certification: ISO 27001
+Security Layer: Data in Transit | Standard Implemented: TLS 1.3 Perfect Forward Secrecy | Frequency: Continuous | Audit Body: External Auditor | Certification: PCI-DSS V4.0
+Security Layer: Mobile App VAPT | Standard Implemented: Static & Dynamic Analysis | Frequency: Monthly | Audit Body: Independent Lab | Certification: OWASP MASVS
+Security Layer: Database Access | Standard Implemented: Role Based Zero Trust | Frequency: Real-time | Audit Body: Internal SecOps | Certification: SOC 2 Type II
+[/TABLE]
+
+=== sample_6.pdf | Pages: [3, 4] | Sections: ['Section 9: Information Security Architecture & Telemetry Standards 9'] | Clauses: ['FB-SEC-STD-009'] | Merged: 1x ===
+Section 9: Information Security Architecture & Telemetry Standards 9
+Information Security Standard FB-SEC-STD-009 mandates AES-256 encryption at rest and TLS 1.3 encryption in transit.
+All customer interaction sessions are audited via tamper-evident cryptographic append-only logs.
+• Standard 9.1: Biometric authentication key exchange and hardware security module (HSM) isolation.
+• Standard 9.2: Two-Factor Authentication (2FA) enforcement for transactions above ₹2,000.
+• Standard 9.3: Device binding protocol via cellular SMS cryptographic challenge-response.
+• Standard 9.4: Root and jailbreak detection preventing app execution on compromised operating systems.
+• Standard 9.5: Periodic cyber resilience testing and vulnerability disclosure program.
+• Standard 9.6: Insider threat monitoring and privileged access workstation segregation.
+• Standard 9.7: Incident reporting to Indian Computer Emergency Response Team (CERT-In).
+[TABLE]
+Security Layer | Standard Implemented | Frequency | Audit Body | Certification
+Security Layer: Data at Rest | Standard Implemented: AES-256 GCM | Frequency: Continuous | Audit Body: CERT-In Empaneled | Certification: ISO 27001
+Security Layer: Data in Transit | Standard Implemented: TLS 1.3 Perfect Forward Secrecy | Frequency: Continuous | Audit Body: External Auditor | Certification: PCI-DSS V4.0
+[/TABLE]
+[TABLE]
+Security Layer | Standard Implemented | Frequency | Audit Body | Certification
+Security Layer: Mobile App VAPT | Standard Implemented: Static & Dynamic Analysis | Frequency: Monthly | Audit Body: Independent Lab | Certification: OWASP MASVS
+Security Layer: Database Access | Standard Implemented: Role Based Zero Trust | Frequency: Real-time | Audit Body: Internal SecOps | Certification: SOC 2 Type II
+[/TABLE]
+
+=== sample_6.pdf | Pages: [8] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: [] | Merged: 1x ===
+Section 23: KYC & Security FAQ Directory (Items 1 - 100)
+
+=== sample_6.pdf | Pages: [8, 13, 18, 23] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q001', 'SEC-POL-001', 'KYC-SEC-DIR-02', 'SEC-LOG-0001', 'Q031', 'SEC-POL-031', 'SEC-LOG-0031', 'Q061', 'SEC-POL-061', 'SEC-LOG-0061', 'Q091', 'SEC-POL-091', 'SEC-LOG-0091'] | Merged: 4x ===
+Q001: What documents are required to complete Video KYC verification? (Security case 1)
+Under Section 3, you need your original physical PAN card, a blank white sheet of paper, and a blue/black pen for live signature capture, with
+GPS enabled in India. [Reference KYC & Security Manual: Clause SEC-POL-001].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0001.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [8, 13, 18, 23] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q002', 'SEC-POL-002', 'KYC-SEC-DIR-03', 'SEC-LOG-0002', 'Q032', 'SEC-POL-032', 'SEC-LOG-0032', 'Q062', 'SEC-POL-062', 'SEC-LOG-0062', 'Q092', 'SEC-POL-092', 'SEC-LOG-0092'] | Merged: 4x ===
+Q002: What are the operating hours for Video KYC agents? (Security case 2)
+Under Section 3, Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays).
+[Reference KYC & Security Manual: Clause SEC-POL-002].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0002.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [8, 13, 18, 23] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q003', 'SEC-POL-003', 'KYC-SEC-DIR-01', 'SEC-LOG-0003', 'Q033', 'SEC-POL-033', 'SEC-LOG-0033', 'Q063', 'SEC-POL-063', 'SEC-LOG-0063', 'Q093', 'SEC-POL-093', 'SEC-LOG-0093'] | Merged: 4x ===
+Q003: When does an account become dormant due to inactivity? (Security case 3)
+Under Section 4, an account becomes Inactive after 12 continuous months of no customer transactions, and becomes Dormant after 24
+continuous months. [Reference KYC & Security Manual: Clause SEC-POL-003].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0003.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [8, 9, 13, 14, 18, 19, 23, 24] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q004', 'SEC-POL-004', 'KYC-SEC-DIR-02', 'SEC-LOG-0004', 'Q034', 'SEC-POL-034', 'SEC-LOG-0034', 'Q064', 'SEC-POL-064', 'SEC-LOG-0064', 'Q094', 'SEC-POL-094', 'SEC-LOG-0094'] | Merged: 4x ===
+Q004: What is the customer liability policy if fraud is reported within 3 days? (Security case 4)
+Under Section 5, customers have Zero Liability (100% refund) if third-party electronic fraud is reported within 3 calendar days of receiving the
+transaction alert. [Reference KYC & Security Manual: Clause SEC-POL-004].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0004.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q005', 'SEC-POL-005', 'KYC-SEC-DIR-03', 'SEC-LOG-0005', 'Q035', 'SEC-POL-035', 'SEC-LOG-0035', 'Q065', 'SEC-POL-065', 'SEC-LOG-0065', 'Q095', 'SEC-POL-095', 'SEC-LOG-0095'] | Merged: 4x ===
+Q005: What is the emergency helpline number to report fraud or freeze my cards? (Security case 5)
+Under Section 6, the 24/7 toll-free fraud helpline is 1800-FIN-BASE (1800-346-2273) or email fraud-alert@finbase.com. [Reference KYC &
+Security Manual: Clause SEC-POL-005].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0005.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q006', 'SEC-POL-006', 'KYC-SEC-DIR-01', 'SEC-LOG-0006', 'Q036', 'SEC-POL-036', 'SEC-LOG-0036', 'Q066', 'SEC-POL-066', 'SEC-LOG-0066', 'Q096', 'SEC-POL-096', 'SEC-LOG-0096'] | Merged: 4x ===
+Q006: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 6)
+Under Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC &
+Security Manual: Clause SEC-POL-006].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0006.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q007', 'SEC-POL-007', 'KYC-SEC-DIR-02', 'SEC-LOG-0007', 'Q037', 'SEC-POL-037', 'SEC-LOG-0037', 'Q067', 'SEC-POL-067', 'SEC-LOG-0067', 'Q097', 'SEC-POL-097', 'SEC-LOG-0097'] | Merged: 4x ===
+Q007: What is the transaction limit on a Minimum KYC account? (Security case 7)
+Under Section 1, Minimum KYC accounts have a monthly credit limit of ₹10,000 and an annual limit of ₹1,00,000, valid for 12 months.
+[Reference KYC & Security Manual: Clause SEC-POL-007].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0007.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q008', 'SEC-POL-008', 'KYC-SEC-DIR-03', 'SEC-LOG-0008', 'Q038', 'SEC-POL-038', 'SEC-LOG-0038', 'Q068', 'SEC-POL-068', 'SEC-LOG-0068', 'Q098', 'SEC-POL-098', 'SEC-LOG-0098'] | Merged: 4x ===
+Q008: Can I complete Video KYC using a scanned soft copy of my PAN card? (Security case 8)
+No. Under Section 3, you must show the original physical PAN card to the camera. Photocopies or digital scans on screens are strictly
+rejected. [Reference KYC & Security Manual: Clause SEC-POL-008].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0008.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [9, 14, 19, 24] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q009', 'SEC-POL-009', 'KYC-SEC-DIR-01', 'SEC-LOG-0009', 'Q039', 'SEC-POL-039', 'SEC-LOG-0039', 'Q069', 'SEC-POL-069', 'SEC-LOG-0069', 'Q099', 'SEC-POL-099', 'SEC-LOG-0099'] | Merged: 4x ===
+Q009: How can I reactivate my dormant bank account? (Security case 9)
+Under Section 4, you can reactivate your account by completing an in-app digital re-KYC self-declaration and a 1-minute video verification.
+[Reference KYC & Security Manual: Clause SEC-POL-009].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0009.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [9, 10, 14, 15, 19, 20, 24, 25] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q010', 'SEC-POL-010', 'KYC-SEC-DIR-02', 'SEC-LOG-0010', 'Q040', 'SEC-POL-040', 'SEC-LOG-0040', 'Q070', 'SEC-POL-070', 'SEC-LOG-0070', 'Q100', 'SEC-POL-100', 'SEC-LOG-0100'] | Merged: 4x ===
+Q010: When is Two-Factor Authentication (2FA) mandatory? (Security case 10)
+Under Section 7, 2FA is mandatory for all outward fund transfers and card transactions exceeding ₹2,000. [Reference KYC & Security
+Manual: Clause SEC-POL-010].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0010.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [10, 15, 20] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q011', 'SEC-POL-011', 'KYC-SEC-DIR-03', 'SEC-LOG-0011', 'Q041', 'SEC-POL-041', 'SEC-LOG-0041', 'Q071', 'SEC-POL-071', 'SEC-LOG-0071'] | Merged: 3x ===
+Q011: What documents are required to complete Video KYC verification? (Security case 11)
+Under Section 3, you need your original physical PAN card, a blank white sheet of paper, and a blue/black pen for live signature capture, with
+GPS enabled in India. [Reference KYC & Security Manual: Clause SEC-POL-011].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0011.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [10, 15, 20] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q012', 'SEC-POL-012', 'KYC-SEC-DIR-01', 'SEC-LOG-0012', 'Q042', 'SEC-POL-042', 'SEC-LOG-0042', 'Q072', 'SEC-POL-072', 'SEC-LOG-0072'] | Merged: 3x ===
+Q012: What are the operating hours for Video KYC agents? (Security case 12)
+Under Section 3, Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays).
+[Reference KYC & Security Manual: Clause SEC-POL-012].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0012.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [10, 15, 20] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q013', 'SEC-POL-013', 'KYC-SEC-DIR-02', 'SEC-LOG-0013', 'Q043', 'SEC-POL-043', 'SEC-LOG-0043', 'Q073', 'SEC-POL-073', 'SEC-LOG-0073'] | Merged: 3x ===
+Q013: When does an account become dormant due to inactivity? (Security case 13)
+Under Section 4, an account becomes Inactive after 12 continuous months of no customer transactions, and becomes Dormant after 24
+continuous months. [Reference KYC & Security Manual: Clause SEC-POL-013].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0013.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [10, 15, 20] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q014', 'SEC-POL-014', 'KYC-SEC-DIR-03', 'SEC-LOG-0014', 'Q044', 'SEC-POL-044', 'SEC-LOG-0044', 'Q074', 'SEC-POL-074', 'SEC-LOG-0074'] | Merged: 3x ===
+Q014: What is the customer liability policy if fraud is reported within 3 days? (Security case 14)
+Under Section 5, customers have Zero Liability (100% refund) if third-party electronic fraud is reported within 3 calendar days of receiving the
+transaction alert. [Reference KYC & Security Manual: Clause SEC-POL-014].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0014.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [10, 15, 20] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q015', 'SEC-POL-015', 'KYC-SEC-DIR-01', 'SEC-LOG-0015', 'Q045', 'SEC-POL-045', 'SEC-LOG-0045', 'Q075', 'SEC-POL-075', 'SEC-LOG-0075'] | Merged: 3x ===
+Q015: What is the emergency helpline number to report fraud or freeze my cards? (Security case 15)
+Under Section 6, the 24/7 toll-free fraud helpline is 1800-FIN-BASE (1800-346-2273) or email fraud-alert@finbase.com. [Reference KYC &
+Security Manual: Clause SEC-POL-015].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0015.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [10, 11, 15, 16, 20, 21] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q016', 'SEC-POL-016', 'KYC-SEC-DIR-02', 'SEC-LOG-0016', 'Q046', 'SEC-POL-046', 'SEC-LOG-0046', 'Q076', 'SEC-POL-076', 'SEC-LOG-0076'] | Merged: 3x ===
+Q016: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 16)
+Under Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC &
+Security Manual: Clause SEC-POL-016].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0016.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q017', 'SEC-POL-017', 'KYC-SEC-DIR-03', 'SEC-LOG-0017', 'Q047', 'SEC-POL-047', 'SEC-LOG-0047', 'Q077', 'SEC-POL-077', 'SEC-LOG-0077'] | Merged: 3x ===
+Q017: What is the transaction limit on a Minimum KYC account? (Security case 17)
+Under Section 1, Minimum KYC accounts have a monthly credit limit of ₹10,000 and an annual limit of ₹1,00,000, valid for 12 months.
+[Reference KYC & Security Manual: Clause SEC-POL-017].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0017.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q018', 'SEC-POL-018', 'KYC-SEC-DIR-01', 'SEC-LOG-0018', 'Q048', 'SEC-POL-048', 'SEC-LOG-0048', 'Q078', 'SEC-POL-078', 'SEC-LOG-0078'] | Merged: 3x ===
+Q018: Can I complete Video KYC using a scanned soft copy of my PAN card? (Security case 18)
+No. Under Section 3, you must show the original physical PAN card to the camera. Photocopies or digital scans on screens are strictly
+rejected. [Reference KYC & Security Manual: Clause SEC-POL-018].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0018.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q019', 'SEC-POL-019', 'KYC-SEC-DIR-02', 'SEC-LOG-0019', 'Q049', 'SEC-POL-049', 'SEC-LOG-0049', 'Q079', 'SEC-POL-079', 'SEC-LOG-0079'] | Merged: 3x ===
+Q019: How can I reactivate my dormant bank account? (Security case 19)
+Under Section 4, you can reactivate your account by completing an in-app digital re-KYC self-declaration and a 1-minute video verification.
+[Reference KYC & Security Manual: Clause SEC-POL-019].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0019.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q020', 'SEC-POL-020', 'KYC-SEC-DIR-03', 'SEC-LOG-0020', 'Q050', 'SEC-POL-050', 'SEC-LOG-0050', 'Q080', 'SEC-POL-080', 'SEC-LOG-0080'] | Merged: 3x ===
+Q020: When is Two-Factor Authentication (2FA) mandatory? (Security case 20)
+Under Section 7, 2FA is mandatory for all outward fund transfers and card transactions exceeding ₹2,000. [Reference KYC & Security
+Manual: Clause SEC-POL-020].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0020.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [11, 16, 21] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q021', 'SEC-POL-021', 'KYC-SEC-DIR-01', 'SEC-LOG-0021', 'Q051', 'SEC-POL-051', 'SEC-LOG-0051', 'Q081', 'SEC-POL-081', 'SEC-LOG-0081'] | Merged: 3x ===
+Q021: What documents are required to complete Video KYC verification? (Security case 21)
+Under Section 3, you need your original physical PAN card, a blank white sheet of paper, and a blue/black pen for live signature capture, with
+GPS enabled in India. [Reference KYC & Security Manual: Clause SEC-POL-021].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0021.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [11, 12, 16, 17, 21, 22] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q022', 'SEC-POL-022', 'KYC-SEC-DIR-02', 'SEC-LOG-0022', 'Q052', 'SEC-POL-052', 'SEC-LOG-0052', 'Q082', 'SEC-POL-082', 'SEC-LOG-0082'] | Merged: 3x ===
+Q022: What are the operating hours for Video KYC agents? (Security case 22)
+Under Section 3, Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays).
+[Reference KYC & Security Manual: Clause SEC-POL-022].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0022.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q023', 'SEC-POL-023', 'KYC-SEC-DIR-03', 'SEC-LOG-0023', 'Q053', 'SEC-POL-053', 'SEC-LOG-0053', 'Q083', 'SEC-POL-083', 'SEC-LOG-0083'] | Merged: 3x ===
+Q023: When does an account become dormant due to inactivity? (Security case 23)
+Under Section 4, an account becomes Inactive after 12 continuous months of no customer transactions, and becomes Dormant after 24
+continuous months. [Reference KYC & Security Manual: Clause SEC-POL-023].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0023.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q024', 'SEC-POL-024', 'KYC-SEC-DIR-01', 'SEC-LOG-0024', 'Q054', 'SEC-POL-054', 'SEC-LOG-0054', 'Q084', 'SEC-POL-084', 'SEC-LOG-0084'] | Merged: 3x ===
+Q024: What is the customer liability policy if fraud is reported within 3 days? (Security case 24)
+Under Section 5, customers have Zero Liability (100% refund) if third-party electronic fraud is reported within 3 calendar days of receiving the
+transaction alert. [Reference KYC & Security Manual: Clause SEC-POL-024].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0024.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q025', 'SEC-POL-025', 'KYC-SEC-DIR-02', 'SEC-LOG-0025', 'Q055', 'SEC-POL-055', 'SEC-LOG-0055', 'Q085', 'SEC-POL-085', 'SEC-LOG-0085'] | Merged: 3x ===
+Q025: What is the emergency helpline number to report fraud or freeze my cards? (Security case 25)
+Under Section 6, the 24/7 toll-free fraud helpline is 1800-FIN-BASE (1800-346-2273) or email fraud-alert@finbase.com. [Reference KYC &
+Security Manual: Clause SEC-POL-025].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0025.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q026', 'SEC-POL-026', 'KYC-SEC-DIR-03', 'SEC-LOG-0026', 'Q056', 'SEC-POL-056', 'SEC-LOG-0056', 'Q086', 'SEC-POL-086', 'SEC-LOG-0086'] | Merged: 3x ===
+Q026: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 26)
+Under Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC &
+Security Manual: Clause SEC-POL-026].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0026.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [12, 17, 22] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q027', 'SEC-POL-027', 'KYC-SEC-DIR-01', 'SEC-LOG-0027', 'Q057', 'SEC-POL-057', 'SEC-LOG-0057', 'Q087', 'SEC-POL-087', 'SEC-LOG-0087'] | Merged: 3x ===
+Q027: What is the transaction limit on a Minimum KYC account? (Security case 27)
+Under Section 1, Minimum KYC accounts have a monthly credit limit of ₹10,000 and an annual limit of ₹1,00,000, valid for 12 months.
+[Reference KYC & Security Manual: Clause SEC-POL-027].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0027.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [12, 13, 17, 18, 22, 23] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q028', 'SEC-POL-028', 'KYC-SEC-DIR-02', 'SEC-LOG-0028', 'Q058', 'SEC-POL-058', 'SEC-LOG-0058', 'Q088', 'SEC-POL-088', 'SEC-LOG-0088'] | Merged: 3x ===
+Q028: Can I complete Video KYC using a scanned soft copy of my PAN card? (Security case 28)
+No. Under Section 3, you must show the original physical PAN card to the camera. Photocopies or digital scans on screens are strictly
+rejected. [Reference KYC & Security Manual: Clause SEC-POL-028].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0028.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q029', 'SEC-POL-029', 'KYC-SEC-DIR-03', 'SEC-LOG-0029', 'Q059', 'SEC-POL-059', 'SEC-LOG-0059', 'Q089', 'SEC-POL-089', 'SEC-LOG-0089'] | Merged: 3x ===
+Q029: How can I reactivate my dormant bank account? (Security case 29)
+Under Section 4, you can reactivate your account by completing an in-app digital re-KYC self-declaration and a 1-minute video verification.
+[Reference KYC & Security Manual: Clause SEC-POL-029].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-03.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0029.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [13, 18, 23] | Sections: ['Section 23: KYC & Security FAQ Directory (Items 1 - 100)'] | Clauses: ['Q030', 'SEC-POL-030', 'KYC-SEC-DIR-01', 'SEC-LOG-0030', 'Q060', 'SEC-POL-060', 'SEC-LOG-0060', 'Q090', 'SEC-POL-090', 'SEC-LOG-0090'] | Merged: 3x ===
+Q030: When is Two-Factor Authentication (2FA) mandatory? (Security case 30)
+Under Section 7, 2FA is mandatory for all outward fund transfers and card transactions exceeding ₹2,000. [Reference KYC & Security
+Manual: Clause SEC-POL-030].
+• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-01.
+• Security Event Log: Captured under SIEM audit stream SEC-LOG-0030.
+• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.
+• Regulatory reporting window: Within 6 hours of incident confirmation.
+
+=== sample_6.pdf | Pages: [25] | Sections: ['Section KYC-EXT-001: Extended Operational Protocol 1'] | Clauses: ['FB-STD-KYC-0001', 'REG-0001'] | Merged: 1x ===
+Section KYC-EXT-001: Extended Operational Protocol 1
+This regulatory annexure establishes compliance benchmark FB-STD-KYC-0001 under the FinBase Master Governance Framework.
+• Verification check: Automated telemetry validation against transaction registry module REG-0001.
+• Risk parameter: Maximum permissible variance threshold set at 2.5% for all standard audits.
+• Compliance sign-off: Mandatory bi-annual review by the Head of FinBase Regulatory Affairs.
+• Audit documentation: Retained in tamper-evident secure storage for a statutory period of 8 years.
+• Customer notification: Any change affecting service terms is published 30 calendar days in advance via official channels.
+
+=== sample_6.pdf | Pages: [25] | Sections: ['Section KYC-EXT-002: Extended Operational Protocol 2'] | Clauses: ['FB-STD-KYC-0002', 'REG-0002'] | Merged: 1x ===
+Section KYC-EXT-002: Extended Operational Protocol 2
+This regulatory annexure establishes compliance benchmark FB-STD-KYC-0002 under the FinBase Master Governance Framework.
+• Verification check: Automated telemetry validation against transaction registry module REG-0002.
+• Risk parameter: Maximum permissible variance threshold set at 2.5% for all standard audits.
+• Compliance sign-off: Mandatory bi-annual review by the Head of FinBase Regulatory Affairs.
+• Audit documentation: Retained in tamper-evident secure storage for a statutory period of 8 years.
+• Customer notification: Any change affecting service terms is published 30 calendar days in advance via official channels.
+
+=== sample_6.pdf | Pages: [25] | Sections: ['Section KYC-EXT-003: Extended Operational Protocol 3'] | Clauses: ['FB-STD-KYC-0003', 'REG-0003'] | Merged: 1x ===
+Section KYC-EXT-003: Extended Operational Protocol 3
+This regulatory annexure establishes compliance benchmark FB-STD-KYC-0003 under the FinBase Master Governance Framework.
+• Verification check: Automated telemetry validation against transaction registry module REG-0003.
+• Risk parameter: Maximum permissible variance threshold set at 2.5% for all standard audits.
+• Compliance sign-off: Mandatory bi-annual review by the Head of FinBase Regulatory Affairs.
+• Audit documentation: Retained in tamper-evident secure storage for a statutory period of 8 years.
+• Customer notification: Any change affecting service terms is published 30 calendar days in advance via official channels.
