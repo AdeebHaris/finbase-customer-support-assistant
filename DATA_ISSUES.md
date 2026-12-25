@@ -11,8 +11,8 @@ All six PDFs (`sample_1.pdf` – `sample_6.pdf`) have Effective Date: October 1,
    - Raw `**bold**` markers, TOC anchor links (`[Section 1: ...](#section-1)`), and backticks appear in the PDF text.
 3. **Massive Boilerplate & FAQ Repetition** — *All 6 PDFs*
    - Sections 4–20 (or 6–20 / 7–20) repeat near-identical standards 14–17 times per PDF, differing only by section number and standard/rule/metric codes.
-   - Section 23 in each PDF repeats 10 unique FAQs 10 times (`Q001`–`Q100`), differing only by clause IDs and rotating metadata codes.
-   - *Rule*: Merge only passages identical apart from section number or clause code, keeping all sections, codes, and pages in metadata. Keep passages separate if any value or condition differs, and preserve FAQ-only facts (e.g., UPI fees, cancelling a UPI payment, DICGC insurance).
+   - Section 23 in each PDF repeats 10 unique FAQs 10 times (`Q001`–`Q100`), differing only by clause IDs and rotating metadata footer codes (e.g., `PL-01`–`PL-04` and `Risk Level 1`–`3` in `sample_5.pdf`, `WLT-CAT-01`–`04` in `sample_1.pdf`, `node 1`–`5` in `sample_2.pdf`, `SAV-CAT-01`–`03` in `sample_4.pdf`, `KYC-SEC-DIR-01`–`03` in `sample_6.pdf`).
+   - *Rule*: Merge FAQ entries whose question and answer match (ignoring clause numbers, line wrapping, and the bulleted footer), keeping all codes and pages in metadata. Merge repeated sections identical apart from section number or clause code, keeping all sections, codes, and pages in metadata. Preserve FAQ-only facts (e.g., UPI fees, cancelling a UPI payment, DICGC insurance).
 
 ---
 

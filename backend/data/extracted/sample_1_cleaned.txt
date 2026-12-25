@@ -9,45 +9,36 @@ Tenure Bucket: 1 year to less than 2 years | Regular Customer Rate (p.a.): 7.50%
 Tenure Bucket: 2 years to 3 years | Regular Customer Rate (p.a.): 7.25% p.a. | Senior Citizen Rate (60+ yrs): 7.75% p.a. | Compounding Frequency: Quarterly Compounded
 Tenure Bucket: 3 years to 5 years | Regular Customer Rate (p.a.): 7.00% p.a. | Senior Citizen Rate (60+ yrs): 7.50% p.a. | Compounding Frequency: Quarterly Compounded
 [/TABLE]
-• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of 0.50%
-p.a. across all deposit tenures.
+• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of 0.50% p.a. across all deposit tenures.
 
 === sample_1.pdf | Pages: [2] | Sections: ['Section 2: Premature Liquidation and Penalties'] | Clauses: [] | Merged: 1x ===
 Section 2: Premature Liquidation and Penalties
 • Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.
-• Premature Penalty: A penalty of 1.00% is deducted from the contracted interest rate applicable for the period the FD actually
-remained open.
-• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, zero interest is payable
-under RBI regulations.
+• Premature Penalty: A penalty of 1.00% is deducted from the contracted interest rate applicable for the period the FD actually remained open.
+• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, zero interest is payable under RBI regulations.
 
 === sample_1.pdf | Pages: [2] | Sections: ['Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H'] | Clauses: [] | Merged: 1x ===
 Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H
-• TDS Threshold: TDS is deducted at 10% if the total annual interest income across all deposits exceeds ₹40,000 in a financial year
-(₹50,000 for senior citizens).
+• TDS Threshold: TDS is deducted at 10% if the total annual interest income across all deposits exceeds ₹40,000 in a financial year (₹50,000 for senior citizens).
 • Non-PAN Penalty: If a valid PAN is not linked to the customer account, TDS is statutorily deducted at 20%.
 • Zero TDS Exemption (Form 15G/15H):
-• Depositors whose estimated total annual income is below the taxable threshold may submit Form 15G (for individuals below 60 years) or
-Form 15H (for senior citizens aged 60+) digitally via the FinBase App to avoid TDS deduction.
+• Depositors whose estimated total annual income is below the taxable threshold may submit Form 15G (for individuals below 60 years) or Form 15H (for senior citizens aged 60+) digitally via the FinBase App to avoid TDS deduction.
 
 === sample_1.pdf | Pages: [2] | Sections: ['Section 4: FinBase Wealth — Mutual Funds & SIP'] | Clauses: [] | Merged: 1x ===
 Section 4: FinBase Wealth — Mutual Funds & SIP
 • Direct Mutual Funds: FinBase Wealth provides access to over 1,500+ Direct Mutual Fund schemes with 0% distributor commission.
 • Minimum Systematic Investment Plan (SIP): Start investing with as low as ₹100 per month.
-• Redemption Turnaround: Redemption proceeds are credited directly to your FinBase Savings Account within T+1 to T+3 business
-days depending on scheme category.
+• Redemption Turnaround: Redemption proceeds are credited directly to your FinBase Savings Account within T+1 to T+3 business days depending on scheme category.
 
 === sample_1.pdf | Pages: [2] | Sections: ['Section 5: FinBase Wealth — 24K Digital Gold and Silver'] | Clauses: [] | Merged: 1x ===
 Section 5: FinBase Wealth — 24K Digital Gold and Silver
-• Purity & Storage: 24 Karat 99.9% pure digital gold backed by physical bullion stored in secure, insured vaults managed by
-MMTC-PAMP.
+• Purity & Storage: 24 Karat 99.9% pure digital gold backed by physical bullion stored in secure, insured vaults managed by MMTC-PAMP.
 • Minimum Purchase: Customers can buy digital gold starting from as low as ₹10.
-• Physical Delivery: Digital gold balances can be redeemed into physical minted gold coins/bars starting at 1 gram, delivered securely to
-the customer's doorstep.
+• Physical Delivery: Digital gold balances can be redeemed into physical minted gold coins/bars starting at 1 gram, delivered securely to the customer's doorstep.
 
-=== sample_1.pdf | Pages: [2, 3, 4, 5, 6, 7, 8] | Sections: ['Section 6: Wealth Portfolio Risk & Asset Management Standards 6', 'Section 7: Wealth Portfolio Risk & Asset Management Standards 7', 'Section 8: Wealth Portfolio Risk & Asset Management Standards 8', 'Section 9: Wealth Portfolio Risk & Asset Management Standards 9', 'Section 10: Wealth Portfolio Risk & Asset Management Standards 10', 'Section 11: Wealth Portfolio Risk & Asset Management Standards 11', 'Section 12: Wealth Portfolio Risk & Asset Management Standards 12', 'Section 13: Wealth Portfolio Risk & Asset Management Standards 13', 'Section 15: Wealth Portfolio Risk & Asset Management Standards 15', 'Section 16: Wealth Portfolio Risk & Asset Management Standards 16', 'Section 17: Wealth Portfolio Risk & Asset Management Standards 17', 'Section 18: Wealth Portfolio Risk & Asset Management Standards 18', 'Section 19: Wealth Portfolio Risk & Asset Management Standards 19', 'Section 20: Wealth Portfolio Risk & Asset Management Standards 20'] | Clauses: ['FB-WLTH-006', 'FB-WLTH-007', 'FB-WLTH-008', 'FB-WLTH-009', 'FB-WLTH-010', 'FB-WLTH-011', 'FB-WLTH-012', 'FB-WLTH-013', 'FB-WLTH-015', 'FB-WLTH-016', 'FB-WLTH-017', 'FB-WLTH-018', 'FB-WLTH-019', 'FB-WLTH-020'] | Merged: 14x ===
+=== sample_1.pdf | Pages: [2, 3, 4, 5, 6, 7, 8] | Sections: ['Section 6: Wealth Portfolio Risk & Asset Management Standards 6', 'Section 7: Wealth Portfolio Risk & Asset Management Standards 7', 'Section 8: Wealth Portfolio Risk & Asset Management Standards 8', 'Section 9: Wealth Portfolio Risk & Asset Management Standards 9', 'Section 10: Wealth Portfolio Risk & Asset Management Standards 10', 'Section 11: Wealth Portfolio Risk & Asset Management Standards 11', 'Section 12: Wealth Portfolio Risk & Asset Management Standards 12', 'Section 13: Wealth Portfolio Risk & Asset Management Standards 13', 'Section 14: Wealth Portfolio Risk & Asset Management Standards 14', 'Section 15: Wealth Portfolio Risk & Asset Management Standards 15', 'Section 16: Wealth Portfolio Risk & Asset Management Standards 16', 'Section 17: Wealth Portfolio Risk & Asset Management Standards 17', 'Section 18: Wealth Portfolio Risk & Asset Management Standards 18', 'Section 19: Wealth Portfolio Risk & Asset Management Standards 19', 'Section 20: Wealth Portfolio Risk & Asset Management Standards 20'] | Clauses: ['FB-WLTH-006', 'FB-WLTH-007', 'FB-WLTH-008', 'FB-WLTH-009', 'FB-WLTH-010', 'FB-WLTH-011', 'FB-WLTH-012', 'FB-WLTH-013', 'FB-WLTH-014', 'FB-WLTH-015', 'FB-WLTH-016', 'FB-WLTH-017', 'FB-WLTH-018', 'FB-WLTH-019', 'FB-WLTH-020'] | Merged: 15x ===
 Section 6: Wealth Portfolio Risk & Asset Management Standards 6
-Standard FB-WLTH-006 details customer risk profiling, asset allocation rebalancing, and SEBI compliance guidelines.
-All investment recommendations are generated through algorithmically determined risk suitability scores.
+Standard FB-WLTH-006 details customer risk profiling, asset allocation rebalancing, and SEBI compliance guidelines. All investment recommendations are generated through algorithmically determined risk suitability scores.
 • Guideline 6.1: Systematic withdrawal plan (SWP) execution calendars.
 • Guideline 6.2: Capital gains statement generation for financial year-end tax filing.
 • Guideline 6.3: Sovereign Gold Bond (SGB) secondary market redemption protocols.
@@ -63,220 +54,81 @@ Asset Class: 24K Digital Gold | Min Investment: ₹10 | Liquidity TAT: Instant S
 Asset Class: Fixed Deposit (1-2 Yr) | Min Investment: ₹1,000 | Liquidity TAT: Instant Break | Risk Category: Nil (DICGC Insured) | Custody Partner: Partner Bank
 [/TABLE]
 
-=== sample_1.pdf | Pages: [5, 6] | Sections: ['Section 14: Wealth Portfolio Risk & Asset Management Standards 14'] | Clauses: ['FB-WLTH-014'] | Merged: 1x ===
-Section 14: Wealth Portfolio Risk & Asset Management Standards 14
-Standard FB-WLTH-014 details customer risk profiling, asset allocation rebalancing, and SEBI compliance guidelines.
-All investment recommendations are generated through algorithmically determined risk suitability scores.
-• Guideline 14.1: Systematic withdrawal plan (SWP) execution calendars.
-• Guideline 14.2: Capital gains statement generation for financial year-end tax filing.
-• Guideline 14.3: Sovereign Gold Bond (SGB) secondary market redemption protocols.
-• Guideline 14.4: Liquid fund instant redemption limit up to ₹50,000 per day.
-• Guideline 14.5: SEBI mandated risk-o-meter disclosures for high-volatility thematic funds.
-• Guideline 14.6: Asset management custody reconciliation with clearing corporations.
-• Guideline 14.7: Digital signature verification for high-net-worth portfolio mandates.
-[TABLE]
-Asset Class | Min Investment | Liquidity TAT | Risk Category | Custody Partner
-Asset Class: Large Cap Equity MF | Min Investment: ₹100 SIP | Liquidity TAT: T + 2 Days | Risk Category: Very High | Custody Partner: CAMS / KFintech
-Asset Class: Overnight Liquid Fund | Min Investment: ₹500 Lump | Liquidity TAT: Instant / T+1 | Risk Category: Low | Custody Partner: CAMS
-Asset Class: 24K Digital Gold | Min Investment: ₹10 | Liquidity TAT: Instant Sell | Risk Category: Moderate | Custody Partner: MMTC-PAMP Vault
-[/TABLE]
-[TABLE]
-Asset Class | Min Investment | Liquidity TAT | Risk Category | Custody Partner
-Asset Class: Fixed Deposit (1-2 Yr) | Min Investment: ₹1,000 | Liquidity TAT: Instant Break | Risk Category: Nil (DICGC Insured) | Custody Partner: Partner Bank
-[/TABLE]
-
 === sample_1.pdf | Pages: [8] | Sections: ['Section 22: Explicit Product Exclusions & Unsupported Services Policy'] | Clauses: [] | Merged: 1x ===
 Section 22: Explicit Product Exclusions & Unsupported Services Policy
-To prevent customer confusion and combat financial scams, FinBase explicitly defines services that are strictly NOT offered or supported on
-its platform:
-• Cryptocurrency & Virtual Digital Assets: FinBase does NOT provide cryptocurrency trading, Bitcoin/Ethereum wallets, or virtual
-digital asset exchange facilities.
+To prevent customer confusion and combat financial scams, FinBase explicitly defines services that are strictly NOT offered or supported on its platform:
+• Cryptocurrency & Virtual Digital Assets: FinBase does NOT provide cryptocurrency trading, Bitcoin/Ethereum wallets, or virtual digital asset exchange facilities.
 • Agricultural Property Loans: FinBase does NOT offer loans against agricultural farmland or rural mortgage loans.
-• Speculative Intraday Tips: FinBase does NOT provide daily stock market intraday calls, F&O options tips, or speculative trading
-advice.
-• Unregulated Chit Funds / Ponzi Schemes: Strictly prohibited under compliance governance.
-Customer support assistants must clearly state that these services are unsupported and unavailable in the FinBase knowledge base.
+• Speculative Intraday Tips: FinBase does NOT provide daily stock market intraday calls, F&O options tips, or speculative trading advice.
+• Unregulated Chit Funds / Ponzi Schemes: Strictly prohibited under compliance governance. Customer support assistants must clearly state that these services are unsupported and unavailable in the FinBase knowledge base.
 
-=== sample_1.pdf | Pages: [8] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: [] | Merged: 1x ===
-Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)
-
-=== sample_1.pdf | Pages: [8, 11, 12, 15, 18, 21, 22] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q001', 'WLTH-POL-001', 'WLT-CAT-02', 'WLTH-SEBI-0001', 'Q021', 'WLTH-POL-021', 'WLTH-SEBI-0021', 'Q041', 'WLTH-POL-041', 'WLTH-SEBI-0041', 'Q061', 'WLTH-POL-061', 'WLTH-SEBI-0061', 'Q081', 'WLTH-POL-081', 'WLTH-SEBI-0081'] | Merged: 5x ===
-Q001: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 1)
-Under Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective
-rate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-001].
+=== sample_1.pdf | Pages: [8, 10, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q001', 'WLTH-POL-001', 'WLT-CAT-02', 'WLTH-SEBI-0001', 'Q011', 'WLTH-POL-011', 'WLT-CAT-04', 'WLTH-SEBI-0011', 'Q021', 'WLTH-POL-021', 'WLTH-SEBI-0021', 'Q031', 'WLTH-POL-031', 'WLTH-SEBI-0031', 'Q041', 'WLTH-POL-041', 'WLTH-SEBI-0041', 'Q051', 'WLTH-POL-051', 'WLTH-SEBI-0051', 'Q061', 'WLTH-POL-061', 'WLTH-SEBI-0061', 'Q071', 'WLTH-POL-071', 'WLTH-SEBI-0071', 'Q081', 'WLTH-POL-081', 'WLTH-SEBI-0081', 'Q091', 'WLTH-POL-091', 'WLTH-SEBI-0091'] | Merged: 10x ===
+Q001: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 1) Under Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective rate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-001].
 • Instrument Category: Product code WLT-CAT-02.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0001.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [8, 12, 15, 18, 22] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q002', 'WLTH-POL-002', 'WLT-CAT-03', 'WLTH-SEBI-0002', 'Q022', 'WLTH-POL-022', 'WLTH-SEBI-0022', 'Q042', 'WLTH-POL-042', 'WLTH-SEBI-0042', 'Q062', 'WLTH-POL-062', 'WLTH-SEBI-0062', 'Q082', 'WLTH-POL-082', 'WLTH-SEBI-0082'] | Merged: 5x ===
-Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)
-Under Section 2, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran. If closed within 7
-days, zero interest is paid. [Reference Wealth Guidelines: Clause WLTH-POL-002].
+=== sample_1.pdf | Pages: [8, 10, 12, 13, 15, 17, 18, 20, 22, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q002', 'WLTH-POL-002', 'WLT-CAT-03', 'WLTH-SEBI-0002', 'Q012', 'WLTH-POL-012', 'WLT-CAT-01', 'WLTH-SEBI-0012', 'Q022', 'WLTH-POL-022', 'WLTH-SEBI-0022', 'Q032', 'WLTH-POL-032', 'WLTH-SEBI-0032', 'Q042', 'WLTH-POL-042', 'WLTH-SEBI-0042', 'Q052', 'WLTH-POL-052', 'WLTH-SEBI-0052', 'Q062', 'WLTH-POL-062', 'WLTH-SEBI-0062', 'Q072', 'WLTH-POL-072', 'WLTH-SEBI-0072', 'Q082', 'WLTH-POL-082', 'WLTH-SEBI-0082', 'Q092', 'WLTH-POL-092', 'WLTH-SEBI-0092'] | Merged: 10x ===
+Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2) Under Section 2, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran. If closed within 7 days, zero interest is paid. [Reference Wealth Guidelines: Clause WLTH-POL-002].
 • Instrument Category: Product code WLT-CAT-03.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0002.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [8, 9, 12, 15, 18, 19, 22] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q003', 'WLTH-POL-003', 'WLT-CAT-04', 'WLTH-SEBI-0003', 'Q023', 'WLTH-POL-023', 'WLTH-SEBI-0023', 'Q043', 'WLTH-POL-043', 'WLTH-SEBI-0043', 'Q063', 'WLTH-POL-063', 'WLTH-SEBI-0063', 'Q083', 'WLTH-POL-083', 'WLTH-SEBI-0083'] | Merged: 5x ===
-Q003: How can I avoid TDS deduction on my fixed deposit interest earnings? (Wealth product query 3)
-Under Section 3, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior
-citizens) digitally in the FinBase App to prevent TDS. [Reference Wealth Guidelines: Clause WLTH-POL-003].
+=== sample_1.pdf | Pages: [8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20, 22, 23, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q003', 'WLTH-POL-003', 'WLT-CAT-04', 'WLTH-SEBI-0003', 'Q013', 'WLTH-POL-013', 'WLT-CAT-02', 'WLTH-SEBI-0013', 'Q023', 'WLTH-POL-023', 'WLTH-SEBI-0023', 'Q033', 'WLTH-POL-033', 'WLTH-SEBI-0033', 'Q043', 'WLTH-POL-043', 'WLTH-SEBI-0043', 'Q053', 'WLTH-POL-053', 'WLTH-SEBI-0053', 'Q063', 'WLTH-POL-063', 'WLTH-SEBI-0063', 'Q073', 'WLTH-POL-073', 'WLTH-SEBI-0073', 'Q083', 'WLTH-POL-083', 'WLTH-SEBI-0083', 'Q093', 'WLTH-POL-093', 'WLTH-SEBI-0093'] | Merged: 10x ===
+Q003: How can I avoid TDS deduction on my fixed deposit interest earnings? (Wealth product query 3) Under Section 3, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior citizens) digitally in the FinBase App to prevent TDS. [Reference Wealth Guidelines: Clause WLTH-POL-003].
 • Instrument Category: Product code WLT-CAT-04.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0003.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [9, 12, 15, 19, 22] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q004', 'WLTH-POL-004', 'WLT-CAT-01', 'WLTH-SEBI-0004', 'Q024', 'WLTH-POL-024', 'WLTH-SEBI-0024', 'Q044', 'WLTH-POL-044', 'WLTH-SEBI-0044', 'Q064', 'WLTH-POL-064', 'WLTH-SEBI-0064', 'Q084', 'WLTH-POL-084', 'WLTH-SEBI-0084'] | Merged: 5x ===
-Q004: What is the minimum amount required to start a Mutual Fund SIP? (Wealth product query 4)
-Under Section 4, you can start a Mutual Fund Systematic Investment Plan (SIP) with as low as ₹100 per month with 0% distributor
-commission. [Reference Wealth Guidelines: Clause WLTH-POL-004].
+=== sample_1.pdf | Pages: [9, 10, 12, 14, 15, 17, 19, 20, 22, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q004', 'WLTH-POL-004', 'WLT-CAT-01', 'WLTH-SEBI-0004', 'Q014', 'WLTH-POL-014', 'WLT-CAT-03', 'WLTH-SEBI-0014', 'Q024', 'WLTH-POL-024', 'WLTH-SEBI-0024', 'Q034', 'WLTH-POL-034', 'WLTH-SEBI-0034', 'Q044', 'WLTH-POL-044', 'WLTH-SEBI-0044', 'Q054', 'WLTH-POL-054', 'WLTH-SEBI-0054', 'Q064', 'WLTH-POL-064', 'WLTH-SEBI-0064', 'Q074', 'WLTH-POL-074', 'WLTH-SEBI-0074', 'Q084', 'WLTH-POL-084', 'WLTH-SEBI-0084', 'Q094', 'WLTH-POL-094', 'WLTH-SEBI-0094'] | Merged: 10x ===
+Q004: What is the minimum amount required to start a Mutual Fund SIP? (Wealth product query 4) Under Section 4, you can start a Mutual Fund Systematic Investment Plan (SIP) with as low as ₹100 per month with 0% distributor commission. [Reference Wealth Guidelines: Clause WLTH-POL-004].
 • Instrument Category: Product code WLT-CAT-01.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0004.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [9, 12, 15, 16, 19, 22] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q005', 'WLTH-POL-005', 'WLT-CAT-02', 'WLTH-SEBI-0005', 'Q025', 'WLTH-POL-025', 'WLTH-SEBI-0025', 'Q045', 'WLTH-POL-045', 'WLTH-SEBI-0045', 'Q065', 'WLTH-POL-065', 'WLTH-SEBI-0065', 'Q085', 'WLTH-POL-085', 'WLTH-SEBI-0085'] | Merged: 5x ===
-Q005: What is the minimum amount to buy digital gold on FinBase? (Wealth product query 5)
-Under Section 5, you can purchase 24K 99.9% pure digital gold starting from as low as ₹10. [Reference Wealth Guidelines: Clause
-WLTH-POL-005].
+=== sample_1.pdf | Pages: [9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q005', 'WLTH-POL-005', 'WLT-CAT-02', 'WLTH-SEBI-0005', 'Q015', 'WLTH-POL-015', 'WLT-CAT-04', 'WLTH-SEBI-0015', 'Q025', 'WLTH-POL-025', 'WLTH-SEBI-0025', 'Q035', 'WLTH-POL-035', 'WLTH-SEBI-0035', 'Q045', 'WLTH-POL-045', 'WLTH-SEBI-0045', 'Q055', 'WLTH-POL-055', 'WLTH-SEBI-0055', 'Q065', 'WLTH-POL-065', 'WLTH-SEBI-0065', 'Q075', 'WLTH-POL-075', 'WLTH-SEBI-0075', 'Q085', 'WLTH-POL-085', 'WLTH-SEBI-0085', 'Q095', 'WLTH-POL-095', 'WLTH-SEBI-0095'] | Merged: 10x ===
+Q005: What is the minimum amount to buy digital gold on FinBase? (Wealth product query 5) Under Section 5, you can purchase 24K 99.9% pure digital gold starting from as low as ₹10. [Reference Wealth Guidelines: Clause WLTH-POL-005].
 • Instrument Category: Product code WLT-CAT-02.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0005.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [9, 12, 16, 19, 22] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q006', 'WLTH-POL-006', 'WLT-CAT-03', 'WLTH-SEBI-0006', 'Q026', 'WLTH-POL-026', 'WLTH-SEBI-0026', 'Q046', 'WLTH-POL-046', 'WLTH-SEBI-0046', 'Q066', 'WLTH-POL-066', 'WLTH-SEBI-0066', 'Q086', 'WLTH-POL-086', 'WLTH-SEBI-0086'] | Merged: 5x ===
-Q006: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum? (Wealth product query 6)
-No. Under Section 22, FinBase explicitly does NOT offer cryptocurrency trading, Bitcoin wallets, or virtual digital asset exchange services.
-[Reference Wealth Guidelines: Clause WLTH-POL-006].
+=== sample_1.pdf | Pages: [9, 11, 12, 14, 16, 17, 19, 21, 22, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q006', 'WLTH-POL-006', 'WLT-CAT-03', 'WLTH-SEBI-0006', 'Q016', 'WLTH-POL-016', 'WLT-CAT-01', 'WLTH-SEBI-0016', 'Q026', 'WLTH-POL-026', 'WLTH-SEBI-0026', 'Q036', 'WLTH-POL-036', 'WLTH-SEBI-0036', 'Q046', 'WLTH-POL-046', 'WLTH-SEBI-0046', 'Q056', 'WLTH-POL-056', 'WLTH-SEBI-0056', 'Q066', 'WLTH-POL-066', 'WLTH-SEBI-0066', 'Q076', 'WLTH-POL-076', 'WLTH-SEBI-0076', 'Q086', 'WLTH-POL-086', 'WLTH-SEBI-0086', 'Q096', 'WLTH-POL-096', 'WLTH-SEBI-0096'] | Merged: 10x ===
+Q006: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum? (Wealth product query 6) No. Under Section 22, FinBase explicitly does NOT offer cryptocurrency trading, Bitcoin wallets, or virtual digital asset exchange services. [Reference Wealth Guidelines: Clause WLTH-POL-006].
 • Instrument Category: Product code WLT-CAT-03.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0006.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [9, 12, 13, 16, 19, 22, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q007', 'WLTH-POL-007', 'WLT-CAT-04', 'WLTH-SEBI-0007', 'Q027', 'WLTH-POL-027', 'WLTH-SEBI-0027', 'Q047', 'WLTH-POL-047', 'WLTH-SEBI-0047', 'Q067', 'WLTH-POL-067', 'WLTH-SEBI-0067', 'Q087', 'WLTH-POL-087', 'WLTH-SEBI-0087'] | Merged: 5x ===
-Q007: Can I apply for a loan against agricultural farmland? (Wealth product query 7)
-No. Under Section 22, FinBase does NOT provide agricultural property or farmland mortgage loans. [Reference Wealth Guidelines: Clause
-WLTH-POL-007].
+=== sample_1.pdf | Pages: [9, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22, 23, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q007', 'WLTH-POL-007', 'WLT-CAT-04', 'WLTH-SEBI-0007', 'Q017', 'WLTH-POL-017', 'WLT-CAT-02', 'WLTH-SEBI-0017', 'Q027', 'WLTH-POL-027', 'WLTH-SEBI-0027', 'Q037', 'WLTH-POL-037', 'WLTH-SEBI-0037', 'Q047', 'WLTH-POL-047', 'WLTH-SEBI-0047', 'Q057', 'WLTH-POL-057', 'WLTH-SEBI-0057', 'Q067', 'WLTH-POL-067', 'WLTH-SEBI-0067', 'Q077', 'WLTH-POL-077', 'WLTH-SEBI-0077', 'Q087', 'WLTH-POL-087', 'WLTH-SEBI-0087', 'Q097', 'WLTH-POL-097', 'WLTH-SEBI-0097'] | Merged: 10x ===
+Q007: Can I apply for a loan against agricultural farmland? (Wealth product query 7) No. Under Section 22, FinBase does NOT provide agricultural property or farmland mortgage loans. [Reference Wealth Guidelines: Clause WLTH-POL-007].
 • Instrument Category: Product code WLT-CAT-04.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0007.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [9, 13, 16, 19, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q008', 'WLTH-POL-008', 'WLT-CAT-01', 'WLTH-SEBI-0008', 'Q028', 'WLTH-POL-028', 'WLTH-SEBI-0028', 'Q048', 'WLTH-POL-048', 'WLTH-SEBI-0048', 'Q068', 'WLTH-POL-068', 'WLTH-SEBI-0068', 'Q088', 'WLTH-POL-088', 'WLTH-SEBI-0088'] | Merged: 5x ===
-Q008: Does FinBase give intraday stock market tips or options trading advice? (Wealth product query 8)
-No. Under Section 22, FinBase does NOT provide speculative intraday stock calls, F&O recommendations, or margin trading tips.
-[Reference Wealth Guidelines: Clause WLTH-POL-008].
+=== sample_1.pdf | Pages: [9, 11, 13, 14, 16, 18, 19, 21, 23, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q008', 'WLTH-POL-008', 'WLT-CAT-01', 'WLTH-SEBI-0008', 'Q018', 'WLTH-POL-018', 'WLT-CAT-03', 'WLTH-SEBI-0018', 'Q028', 'WLTH-POL-028', 'WLTH-SEBI-0028', 'Q038', 'WLTH-POL-038', 'WLTH-SEBI-0038', 'Q048', 'WLTH-POL-048', 'WLTH-SEBI-0048', 'Q058', 'WLTH-POL-058', 'WLTH-SEBI-0058', 'Q068', 'WLTH-POL-068', 'WLTH-SEBI-0068', 'Q078', 'WLTH-POL-078', 'WLTH-SEBI-0078', 'Q088', 'WLTH-POL-088', 'WLTH-SEBI-0088', 'Q098', 'WLTH-POL-098', 'WLTH-SEBI-0098'] | Merged: 10x ===
+Q008: Does FinBase give intraday stock market tips or options trading advice? (Wealth product query 8) No. Under Section 22, FinBase does NOT provide speculative intraday stock calls, F&O recommendations, or margin trading tips. [Reference Wealth Guidelines: Clause WLTH-POL-008].
 • Instrument Category: Product code WLT-CAT-01.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0008.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [9, 10, 13, 16, 19, 20, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q009', 'WLTH-POL-009', 'WLT-CAT-02', 'WLTH-SEBI-0009', 'Q029', 'WLTH-POL-029', 'WLTH-SEBI-0029', 'Q049', 'WLTH-POL-049', 'WLTH-SEBI-0049', 'Q069', 'WLTH-POL-069', 'WLTH-SEBI-0069', 'Q089', 'WLTH-POL-089', 'WLTH-SEBI-0089'] | Merged: 5x ===
-Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)
-Under Section 1, the maximum deposit amount per single booking is ₹50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause
-WLTH-POL-009].
+=== sample_1.pdf | Pages: [9, 10, 11, 13, 14, 15, 16, 18, 19, 20, 21, 23, 24, 25] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q009', 'WLTH-POL-009', 'WLT-CAT-02', 'WLTH-SEBI-0009', 'Q019', 'WLTH-POL-019', 'WLT-CAT-04', 'WLTH-SEBI-0019', 'Q029', 'WLTH-POL-029', 'WLTH-SEBI-0029', 'Q039', 'WLTH-POL-039', 'WLTH-SEBI-0039', 'Q049', 'WLTH-POL-049', 'WLTH-SEBI-0049', 'Q059', 'WLTH-POL-059', 'WLTH-SEBI-0059', 'Q069', 'WLTH-POL-069', 'WLTH-SEBI-0069', 'Q079', 'WLTH-POL-079', 'WLTH-SEBI-0079', 'Q089', 'WLTH-POL-089', 'WLTH-SEBI-0089', 'Q099', 'WLTH-POL-099', 'WLTH-SEBI-0099'] | Merged: 10x ===
+Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9) Under Section 1, the maximum deposit amount per single booking is ₹50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause WLTH-POL-009].
 • Instrument Category: Product code WLT-CAT-02.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0009.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
-=== sample_1.pdf | Pages: [10, 13, 16, 20, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q010', 'WLTH-POL-010', 'WLT-CAT-03', 'WLTH-SEBI-0010', 'Q030', 'WLTH-POL-030', 'WLTH-SEBI-0030', 'Q050', 'WLTH-POL-050', 'WLTH-SEBI-0050', 'Q070', 'WLTH-POL-070', 'WLTH-SEBI-0070', 'Q090', 'WLTH-POL-090', 'WLTH-SEBI-0090'] | Merged: 5x ===
-Q010: Are deposits on FinBase insured? (Wealth product query 10)
-Yes, deposits booked with our RBI-scheduled partner banks are insured under the DICGC insurance scheme up to ₹5,00,000 per depositor.
-[Reference Wealth Guidelines: Clause WLTH-POL-010].
+=== sample_1.pdf | Pages: [10, 11, 13, 15, 16, 18, 20, 21, 23, 25] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q010', 'WLTH-POL-010', 'WLT-CAT-03', 'WLTH-SEBI-0010', 'Q020', 'WLTH-POL-020', 'WLT-CAT-01', 'WLTH-SEBI-0020', 'Q030', 'WLTH-POL-030', 'WLTH-SEBI-0030', 'Q040', 'WLTH-POL-040', 'WLTH-SEBI-0040', 'Q050', 'WLTH-POL-050', 'WLTH-SEBI-0050', 'Q060', 'WLTH-POL-060', 'WLTH-SEBI-0060', 'Q070', 'WLTH-POL-070', 'WLTH-SEBI-0070', 'Q080', 'WLTH-POL-080', 'WLTH-SEBI-0080', 'Q090', 'WLTH-POL-090', 'WLTH-SEBI-0090', 'Q100', 'WLTH-POL-100', 'WLTH-SEBI-0100'] | Merged: 10x ===
+Q010: Are deposits on FinBase insured? (Wealth product query 10) Yes, deposits booked with our RBI-scheduled partner banks are insured under the DICGC insurance scheme up to ₹5,00,000 per depositor. [Reference Wealth Guidelines: Clause WLTH-POL-010].
 • Instrument Category: Product code WLT-CAT-03.
 • Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0010.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [10, 13, 16, 17, 20, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q011', 'WLTH-POL-011', 'WLT-CAT-04', 'WLTH-SEBI-0011', 'Q031', 'WLTH-POL-031', 'WLTH-SEBI-0031', 'Q051', 'WLTH-POL-051', 'WLTH-SEBI-0051', 'Q071', 'WLTH-POL-071', 'WLTH-SEBI-0071', 'Q091', 'WLTH-POL-091', 'WLTH-SEBI-0091'] | Merged: 5x ===
-Q011: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 11)
-Under Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective
-rate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-011].
-• Instrument Category: Product code WLT-CAT-04.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0011.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [10, 13, 17, 20, 23] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q012', 'WLTH-POL-012', 'WLT-CAT-01', 'WLTH-SEBI-0012', 'Q032', 'WLTH-POL-032', 'WLTH-SEBI-0032', 'Q052', 'WLTH-POL-052', 'WLTH-SEBI-0052', 'Q072', 'WLTH-POL-072', 'WLTH-SEBI-0072', 'Q092', 'WLTH-POL-092', 'WLTH-SEBI-0092'] | Merged: 5x ===
-Q012: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 12)
-Under Section 2, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran. If closed within 7
-days, zero interest is paid. [Reference Wealth Guidelines: Clause WLTH-POL-012].
-• Instrument Category: Product code WLT-CAT-01.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0012.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [10, 13, 14, 17, 20, 23, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q013', 'WLTH-POL-013', 'WLT-CAT-02', 'WLTH-SEBI-0013', 'Q033', 'WLTH-POL-033', 'WLTH-SEBI-0033', 'Q053', 'WLTH-POL-053', 'WLTH-SEBI-0053', 'Q073', 'WLTH-POL-073', 'WLTH-SEBI-0073', 'Q093', 'WLTH-POL-093', 'WLTH-SEBI-0093'] | Merged: 5x ===
-Q013: How can I avoid TDS deduction on my fixed deposit interest earnings? (Wealth product query 13)
-Under Section 3, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior
-citizens) digitally in the FinBase App to prevent TDS. [Reference Wealth Guidelines: Clause WLTH-POL-013].
-• Instrument Category: Product code WLT-CAT-02.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0013.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [10, 14, 17, 20, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q014', 'WLTH-POL-014', 'WLT-CAT-03', 'WLTH-SEBI-0014', 'Q034', 'WLTH-POL-034', 'WLTH-SEBI-0034', 'Q054', 'WLTH-POL-054', 'WLTH-SEBI-0054', 'Q074', 'WLTH-POL-074', 'WLTH-SEBI-0074', 'Q094', 'WLTH-POL-094', 'WLTH-SEBI-0094'] | Merged: 5x ===
-Q014: What is the minimum amount required to start a Mutual Fund SIP? (Wealth product query 14)
-Under Section 4, you can start a Mutual Fund Systematic Investment Plan (SIP) with as low as ₹100 per month with 0% distributor
-commission. [Reference Wealth Guidelines: Clause WLTH-POL-014].
-• Instrument Category: Product code WLT-CAT-03.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0014.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [10, 11, 14, 17, 20, 21, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q015', 'WLTH-POL-015', 'WLT-CAT-04', 'WLTH-SEBI-0015', 'Q035', 'WLTH-POL-035', 'WLTH-SEBI-0035', 'Q055', 'WLTH-POL-055', 'WLTH-SEBI-0055', 'Q075', 'WLTH-POL-075', 'WLTH-SEBI-0075', 'Q095', 'WLTH-POL-095', 'WLTH-SEBI-0095'] | Merged: 5x ===
-Q015: What is the minimum amount to buy digital gold on FinBase? (Wealth product query 15)
-Under Section 5, you can purchase 24K 99.9% pure digital gold starting from as low as ₹10. [Reference Wealth Guidelines: Clause
-WLTH-POL-015].
-• Instrument Category: Product code WLT-CAT-04.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0015.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [11, 14, 17, 21, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q016', 'WLTH-POL-016', 'WLT-CAT-01', 'WLTH-SEBI-0016', 'Q036', 'WLTH-POL-036', 'WLTH-SEBI-0036', 'Q056', 'WLTH-POL-056', 'WLTH-SEBI-0056', 'Q076', 'WLTH-POL-076', 'WLTH-SEBI-0076', 'Q096', 'WLTH-POL-096', 'WLTH-SEBI-0096'] | Merged: 5x ===
-Q016: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum? (Wealth product query 16)
-No. Under Section 22, FinBase explicitly does NOT offer cryptocurrency trading, Bitcoin wallets, or virtual digital asset exchange services.
-[Reference Wealth Guidelines: Clause WLTH-POL-016].
-• Instrument Category: Product code WLT-CAT-01.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0016.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [11, 14, 17, 18, 21, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q017', 'WLTH-POL-017', 'WLT-CAT-02', 'WLTH-SEBI-0017', 'Q037', 'WLTH-POL-037', 'WLTH-SEBI-0037', 'Q057', 'WLTH-POL-057', 'WLTH-SEBI-0057', 'Q077', 'WLTH-POL-077', 'WLTH-SEBI-0077', 'Q097', 'WLTH-POL-097', 'WLTH-SEBI-0097'] | Merged: 5x ===
-Q017: Can I apply for a loan against agricultural farmland? (Wealth product query 17)
-No. Under Section 22, FinBase does NOT provide agricultural property or farmland mortgage loans. [Reference Wealth Guidelines: Clause
-WLTH-POL-017].
-• Instrument Category: Product code WLT-CAT-02.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0017.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [11, 14, 18, 21, 24] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q018', 'WLTH-POL-018', 'WLT-CAT-03', 'WLTH-SEBI-0018', 'Q038', 'WLTH-POL-038', 'WLTH-SEBI-0038', 'Q058', 'WLTH-POL-058', 'WLTH-SEBI-0058', 'Q078', 'WLTH-POL-078', 'WLTH-SEBI-0078', 'Q098', 'WLTH-POL-098', 'WLTH-SEBI-0098'] | Merged: 5x ===
-Q018: Does FinBase give intraday stock market tips or options trading advice? (Wealth product query 18)
-No. Under Section 22, FinBase does NOT provide speculative intraday stock calls, F&O recommendations, or margin trading tips.
-[Reference Wealth Guidelines: Clause WLTH-POL-018].
-• Instrument Category: Product code WLT-CAT-03.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0018.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [11, 14, 15, 18, 21, 24, 25] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q019', 'WLTH-POL-019', 'WLT-CAT-04', 'WLTH-SEBI-0019', 'Q039', 'WLTH-POL-039', 'WLTH-SEBI-0039', 'Q059', 'WLTH-POL-059', 'WLTH-SEBI-0059', 'Q079', 'WLTH-POL-079', 'WLTH-SEBI-0079', 'Q099', 'WLTH-POL-099', 'WLTH-SEBI-0099'] | Merged: 5x ===
-Q019: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 19)
-Under Section 1, the maximum deposit amount per single booking is ₹50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause
-WLTH-POL-019].
-• Instrument Category: Product code WLT-CAT-04.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0019.
-• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
-• Verification reference: Form 26AS integration and quarterly statement synchronization.
-
-=== sample_1.pdf | Pages: [11, 15, 18, 21, 25] | Sections: ['Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)'] | Clauses: ['Q020', 'WLTH-POL-020', 'WLT-CAT-01', 'WLTH-SEBI-0020', 'Q040', 'WLTH-POL-040', 'WLTH-SEBI-0040', 'Q060', 'WLTH-POL-060', 'WLTH-SEBI-0060', 'Q080', 'WLTH-POL-080', 'WLTH-SEBI-0080', 'Q100', 'WLTH-POL-100', 'WLTH-SEBI-0100'] | Merged: 5x ===
-Q020: Are deposits on FinBase insured? (Wealth product query 20)
-Yes, deposits booked with our RBI-scheduled partner banks are insured under the DICGC insurance scheme up to ₹5,00,000 per depositor.
-[Reference Wealth Guidelines: Clause WLTH-POL-020].
-• Instrument Category: Product code WLT-CAT-01.
-• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0020.
 • Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.
 • Verification reference: Form 26AS integration and quarterly statement synchronization.
 
