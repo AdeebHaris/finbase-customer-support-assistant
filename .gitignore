@@ -14,8 +14,11 @@ backend/vector_store/
 !backend/vector_store/.gitkeep
 backend/models/
 
-# Local assignment guide (keep locally, do not push)
+# Local assignment/agent docs (keep locally, do not push)
 ASSIGNMENT_GUIDE.md
+AGENTS.md
+PROGRESS.md
+LEARNING.md
 
 # Frontend
 frontend/node_modules/
