@@ -140,6 +140,19 @@ def _build_user_prompt(question: str, context: str) -> str:
     )
 
 
+def strip_internal_context_markers(answer: str) -> str:
+    """Remove internal [CONTEXT N] markers from customer-facing answer text."""
+    cleaned = re.sub(
+        r"\s*\[CONTEXT\s+\d+(?:\s*(?:,|and)\s*(?:CONTEXT\s*)?\d+)*\]",
+        "",
+        answer,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(r"[ \t]+([.,;:!?])", r"\1", cleaned)
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
+    return cleaned.strip()
+
+
 def _parse_output_json(raw_text: str, provider_name: str) -> GroundedLLMOutput:
     try:
         return GroundedLLMOutput.model_validate_json(raw_text)
@@ -366,7 +379,7 @@ def generate_grounded_answer(
 
     return LLMGenerationResult(
         evidence=output.evidence,
-        answer=output.answer,
+        answer=strip_internal_context_markers(output.answer),
         grounded=output.grounded,
         abstained=False,
         supporting_chunk_indices=valid_indices,

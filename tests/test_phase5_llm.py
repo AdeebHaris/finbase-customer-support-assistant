@@ -223,3 +223,28 @@ def test_live_gemini_provider():
     assert out.grounded is True
     assert out.abstained is False
     assert "1,000" in out.answer
+
+
+def test_strips_internal_context_markers_from_answer():
+    from app.services.llm_service import GroundedLLMOutput
+
+    sample_chunks = _sample_chunks()
+    mocked_out = GroundedLLMOutput(
+        evidence=["[CONTEXT 1] Minimum FD deposit is ₹1,000."],
+        answer="The minimum FD deposit is ₹1,000 [CONTEXT 1]. Senior citizens get extra [CONTEXT 1, 2].",
+        grounded=True,
+        abstained=False,
+        supporting_chunk_indices=[1],
+    )
+    with patch(
+        "app.services.llm_service._call_groq",
+        return_value=(mocked_out, 150),
+    ):
+        res = generate_grounded_answer(
+            "What is the minimum FD deposit?",
+            sample_chunks,
+            provider="groq",
+        )
+    assert "[CONTEXT" not in res.answer
+    assert res.answer == "The minimum FD deposit is ₹1,000. Senior citizens get extra."
+    assert res.supporting_chunk_indices == [1]

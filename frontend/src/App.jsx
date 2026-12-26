@@ -1,0 +1,222 @@
+import { useEffect, useRef, useState } from "react";
+import { resetConversation, sendChatQuestion } from "./api.js";
+
+const SUGGESTED_QUESTIONS = [
+  "What is the standard 1-year FD interest rate?",
+  "What is the daily UPI transaction limit?",
+  "What are the foreclosure charges for a personal loan?",
+  "What is the foreign currency markup fee on FinBase credit cards?",
+];
+
+function createSessionId() {
+  return `web_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
+}
+
+function SourceCards({ sources }) {
+  const [expandedIndex, setExpandedIndex] = useState(null);
+
+  if (!sources || sources.length === 0) return null;
+
+  return (
+    <div className="sources-block">
+      <div className="sources-heading">Sources ({sources.length})</div>
+      <div className="sources-grid">
+        {sources.map((src, idx) => {
+          const isOpen = expandedIndex === idx;
+          return (
+            <div key={`${src.document}-${src.section}-${src.page}-${idx}`} className="source-card">
+              <div className="source-card-header">
+                <span className="source-doc">{src.document}</span>
+                <span className="source-page">Page {src.page}</span>
+              </div>
+              <div className="source-section">{src.section}</div>
+              {src.excerpt && (
+                <button
+                  type="button"
+                  className="source-toggle"
+                  onClick={() => setExpandedIndex(isOpen ? null : idx)}
+                >
+                  {isOpen ? "Hide excerpt" : "View excerpt"}
+                </button>
+              )}
+              {isOpen && src.excerpt && <p className="source-excerpt">{src.excerpt}</p>}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+export default function App() {
+  const [conversationId, setConversationId] = useState(() => createSessionId());
+  const [messages, setMessages] = useState([]);
+  const [input, setInput] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const bottomRef = useRef(null);
+
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, loading]);
+
+  async function submitQuestion(rawQuestion) {
+    const trimmed = rawQuestion.trim();
+    if (!trimmed) {
+      setError("Please enter a question before sending.");
+      return;
+    }
+    if (loading) return;
+
+    setError("");
+    setInput("");
+    setMessages((prev) => [...prev, { role: "user", text: trimmed }]);
+    setLoading(true);
+
+    try {
+      const data = await sendChatQuestion(trimmed, conversationId);
+      setConversationId(data.conversation_id || conversationId);
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: "assistant",
+          text: data.answer,
+          sources: data.sources || [],
+          abstained: Boolean(data.abstained),
+          grounded: Boolean(data.grounded),
+          standaloneQuery: data.standalone_query,
+          askedQuestion: trimmed,
+        },
+      ]);
+    } catch (err) {
+      setError(err.message || "Something went wrong. Please try again.");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    submitQuestion(input);
+  }
+
+  function handleKeyDown(e) {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      submitQuestion(input);
+    }
+  }
+
+  async function handleReset() {
+    if (loading) return;
+    setError("");
+    try {
+      await resetConversation(conversationId);
+    } catch {
+      // Even if server reset fails, start a fresh client session ID
+    }
+    setConversationId(createSessionId());
+    setMessages([]);
+    setInput("");
+  }
+
+  return (
+    <div className="app-shell">
+      <header className="app-header">
+        <div className="brand">
+          <h1>FinBase Support</h1>
+          <p>Answers grounded in FinBase policy documents</p>
+        </div>
+        <button
+          type="button"
+          className="reset-btn"
+          onClick={handleReset}
+          disabled={loading}
+        >
+          New Chat
+        </button>
+      </header>
+
+      <main className="chat-main">
+        {messages.length === 0 ? (
+          <section className="welcome-card">
+            <h2>How can I help you today?</h2>
+            <p>
+              Ask about Fixed Deposits, UPI limits, personal loans, credit cards, or FinBase policies.
+            </p>
+            <div className="suggestions-list">
+              {SUGGESTED_QUESTIONS.map((q) => (
+                <button
+                  key={q}
+                  type="button"
+                  className="suggestion-chip"
+                  onClick={() => submitQuestion(q)}
+                  disabled={loading}
+                >
+                  {q}
+                </button>
+              ))}
+            </div>
+          </section>
+        ) : (
+          <div className="messages-list">
+            {messages.map((msg, i) => (
+              <article
+                key={i}
+                className={`message-row ${msg.role === "user" ? "user-row" : "assistant-row"}`}
+              >
+                <div className={`message-bubble ${msg.role === "user" ? "user-bubble" : "assistant-bubble"}`}>
+                  {msg.role === "assistant" && msg.abstained && (
+                    <span className="status-badge abstained-badge">Not found in policy docs</span>
+                  )}
+                  {msg.role === "assistant" &&
+                    msg.standaloneQuery &&
+                    msg.standaloneQuery.toLowerCase() !== (msg.askedQuestion || "").toLowerCase() && (
+                      <div className="rewritten-note">
+                        Searched as: &ldquo;{msg.standaloneQuery}&rdquo;
+                      </div>
+                    )}
+                  <div className="message-text">{msg.text}</div>
+                  {msg.role === "assistant" && <SourceCards sources={msg.sources} />}
+                </div>
+              </article>
+            ))}
+            {loading && (
+              <div className="message-row assistant-row">
+                <div className="message-bubble assistant-bubble loading-bubble">
+                  Searching FinBase documents...
+                </div>
+              </div>
+            )}
+            <div ref={bottomRef} />
+          </div>
+        )}
+      </main>
+
+      {error && (
+        <div className="error-banner" role="alert">
+          <span>{error}</span>
+          <button type="button" className="error-close" onClick={() => setError("")} aria-label="Dismiss error">
+            ×
+          </button>
+        </div>
+      )}
+
+      <form className="composer" onSubmit={handleFormSubmit}>
+        <textarea
+          className="composer-input"
+          rows={2}
+          placeholder="Ask a question or follow-up..."
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={handleKeyDown}
+          disabled={loading}
+          maxLength={1000}
+        />
+        <button type="submit" className="send-btn" disabled={loading || !input.trim()}>
+          {loading ? "Sending..." : "Send"}
+        </button>
+      </form>
+    </div>
+  );
+}
