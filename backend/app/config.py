@@ -29,7 +29,7 @@ class Settings:
     RELEVANCE_THRESHOLD: float = 0.25
     # Context budget in estimated tokens (~4 chars/token) to stay well under Groq's 8,000 TPM
     CONTEXT_TOKEN_BUDGET: int = 2200
-    LLM_TIMEOUT_SECONDS: float = 45.0
+    LLM_TIMEOUT_SECONDS: float = 60.0
 
 
 settings = Settings()
