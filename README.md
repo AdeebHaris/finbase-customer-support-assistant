@@ -198,7 +198,7 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 - **Free-tier rate limits**: Groq (`100 RPD` / `8,000 TPM`) and Gemini (`15 RPM` free tier) limit high-volume traffic.
 
 ## 24. Future Improvements
-- Detect conflicts and gaps in the source documents during preprocessing, flag them to the model, and confirm correct values with the document owner.
+- Conflicts and gaps in the source documents were identified during data review and recorded in DATA_ISSUES.md. Next steps: confirm the correct values with the document owner, and flag these cases to the model automatically. (Malformed amounts are already flagged in preprocessing.)
 - Evaluate a stronger language model on the same 30 questions to see whether it follows conditions and conflicts more reliably.
 - Persist conversation sessions in Redis or Postgres if horizontal scaling is needed.
 - Complete the `v3` 30-question Groq `reasoning_effort="high"` evaluation once the daily RPD quota resets.
