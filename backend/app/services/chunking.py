@@ -14,8 +14,8 @@ from app.services.embeddings import MAX_EMBEDDING_TOKENS, count_tokens
 from app.services.preprocessing import FAQ_FOOTER_PREFIX_RE
 
 
-DEFAULT_CHUNK_SIZE = 700
-DEFAULT_CHUNK_OVERLAP = 100
+DEFAULT_CHUNK_SIZE = 500
+DEFAULT_CHUNK_OVERLAP = 50
 MAX_SAFE_TOKENS = MAX_EMBEDDING_TOKENS - 6  # 250 tokens (safety margin under 256)
 
 TABLE_BLOCK_RE = re.compile(r"(\[TABLE\]\n.*?\n\[/TABLE\])", re.DOTALL)

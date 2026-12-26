@@ -1,0 +1,33 @@
+"""
+Application configuration loaded from backend/.env (never hardcoded or logged).
+"""
+
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+load_dotenv(BASE_DIR / ".env")
+
+
+class Settings:
+    """Central configuration for FinBase RAG assistant."""
+
+    LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "groq").strip().lower()
+    GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "").strip()
+    GROQ_MODEL: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b").strip()
+    GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "").strip()
+    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-3.8-flash").strip()
+
+    VECTOR_DB_PATH: Path = (BASE_DIR / os.getenv("VECTOR_DB_PATH", "./vector_store")).resolve()
+    DATA_DIR: Path = (BASE_DIR / "data").resolve()
+    FRONTEND_URL: str = os.getenv("FRONTEND_URL", "http://localhost:5173").strip()
+
+    RETRIEVAL_MODE: str = "hybrid"
+    RETRIEVAL_TOP_K: int = 4
+    # Conservative vector-similarity floor; LLM also abstains when context lacks support
+    RELEVANCE_THRESHOLD: float = 0.40
+    LLM_TIMEOUT_SECONDS: float = 30.0
+
+
+settings = Settings()
