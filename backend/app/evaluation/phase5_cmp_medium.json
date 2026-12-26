@@ -1,0 +1,244 @@
+[
+  {
+    "id": "E04",
+    "split": "tuning",
+    "type": "data_issue_conflict",
+    "question": "What is the interest rate for a 3-year Fixed Deposit?",
+    "evidence": [
+      "Context 1: Tenure Bucket 2 years to 3 years – Regular Customer Rate 7.25% p.a.; Senior Citizen Rate 7.75% p.a.",
+      "Context 1: Tenure Bucket 3 years to 5 years – Regular Customer Rate 7.00% p.a.; Senior Citizen Rate 7.50% p.a."
+    ],
+    "answer": "The 3‑year Fixed Deposit falls into two overlapping tenure buckets in the FinBase rate table. For regular customers, the 2‑year‑to‑3‑year bucket lists a rate of 7.25% p.a., while the 3‑year‑to‑5‑year bucket lists 7.00% p.a. For senior citizens (age 60+), the corresponding rates are 7.75% p.a. and 7.50% p.a., respectively. Depending on which bucket is applied, the applicable rate will be one of these values.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      1
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "fallback_used": false,
+    "total_tokens": 2036,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_1.pdf",
+        "page": 1,
+        "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+        "vector_score": 0.5701
+      },
+      {
+        "index": 2,
+        "source": "sample_1.pdf",
+        "page": 8,
+        "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.5531
+      },
+      {
+        "index": 3,
+        "source": "sample_1.pdf",
+        "page": 8,
+        "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.5507
+      }
+    ],
+    "passed": true,
+    "failures": []
+  },
+  {
+    "id": "E07",
+    "split": "tuning",
+    "type": "data_issue_conflict",
+    "question": "What is the delayed reversal compensation timeline for failed P2M, ATM, and POS transactions?",
+    "evidence": [
+      "Context 2: P2M Merchant Online Debit Failed – Customer Compensation if Delayed: ₹100 per day beyond T+5",
+      "Context 2: ATM Cash Not Dispensed – Customer Compensation if Delayed: ₹100 per day beyond T+5",
+      "Context 2: POS Card Transaction Failed – Customer Compensation if Delayed: ₹100 per day beyond T+5"
+    ],
+    "answer": "FinBase compensates ₹100 for each day the reversal is delayed beyond T+5 days for failed P2M Merchant Online Debit, ATM Cash Not Dispensed, and POS Card Transaction scenarios.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      2
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "fallback_used": false,
+    "total_tokens": 1854,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_2.pdf",
+        "page": 1,
+        "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+        "vector_score": 0.6694
+      },
+      {
+        "index": 2,
+        "source": "sample_2.pdf",
+        "page": 8,
+        "section": "Section 21: Master Auto-Reversal SLA and Compensation Matrix",
+        "vector_score": 0.6555
+      }
+    ],
+    "passed": false,
+    "failures": [
+      "Missing expected token 'T+2' in answer"
+    ]
+  },
+  {
+    "id": "E16",
+    "split": "tuning",
+    "type": "conditional",
+    "question": "What is the personal loan foreclosure charge before and after 24 months?",
+    "evidence": [
+      "[CONTEXT 1] Foreclosure charge is 3% of outstanding principal if closed prior to 24 months; reduced to 1.5% after 24 months.",
+      "[CONTEXT 2] Table row – Foreclosure Charge (<24 Months): Standard Charge 3.0% of outstanding principal, Tax Applicability 18% GST Extra, Waiver Condition strictly non‑waivable.",
+      "[CONTEXT 2] Table row – Foreclosure Charge (>=24 Months): Standard Charge 1.5% of outstanding principal, Tax Applicability 18% GST Extra, Waiver Condition Standard rate.",
+      "[CONTEXT 3] FAQ answer: after 26 months the charge is 1.5% of outstanding principal plus 18% GST.",
+      "[CONTEXT 4] FAQ answer: after 18 months the charge is 3% of outstanding principal plus 18% GST."
+    ],
+    "answer": "The personal loan foreclosure charge is 3% of the outstanding principal (plus 18% GST) when the loan is closed before completing 24 months, and 1.5% of the outstanding principal (plus 18% GST) when the loan is closed after 24 months.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "fallback_used": false,
+    "total_tokens": 2304,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_5.pdf",
+        "page": 3,
+        "section": "Section 6.2: Foreclosure Charges & Rules",
+        "vector_score": 0.6177
+      },
+      {
+        "index": 2,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 21: Master Schedule of Personal Loan Fees and Charges",
+        "vector_score": 0.5734
+      },
+      {
+        "index": 3,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.6788
+      },
+      {
+        "index": 4,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.6699
+      }
+    ],
+    "passed": false,
+    "failures": [
+      "Missing expected token '6 months' in answer"
+    ]
+  },
+  {
+    "id": "E17",
+    "split": "tuning",
+    "type": "data_issue_conflict",
+    "question": "What are the personal loan disbursal stamp duty and e-mandate registration fees?",
+    "evidence": [
+      "Context 1: Mandate Registration / E‑sign fee is ₹150‑₹350 (State Stamp Duty), Tax Applicability: Included, Waiver Condition: None",
+      "Context 2: Disbursal stamp duty and e‑mandate registration fees are ₹150 to ₹400 depending on state of execution, borne by the borrower"
+    ],
+    "answer": "The personal loan disbursal stamp duty and e‑mandate registration fees are charged at a rate that varies by state, typically ranging from ₹150 up to ₹400 (some references list ₹150‑₹350). These fees are paid by the borrower.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      1,
+      2
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "fallback_used": false,
+    "total_tokens": 2003,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 21: Master Schedule of Personal Loan Fees and Charges",
+        "vector_score": 0.6387
+      },
+      {
+        "index": 2,
+        "source": "sample_5.pdf",
+        "page": 2,
+        "section": "Section 4: Interest Rate Mechanics & Processing Fees",
+        "vector_score": 0.5989
+      }
+    ],
+    "passed": false,
+    "failures": [
+      "E17 must cite both Section 4 (or 4.2) and Section 21"
+    ]
+  },
+  {
+    "id": "E25",
+    "split": "held_out",
+    "type": "cross_document",
+    "question": "If I open a ₹1,00,000 Fixed Deposit and want to avoid TDS, what is the TDS interest threshold and which KYC document is mandatory for deposits above ₹50,000?",
+    "evidence": [
+      "[CONTEXT 1] TDS Threshold: TDS is deducted at 10% if the total annual interest income across all deposits exceeds ₹40,000 in a financial year (₹50,000 for senior citizens).",
+      "[CONTEXT 2] Minimum KYC (Digital Onboarding): Completed instantly via Aadhaar OTP validation.",
+      "[CONTEXT 2] Full KYC (Unrestricted): Completed via Video KYC (V‑KYC) or in‑person verification.",
+      "[CONTEXT 2] Monthly credit transaction limit: ₹10,000. Annual cumulative limit: ₹1,00,000."
+    ],
+    "answer": "The TDS threshold is ₹40,000 of total annual interest income for individuals (₹50,000 for senior citizens). The provided knowledge base does not specify a particular KYC document that becomes mandatory for deposits above ₹50,000; it only outlines Minimum KYC (Aadhaar OTP) and Full KYC (Video KYC or in‑person verification) options.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      1,
+      2
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "fallback_used": false,
+    "total_tokens": 2525,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_1.pdf",
+        "page": 2,
+        "section": "Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H",
+        "vector_score": 0.6713
+      },
+      {
+        "index": 2,
+        "source": "sample_6.pdf",
+        "page": 1,
+        "section": "Section 1: Customer Identification and KYC Tiers",
+        "vector_score": 0.6048
+      },
+      {
+        "index": 3,
+        "source": "sample_1.pdf",
+        "page": 8,
+        "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.557
+      }
+    ],
+    "passed": false,
+    "failures": [
+      "E25 substituted Full KYC instead of PAN / stating PAN is missing"
+    ]
+  }
+]

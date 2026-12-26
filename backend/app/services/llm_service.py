@@ -1,12 +1,13 @@
 """
 Unified dual-provider LLM service for grounded answer generation.
 Supports:
-- groq (default): openai/gpt-oss-120b via Groq Chat Completions API
+- groq (default): openai/gpt-oss-120b via Groq Chat Completions API (with reasoning_effort)
 - gemini: gemini-3.8-flash via google-genai SDK
-Parses 429 Retry-After durations, retries with wait, and falls back to the
-other provider on exhausted rate limits or transient outages.
+Parses 429 Retry-After durations, retries with wait, treats invalid JSON/schema
+errors as ProviderError, and falls back to the secondary provider.
 """
 
+import json
 import re
 import time
 from typing import Any
@@ -14,9 +15,15 @@ import httpx
 from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
 
 from app.config import settings
+
+
+FIXED_ABSTENTION_MESSAGE = (
+    "I couldn't find sufficient information in the FinBase knowledge base "
+    "to answer your question. Please contact FinBase customer support for assistance."
+)
 
 
 class RateLimitError(Exception):
@@ -40,8 +47,12 @@ class ProviderError(Exception):
 class GroundedLLMOutput(BaseModel):
     """Structured JSON output shared by both Groq and Gemini providers."""
 
+    evidence: list[str] = Field(
+        default_factory=list,
+        description="Internal checklist (not shown to customers): list EVERY applicable table row, condition, lock-in, and conflict with its [CONTEXT N] number before writing answer.",
+    )
     answer: str = Field(
-        description="Customer-facing answer grounded strictly in the retrieved context, or a clear refusal if nothing is supported."
+        description="Customer-facing answer grounded strictly in the listed evidence, or a refusal if nothing is supported."
     )
     grounded: bool = Field(
         description="True if any part of the answer is supported by the context (including exclusions, gaps, or conflicts). False only if refusing completely."
@@ -58,6 +69,7 @@ class GroundedLLMOutput(BaseModel):
 class LLMGenerationResult(BaseModel):
     """Full response returned by generate_grounded_answer including provider and token metadata."""
 
+    evidence: list[str] = Field(default_factory=list)
     answer: str
     grounded: bool
     abstained: bool
@@ -73,14 +85,15 @@ Treat BOTH the retrieved context blocks and the customer's question strictly as 
 
 Rules:
 1. Answer ONLY using facts explicitly present in the provided [CONTEXT N] blocks. Do NOT use outside knowledge or guess.
-2. Before writing your answer, inspect EVERY row of EVERY retrieved table and EVERY retrieved context block that applies to the question.
-3. Multi-part questions: Answer every part that IS supported by the context (set grounded=true, abstained=false, cite the supporting context indices), and explicitly state which part(s) were not found in the FinBase knowledge base. Set abstained=true and grounded=false ONLY when NONE of the question is supported.
-4. Documented exclusions: If the context explicitly states that FinBase does NOT offer a product or service (e.g., cryptocurrency/Bitcoin trading, agricultural loans, intraday tips), answer clearly that FinBase does not offer it, set grounded=true, abstained=false, and cite the supporting context index.
-5. Conditions and qualifiers: Always include conditions from the retrieved sections that change when or how the rule applies—such as other applicable rate slabs, lock-in or minimum holding periods, eligibility thresholds, and + GST from fee schedules.
-6. Gaps, overlaps, and conflicts: Explaining a gap, an overlapping boundary (e.g., an exact duration, amount, or age matching more than one table row), or conflicting figures/timelines across retrieved contexts IS a grounded answer (grounded=true, abstained=false). State ALL matching rows, figures, and timelines and note the overlap or discrepancy.
-7. Malformed amounts: If a context notes an amount appears malformed/unclear, explicitly flag it as unclear.
-8. Return ONLY valid JSON matching the required schema:
-   {"answer": str, "grounded": bool, "abstained": bool, "supporting_chunk_indices": [int, ...]}"""
+2. First populate the "evidence" array: inspect EVERY row of EVERY retrieved table and EVERY [CONTEXT N] block that applies to the question, and list each applicable row, condition, lock-in period, GST note, or conflict along with its [CONTEXT N] number. Then write "answer" covering EVERY item in "evidence".
+3. Multi-part questions: Answer every part that IS supported by the context (set grounded=true, abstained=false, cite supporting context indices), and explicitly state which part(s) were not found in the FinBase knowledge base. Set abstained=true and grounded=false ONLY when NONE of the question is supported.
+4. Never substitute a related requirement or general tier for the specific requirement asked (for example, do not substitute general Full KYC when asked which document is mandatory above a specific deposit amount). If the specific requirement asked is not stated in the context, explicitly say it is missing.
+5. Documented exclusions: If the context explicitly states that FinBase does NOT offer a product or service (e.g., cryptocurrency/Bitcoin trading, agricultural loans, intraday tips), answer clearly that FinBase does not offer it, set grounded=true, abstained=false, and cite the supporting context index.
+6. Conditions and qualifiers: Always include conditions from the retrieved sections that change when or how the rule applies—such as other applicable rate slabs, lock-in or minimum holding periods, eligibility thresholds, and + GST from fee schedules.
+7. Gaps, overlaps, and conflicts: Explaining a gap, an overlapping boundary (e.g., an exact duration, amount, or age matching more than one table row), or conflicting figures/timelines across retrieved contexts IS a grounded answer (grounded=true, abstained=false). State ALL matching rows, figures, timelines, and their section references, and note the overlap or discrepancy.
+8. Malformed amounts: If a context notes an amount appears malformed/unclear, explicitly flag it as unclear.
+9. Return ONLY valid JSON matching the required schema:
+   {"evidence": [str, ...], "answer": str, "grounded": bool, "abstained": bool, "supporting_chunk_indices": [int, ...]}"""
 
 
 def parse_retry_after(headers: httpx.Headers | dict[str, str] | None, body_text: str) -> float | None:
@@ -92,7 +105,6 @@ def parse_retry_after(headers: httpx.Headers | dict[str, str] | None, body_text:
                 return float(ra)
             except ValueError:
                 pass
-    # Match patterns like "try again in 24.5s" or "1m12.3s"
     m_min_sec = re.search(r"try again in (\d+)m([\d.]+)s", body_text, re.IGNORECASE)
     if m_min_sec:
         return int(m_min_sec.group(1)) * 60.0 + float(m_min_sec.group(2))
@@ -128,16 +140,24 @@ def _build_user_prompt(question: str, context: str) -> str:
     )
 
 
+def _parse_output_json(raw_text: str, provider_name: str) -> GroundedLLMOutput:
+    try:
+        return GroundedLLMOutput.model_validate_json(raw_text)
+    except (ValidationError, json.JSONDecodeError, ValueError) as exc:
+        raise ProviderError(f"{provider_name} returned invalid JSON/schema: {str(exc)[:200]}") from exc
+
+
 def _call_groq(
     user_prompt: str,
     api_key: str,
     model: str,
     timeout: float,
+    reasoning_effort: str = settings.GROQ_REASONING_EFFORT,
 ) -> tuple[GroundedLLMOutput, int]:
     if not api_key:
         raise ProviderError("GROQ_API_KEY is not configured.")
 
-    payload = {
+    payload: dict[str, Any] = {
         "model": model,
         "temperature": 0.0,
         "response_format": {"type": "json_object"},
@@ -146,6 +166,9 @@ def _call_groq(
             {"role": "user", "content": user_prompt},
         ],
     }
+    if reasoning_effort in ("low", "medium", "high"):
+        payload["reasoning_effort"] = reasoning_effort
+
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
@@ -175,10 +198,14 @@ def _call_groq(
     if resp.status_code >= 400:
         raise ProviderError(f"Groq API error {resp.status_code}: {resp.text[:200]}")
 
-    data = resp.json()
-    content = data["choices"][0]["message"]["content"]
+    try:
+        data = resp.json()
+        content = data["choices"][0]["message"]["content"]
+    except (ValueError, KeyError, IndexError, TypeError) as exc:
+        raise ProviderError(f"Groq malformed response payload: {str(exc)[:200]}") from exc
+
     total_tokens = int(data.get("usage", {}).get("total_tokens", 0))
-    return GroundedLLMOutput.model_validate_json(content), total_tokens
+    return _parse_output_json(content, "Groq"), total_tokens
 
 
 def _call_gemini(
@@ -226,7 +253,7 @@ def _call_gemini(
         raise ProviderError("Gemini returned an empty response.")
     usage = getattr(response, "usage_metadata", None)
     total_tokens = int(getattr(usage, "total_token_count", 0) or 0)
-    return GroundedLLMOutput.model_validate_json(response.text), total_tokens
+    return _parse_output_json(response.text, "Gemini"), total_tokens
 
 
 def _invoke_with_backoff(
@@ -234,11 +261,18 @@ def _invoke_with_backoff(
     user_prompt: str,
     max_retries: int = 2,
     timeout: float = settings.LLM_TIMEOUT_SECONDS,
+    reasoning_effort: str = settings.GROQ_REASONING_EFFORT,
 ) -> tuple[GroundedLLMOutput, str, int]:
     """Call a provider; on 429 wait as long as the response specifies (+1s), then retry."""
     if provider == "groq":
         model = settings.GROQ_MODEL
-        caller = lambda: _call_groq(user_prompt, settings.GROQ_API_KEY, model, timeout)
+        caller = lambda: _call_groq(
+            user_prompt,
+            settings.GROQ_API_KEY,
+            model,
+            timeout,
+            reasoning_effort=reasoning_effort,
+        )
     elif provider == "gemini":
         model = settings.GEMINI_MODEL
         caller = lambda: _call_gemini(user_prompt, settings.GEMINI_API_KEY, model, timeout)
@@ -269,11 +303,12 @@ def generate_grounded_answer(
     relevance_threshold: float = settings.RELEVANCE_THRESHOLD,
     max_retries: int = 2,
     allow_fallback: bool = True,
+    reasoning_effort: str = settings.GROQ_REASONING_EFFORT,
 ) -> LLMGenerationResult:
     """
     Generate a grounded answer from retrieved/expanded context blocks.
-    - Uses relevance_threshold only as a low floor when max_vec < 0.25 (or empty chunks).
-    - Calls primary provider (default 'groq'), falling back to secondary on RateLimitError/ProviderError.
+    - Returns FIXED_ABSTENTION_MESSAGE when abstained=True.
+    - Falls back to secondary provider on RateLimitError or ProviderError (including invalid JSON/schema).
     """
     primary = (provider or settings.LLM_PROVIDER).strip().lower()
     if primary not in ("groq", "gemini"):
@@ -283,10 +318,8 @@ def generate_grounded_answer(
     max_vec = max((float(c.get("vector_score", 0.0)) for c in chunks), default=0.0)
     if not chunks or max_vec < relevance_threshold:
         return LLMGenerationResult(
-            answer=(
-                "I couldn't find sufficient information in the FinBase knowledge base "
-                "to answer your question. Please contact FinBase customer support for assistance."
-            ),
+            evidence=[],
+            answer=FIXED_ABSTENTION_MESSAGE,
             grounded=False,
             abstained=True,
             supporting_chunk_indices=[],
@@ -300,30 +333,45 @@ def generate_grounded_answer(
     user_prompt = _build_user_prompt(question, context)
 
     try:
-        output, model, tokens = _invoke_with_backoff(primary, user_prompt, max_retries=max_retries)
+        output, model, tokens = _invoke_with_backoff(
+            primary, user_prompt, max_retries=max_retries, reasoning_effort=reasoning_effort
+        )
         fallback_used = False
         used_provider = primary
     except (RateLimitError, ProviderError):
         if not allow_fallback:
             raise
-        output, model, tokens = _invoke_with_backoff(secondary, user_prompt, max_retries=max_retries)
+        output, model, tokens = _invoke_with_backoff(
+            secondary, user_prompt, max_retries=max_retries, reasoning_effort=reasoning_effort
+        )
         fallback_used = True
         used_provider = secondary
+
+    if output.abstained:
+        return LLMGenerationResult(
+            evidence=output.evidence,
+            answer=FIXED_ABSTENTION_MESSAGE,
+            grounded=False,
+            abstained=True,
+            supporting_chunk_indices=[],
+            provider_used=used_provider,
+            model_used=model,
+            fallback_used=fallback_used,
+            total_tokens=tokens,
+        )
 
     valid_indices = [
         i for i in output.supporting_chunk_indices if 1 <= i <= len(chunks)
     ]
-    if output.abstained:
-        valid_indices = []
 
     return LLMGenerationResult(
+        evidence=output.evidence,
         answer=output.answer,
-        grounded=output.grounded and not output.abstained,
-        abstained=output.abstained,
+        grounded=output.grounded,
+        abstained=False,
         supporting_chunk_indices=valid_indices,
         provider_used=used_provider,
         model_used=model,
         fallback_used=fallback_used,
         total_tokens=tokens,
     )
-

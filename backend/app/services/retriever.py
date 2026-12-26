@@ -245,4 +245,7 @@ def expand_chunks_to_sections(
             }
         )
 
-    return expanded
+    # Order policy sections and tables before FAQs, preserving rank order within each group
+    non_faqs = [item for item in expanded if not item["metadata"].get("is_faq", False)]
+    faqs = [item for item in expanded if item["metadata"].get("is_faq", False)]
+    return non_faqs + faqs

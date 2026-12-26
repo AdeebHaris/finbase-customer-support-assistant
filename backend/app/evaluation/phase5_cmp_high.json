@@ -1,0 +1,151 @@
+[
+  {
+    "id": "E04",
+    "split": "tuning",
+    "type": "data_issue_conflict",
+    "question": "What is the interest rate for a 3-year Fixed Deposit?",
+    "evidence": [
+      "Context 1: Tenure Bucket 2 years to 3 years – Regular Customer Rate 7.25% p.a.; Senior Citizen Rate 7.75% p.a.",
+      "Context 1: Tenure Bucket 3 years to 5 years – Regular Customer Rate 7.00% p.a.; Senior Citizen Rate 7.50% p.a."
+    ],
+    "answer": "For a 3-year Fixed Deposit, the table shows two overlapping tenure buckets. The '2 years to 3 years' bucket lists a regular rate of 7.25% p.a. (senior citizen rate 7.75% p.a.), while the '3 years to 5 years' bucket lists a regular rate of 7.00% p.a. (senior citizen rate 7.50% p.a.). Because the tenure exactly matches the boundary, both rows apply, resulting in an overlap. The exact applicable rate depends on FinBase’s policy for inclusive boundaries, which is not specified in the provided context.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      1
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "high",
+    "fallback_used": false,
+    "total_tokens": 2971,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_1.pdf",
+        "page": 1,
+        "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+        "vector_score": 0.5701
+      },
+      {
+        "index": 2,
+        "source": "sample_1.pdf",
+        "page": 8,
+        "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.5531
+      },
+      {
+        "index": 3,
+        "source": "sample_1.pdf",
+        "page": 8,
+        "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.5507
+      }
+    ],
+    "passed": true,
+    "failures": []
+  },
+  {
+    "id": "E07",
+    "split": "tuning",
+    "type": "data_issue_conflict",
+    "question": "What is the delayed reversal compensation timeline for failed P2M, ATM, and POS transactions?",
+    "evidence": [
+      "Context 2: P2M Merchant Online Debit Failed – Regulatory SLA: T+5 Days, FinBase Standard SLA: T+2 Business Days, Customer Compensation if Delayed: ₹100 per day beyond T+5",
+      "Context 2: ATM Cash Not Dispensed – Regulatory SLA: T+5 Days, FinBase Standard SLA: T+2 Business Days, Customer Compensation if Delayed: ₹100 per day beyond T+5",
+      "Context 2: POS Card Transaction Failed – Regulatory SLA: T+5 Days, FinBase Standard SLA: T+3 Business Days, Customer Compensation if Delayed: ₹100 per day beyond T+5"
+    ],
+    "answer": "For failed P2M Merchant Online Debit, ATM Cash Not Dispensed, and POS Card Transaction transactions, FinBase compensates ₹100 per day for each day the reversal is delayed beyond T+5 days (i.e., after five days from the transaction date).",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      2
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "high",
+    "fallback_used": false,
+    "total_tokens": 3531,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_2.pdf",
+        "page": 1,
+        "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+        "vector_score": 0.6694
+      },
+      {
+        "index": 2,
+        "source": "sample_2.pdf",
+        "page": 8,
+        "section": "Section 21: Master Auto-Reversal SLA and Compensation Matrix",
+        "vector_score": 0.6555
+      }
+    ],
+    "passed": false,
+    "failures": [
+      "Missing expected token 'T+2' in answer"
+    ]
+  },
+  {
+    "id": "E16",
+    "split": "tuning",
+    "type": "conditional",
+    "question": "What is the personal loan foreclosure charge before and after 24 months?",
+    "evidence": [
+      "[CONTEXT 1] The applicable foreclosure charge is 3% of the outstanding principal if the loan is closed prior to completing 24 months of the repayment tenure.",
+      "[CONTEXT 1] If the loan is foreclosed after completing 24 months, the foreclosure charge is reduced to 1.5% of the outstanding principal.",
+      "[CONTEXT 1] Full foreclosure is strictly not permitted within the initial 6 months from loan disbursal under any circumstances.",
+      "[CONTEXT 2] Foreclosure Charge (< 24 Months) Standard Charge: 3.0% of outstanding principal, Tax Applicability: 18% GST Extra, Waiver Condition: Strictly non‑waivable.",
+      "[CONTEXT 2] Foreclosure Charge (>= 24 Months) Standard Charge: 1.5% of outstanding principal, Tax Applicability: 18% GST Extra, Waiver Condition: Standard rate.",
+      "[CONTEXT 3] Foreclosure charge after 26 months: 1.5% of outstanding principal plus 18% GST.",
+      "[CONTEXT 4] Foreclosure charge after 18 months: 3% of outstanding principal plus 18% GST."
+    ],
+    "answer": "Before 24 months, the foreclosure charge is 3% of the outstanding principal (plus 18% GST, non‑waivable). After 24 months, the charge is reduced to 1.5% of the outstanding principal (plus 18% GST, standard rate). Note that full foreclosure is not permitted within the first 6 months of loan disbursal.",
+    "grounded": true,
+    "abstained": false,
+    "supporting_chunk_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "provider_used": "groq",
+    "model_used": "openai/gpt-oss-120b",
+    "reasoning_effort": "high",
+    "fallback_used": false,
+    "total_tokens": 3630,
+    "retrieved_sources": [
+      {
+        "index": 1,
+        "source": "sample_5.pdf",
+        "page": 3,
+        "section": "Section 6.2: Foreclosure Charges & Rules",
+        "vector_score": 0.6177
+      },
+      {
+        "index": 2,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 21: Master Schedule of Personal Loan Fees and Charges",
+        "vector_score": 0.5734
+      },
+      {
+        "index": 3,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.6788
+      },
+      {
+        "index": 4,
+        "source": "sample_5.pdf",
+        "page": 9,
+        "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+        "vector_score": 0.6699
+      }
+    ],
+    "passed": true,
+    "failures": []
+  }
+]

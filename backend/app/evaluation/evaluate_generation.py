@@ -61,6 +61,7 @@ KEY_CHECKS: dict[str, list[str]] = {
 REFUSAL_PHRASES = (
     "could not find",
     "cannot find",
+    "not found",
     "not in the",
     "does not contain",
     "do not have",
@@ -127,6 +128,16 @@ def _check_result(q_item: dict[str, Any], res_dict: dict[str, Any]) -> list[str]
         if token.lower() not in ans_low:
             failures.append(f"Missing expected token '{token}' in answer")
 
+    if qid == "E17":
+        has_sec4 = "section 4" in ans_low or "4.2" in ans_low
+        has_sec21 = "section 21" in ans_low
+        if not (has_sec4 and has_sec21):
+            failures.append("E17 must cite both Section 4 (or 4.2) and Section 21")
+
+    if qid == "E25":
+        if "full kyc" in ans_low and "pan" not in ans_low:
+            failures.append("E25 substituted Full KYC instead of PAN / stating PAN is missing")
+
     return failures
 
 
@@ -151,16 +162,25 @@ def _pace_by_tokens(
         used = sum(t for _, t in token_window)
 
 
-def run_evaluation() -> list[dict[str, Any]]:
+def run_evaluation(
+    out_path: Path = OUT_PATH,
+    reasoning_effort: str = settings.GROQ_REASONING_EFFORT,
+    question_ids: set[str] | None = None,
+) -> list[dict[str, Any]]:
     questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
+    if question_ids is not None:
+        questions = [q for q in questions if q["id"] in question_ids]
+
     existing: dict[str, dict[str, Any]] = {}
-    if OUT_PATH.exists():
-        for item in json.loads(OUT_PATH.read_text(encoding="utf-8")):
+    if out_path.exists():
+        for item in json.loads(out_path.read_text(encoding="utf-8")):
             existing[item["id"]] = item
 
     retriever = HybridRetriever(settings.VECTOR_DB_PATH)
     results: list[dict[str, Any]] = []
     token_window: deque[tuple[float, int]] = deque()
+    # Account for added evidence/reasoning tokens in pacing estimate
+    reasoning_overhead = 950 if reasoning_effort == "high" else 650
 
     for q_item in questions:
         qid = q_item["id"]
@@ -180,17 +200,22 @@ def run_evaluation() -> list[dict[str, Any]]:
             token_budget=settings.CONTEXT_TOKEN_BUDGET,
         )
 
-        est_next = sum(max(1, len(c["text"]) // 3) for c in expanded) + 450
+        est_next = sum(max(1, len(c["text"]) // 3) for c in expanded) + reasoning_overhead
         _pace_by_tokens(token_window, est_next)
 
         try:
-            gen = generate_grounded_answer(query_text, expanded, allow_fallback=False)
+            gen = generate_grounded_answer(
+                query_text,
+                expanded,
+                allow_fallback=False,
+                reasoning_effort=reasoning_effort,
+            )
         except (RateLimitError, ProviderError) as exc:
-            OUT_PATH.write_text(
+            out_path.write_text(
                 json.dumps(results, indent=2, ensure_ascii=False),
                 encoding="utf-8",
             )
-            print(f"\n[STOPPED at {qid}] Provider limit/error reached (progress saved to {OUT_PATH}): {exc}")
+            print(f"\n[STOPPED at {qid}] Provider limit/error reached (progress saved to {out_path}): {exc}")
             break
         actual_tokens = gen.total_tokens if gen.total_tokens > 0 else est_next
         token_window.append((time.monotonic(), actual_tokens))
@@ -200,12 +225,14 @@ def run_evaluation() -> list[dict[str, Any]]:
             "split": q_item["split"],
             "type": q_item["type"],
             "question": q_item["question"],
+            "evidence": gen.evidence,
             "answer": gen.answer,
             "grounded": gen.grounded,
             "abstained": gen.abstained,
             "supporting_chunk_indices": gen.supporting_chunk_indices,
             "provider_used": gen.provider_used,
             "model_used": gen.model_used,
+            "reasoning_effort": reasoning_effort,
             "fallback_used": gen.fallback_used,
             "total_tokens": actual_tokens,
             "retrieved_sources": [
@@ -224,21 +251,30 @@ def run_evaluation() -> list[dict[str, Any]]:
         entry["failures"] = failures
 
         results.append(entry)
-        OUT_PATH.write_text(
+        out_path.write_text(
             json.dumps(results, indent=2, ensure_ascii=False),
             encoding="utf-8",
         )
         print(
             f"[{qid}] {'PASS' if entry['passed'] else 'FAIL'} | "
-            f"provider={entry['provider_used']} ({entry['model_used']}) | "
-            f"tokens={actual_tokens} | fallback={entry['fallback_used']}"
+            f"provider={entry['provider_used']} ({entry['model_used']}, effort={reasoning_effort}) | "
+            f"tokens={actual_tokens}"
         )
 
     return results
 
 
 if __name__ == "__main__":
-    all_res = run_evaluation()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", type=Path, default=OUT_PATH)
+    parser.add_argument("--effort", type=str, default=settings.GROQ_REASONING_EFFORT)
+    parser.add_argument("--ids", type=str, default="")
+    args = parser.parse_args()
+
+    q_ids = {s.strip() for s in args.ids.split(",") if s.strip()} or None
+    all_res = run_evaluation(out_path=args.out, reasoning_effort=args.effort, question_ids=q_ids)
     providers = sorted({f"{r['provider_used']}:{r['model_used']}" for r in all_res})
     print(f"\nProviders/Models used: {providers}")
 

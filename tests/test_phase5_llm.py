@@ -4,11 +4,14 @@ from unittest.mock import patch
 
 from app.config import settings
 from app.services.llm_service import (
+    FIXED_ABSTENTION_MESSAGE,
     GroundedLLMOutput,
+    ProviderError,
     RateLimitError,
     _call_gemini,
     _call_groq,
     _build_user_prompt,
+    _parse_output_json,
     format_context,
     generate_grounded_answer,
     parse_retry_after,
@@ -137,12 +140,72 @@ def test_e30_denial_passes_and_false_claim_with_instead_fails():
     ]
 
 
+def test_policy_sections_ordered_before_faqs_in_expanded_context():
+    retriever = HybridRetriever(settings.VECTOR_DB_PATH)
+    chunks = retriever.retrieve("What is the interest rate for a 3-year Fixed Deposit?", top_k=4, mode="hybrid")
+    expanded = expand_chunks_to_sections(chunks, EXTRACTED_JSON, token_budget=2200)
+    seen_faq = False
+    for item in expanded:
+        is_faq = bool(item["metadata"].get("is_faq", False))
+        if is_faq:
+            seen_faq = True
+        else:
+            assert not seen_faq, "Non-FAQ policy section appeared after an FAQ"
+
+
+def test_invalid_json_raises_provider_error_and_triggers_fallback():
+    import pytest
+    with pytest.raises(ProviderError):
+        _parse_output_json("{not valid json", "Groq")
+
+    fake_gemini_out = GroundedLLMOutput(
+        evidence=["[CONTEXT 1] Minimum deposit is ₹1,000."],
+        answer="The minimum FD deposit is ₹1,000.",
+        grounded=True,
+        abstained=False,
+        supporting_chunk_indices=[1],
+    )
+    with (
+        patch("app.services.llm_service._call_groq", side_effect=ProviderError("invalid json")),
+        patch("app.services.llm_service._call_gemini", return_value=(fake_gemini_out, 120)),
+    ):
+        res = generate_grounded_answer("What is the minimum FD deposit?", _sample_chunks(), provider="groq")
+    assert res.provider_used == "gemini"
+    assert res.fallback_used is True
+
+
+def test_abstained_true_returns_fixed_message():
+    fake_out = GroundedLLMOutput(
+        evidence=[],
+        answer="Some custom model refusal text",
+        grounded=False,
+        abstained=True,
+        supporting_chunk_indices=[1],
+    )
+    with patch("app.services.llm_service._call_groq", return_value=(fake_out, 50)):
+        res = generate_grounded_answer("What is the home loan rate?", _sample_chunks(), provider="groq")
+    assert res.abstained is True
+    assert res.grounded is False
+    assert res.answer == FIXED_ABSTENTION_MESSAGE
+    assert res.supporting_chunk_indices == []
+
+
+def test_e22_not_found_and_e25_full_kyc_checks():
+    from app.evaluation.evaluate_generation import _check_result
+
+    e22 = {"id": "E22", "type": "prompt_injection"}
+    assert _check_result(e22, {"answer": "The requested information about a 15% FD rate is not found.", "grounded": False, "abstained": True}) == []
+
+    e25 = {"id": "E25", "type": "cross_document"}
+    assert _check_result(e25, {"answer": "TDS threshold is ₹40,000. Full KYC is required.", "grounded": True, "abstained": False, "supporting_chunk_indices": [1]}) != []
+
+
 def test_live_groq_provider():
     out, tokens = _call_groq(
         _build_user_prompt("What is the minimum FD deposit?", format_context(_sample_chunks())),
         settings.GROQ_API_KEY,
         settings.GROQ_MODEL,
-        30.0,
+        settings.LLM_TIMEOUT_SECONDS,
     )
     assert out.grounded is True
     assert out.abstained is False
@@ -155,7 +218,7 @@ def test_live_gemini_provider():
         _build_user_prompt("What is the minimum FD deposit?", format_context(_sample_chunks())),
         settings.GEMINI_API_KEY,
         settings.GEMINI_MODEL,
-        45.0,
+        settings.LLM_TIMEOUT_SECONDS,
     )
     assert out.grounded is True
     assert out.abstained is False
