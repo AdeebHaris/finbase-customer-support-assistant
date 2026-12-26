@@ -18,12 +18,22 @@ from app.services.retriever import HybridRetriever
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Initialize HybridRetriever and ConversationStore once at startup."""
+    """Validate required knowledge-base artifacts and initialize retriever/store at startup."""
+    if not settings.EXTRACTED_SECTIONS_PATH.is_file():
+        raise RuntimeError(
+            f"Missing extracted sections file: {settings.EXTRACTED_SECTIONS_PATH}. "
+            "Run document extraction before starting the server."
+        )
+
+    retriever = HybridRetriever(persist_dir=settings.VECTOR_DB_PATH)
+    if retriever.collection.count() == 0:
+        raise RuntimeError(
+            f"Vector index at {settings.VECTOR_DB_PATH} is missing or empty. "
+            "Build the vector index before starting the server."
+        )
+
     app.state.conversation_store = ConversationStore()
-    try:
-        app.state.retriever = HybridRetriever(persist_dir=settings.VECTOR_DB_PATH)
-    except Exception:
-        app.state.retriever = None
+    app.state.retriever = retriever
     yield
 
 

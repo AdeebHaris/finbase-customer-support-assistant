@@ -189,3 +189,57 @@ def test_run_chat_turn_followup_re_retrieves_and_cites():
     )
     assert len(res2.sources) == 1
     assert res2.sources[0].section == "Section 1: FD Interest Rates"
+
+
+def test_run_chat_turn_expands_split_section_from_extracted_sections_path():
+    store = ConversationStore()
+    partial_chunk = {
+        "id": "partial_sec1",
+        "text": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nTenure Bucket: 3 years to 5 years | Regular Customer Rate (p.a.): 7.00% p.a.",
+        "metadata": {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 1,
+            "category": "fixed_deposits_wealth",
+            "clauses": "",
+            "is_faq": False,
+        },
+        "vector_score": 0.65,
+    }
+    mock_retriever = MagicMock()
+    mock_retriever.retrieve.return_value = [partial_chunk]
+
+    captured_chunks = {}
+
+    def _fake_generate(question, chunks, **kwargs):
+        captured_chunks["chunks"] = chunks
+        return LLMGenerationResult(
+            evidence=["[CONTEXT 1] 1 year to less than 2 years: 7.50% p.a."],
+            answer="The regular 1-year FD rate is 7.50% p.a.",
+            grounded=True,
+            abstained=False,
+            supporting_chunk_indices=[1],
+            provider_used="gemini",
+            model_used="gemini-3.5-flash-lite",
+            fallback_used=False,
+            total_tokens=150,
+        )
+
+    with patch(
+        "app.services.conversation_service.generate_grounded_answer",
+        side_effect=_fake_generate,
+    ):
+        res = run_chat_turn(
+            question="What is the standard 1-year FD interest rate?",
+            conversation_id=None,
+            retriever=mock_retriever,
+            store=store,
+            provider="gemini",
+        )
+
+    expanded = captured_chunks["chunks"]
+    assert len(expanded) == 1
+    assert "1 year to less than 2 years" in expanded[0]["text"]
+    assert "7.50% p.a." in expanded[0]["text"]
+    assert res.sources[0].document == "sample_1.pdf"
+    assert "Section 1:" in res.sources[0].section

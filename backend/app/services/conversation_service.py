@@ -234,10 +234,9 @@ def run_chat_turn(
         top_k=settings.RETRIEVAL_TOP_K,
         mode=settings.RETRIEVAL_MODE,
     )
-    extracted_json = settings.DATA_DIR / "cleaned_sections.json"
     expanded_chunks = expand_chunks_to_sections(
         raw_chunks,
-        extracted_json_path=extracted_json,
+        extracted_json_path=settings.EXTRACTED_SECTIONS_PATH,
         token_budget=settings.CONTEXT_TOKEN_BUDGET,
     )
 

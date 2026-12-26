@@ -23,7 +23,7 @@ from app.services.retriever import HybridRetriever, expand_chunks_to_sections
 EVAL_DIR = Path(__file__).resolve().parent
 QUESTIONS_PATH = EVAL_DIR / "test_questions.json"
 OUT_PATH = EVAL_DIR / "phase5_eval_results.json"
-EXTRACTED_JSON = settings.DATA_DIR / "extracted" / "cleaned_sections.json"
+EXTRACTED_JSON = settings.EXTRACTED_SECTIONS_PATH
 
 TPM_LIMIT = 8000
 TPM_SAFE_CEILING = 6200  # Leave headroom for prompt + completion

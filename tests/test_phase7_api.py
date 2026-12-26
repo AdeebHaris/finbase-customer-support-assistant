@@ -176,3 +176,20 @@ def test_chat_error_handling_rate_limit_timeout_and_provider_error():
             ):
                 r503 = client.post("/api/chat", json={"question": "UPI limit?"})
                 assert r503.status_code == 503
+
+
+def test_startup_fails_loudly_when_extracted_sections_or_vector_index_missing(tmp_path):
+    import pytest
+    from app.config import settings
+
+    missing_json = tmp_path / "missing_cleaned_sections.json"
+    with patch.object(settings, "EXTRACTED_SECTIONS_PATH", missing_json):
+        with pytest.raises(RuntimeError, match="Missing extracted sections file"):
+            with TestClient(app):
+                pass
+
+    empty_retriever = _make_mock_retriever(chunk_count=0)
+    with patch("app.main.HybridRetriever", return_value=empty_retriever):
+        with pytest.raises(RuntimeError, match="Vector index.*missing or empty"):
+            with TestClient(app):
+                pass

@@ -169,7 +169,7 @@ def _load_section_lookup(extracted_json_path: Path) -> tuple[dict[tuple[str, str
     - faq_map: (source, first_clause) -> single FAQ record (never whole Section 23)
     """
     if not extracted_json_path.exists():
-        return {}, {}
+        raise FileNotFoundError(f"Extracted sections file not found: {extracted_json_path}")
     records = json.loads(extracted_json_path.read_text(encoding="utf-8"))
     non_faq_map: dict[tuple[str, str], dict[str, Any]] = {}
     faq_map: dict[tuple[str, str], dict[str, Any]] = {}

@@ -22,6 +22,7 @@ class Settings:
 
     VECTOR_DB_PATH: Path = (BASE_DIR / os.getenv("VECTOR_DB_PATH", "./vector_store")).resolve()
     DATA_DIR: Path = (BASE_DIR / "data").resolve()
+    EXTRACTED_SECTIONS_PATH: Path = (DATA_DIR / "extracted" / "cleaned_sections.json").resolve()
     FRONTEND_URL: str = os.getenv("FRONTEND_URL", "http://localhost:5173").strip()
 
     RETRIEVAL_MODE: str = "hybrid"
