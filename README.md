@@ -160,7 +160,7 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 | `700 / 100` | 148 | 0.5395 | 0.9474 | 0.6360 | 0.4286 | 0.9286 | 0.8333 |
 | `900 / 150` | 128 | 0.4605 | 0.9474 | 0.6886 | 0.4286 | 0.9286 | 0.8333 |
 
-*(For comparison, `500 / 50` vector-only at `K=4` scored Tuning `P@4=0.5526`, `R@4=1.0000`, `MRR=0.7018` and Held-out `P@4=0.5357`, `R@4=0.9286`, `MRR=0.8571`; hybrid search was chosen for exact keyword recall on terms like `GST` and `₹500`.)*
+*(For comparison, `500 / 50` vector-only at `K=4` scored Tuning `P@4=0.5526`, `R@4=1.0000`, `MRR=0.7018` and Held-out `P@4=0.5357`, `R@4=0.9286`, `MRR=0.8571`. Hybrid had slightly higher precision and MRR on the tuning set, with equal recall. Vector-only did better on held-out precision and MRR, so with this small test set there is no clear winner.)*
 
 ### Generation — Groq (`openai/gpt-oss-120b`, `phase5_eval_results.json`)
 - **Automated checks**: `26/30` passed (`18/22` tuning, `7/7` clean held-out, `E25` PASS).
