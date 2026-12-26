@@ -1,0 +1,191 @@
+"""
+Phase 6 mocked unit tests for metadata-only citations, follow-up rewriting,
+and end-to-end conversation turns. Never calls external APIs.
+"""
+
+from unittest.mock import MagicMock, patch
+
+from app.services.citation_service import build_citations
+from app.services.conversation_service import (
+    ConversationStore,
+    rewrite_followup_query,
+    run_chat_turn,
+)
+from app.services.llm_service import LLMGenerationResult, ProviderError, RateLimitError
+
+
+SAMPLE_CHUNKS = [
+    {
+        "id": "c1",
+        "text": "Senior citizens earn 7.50% p.a. for 1-year Fixed Deposits.",
+        "metadata": {
+            "source": "sample_1.pdf",
+            "section": "Section 1: FD Interest Rates",
+            "page": "2",
+            "category": "Fixed Deposits",
+            "clauses": "FD-01",
+        },
+        "vector_score": 0.72,
+    },
+    {
+        "id": "c2",
+        "text": "Senior citizens earn 7.50% p.a. for 1-year Fixed Deposits (table).",
+        "metadata": {
+            "source": "sample_1.pdf",
+            "section": "Section 1: FD Interest Rates",
+            "page": "2",
+            "category": "Fixed Deposits",
+            "clauses": "FD-02",
+        },
+        "vector_score": 0.68,
+    },
+    {
+        "id": "c3",
+        "text": "Minimum FD deposit is ₹1,000.",
+        "metadata": {
+            "source": "sample_1.pdf",
+            "section": "Section 3: FD Eligibility",
+            "page": "4",
+            "category": "Fixed Deposits",
+            "clauses": "",
+        },
+        "vector_score": 0.61,
+    },
+]
+
+
+def test_citations_built_from_metadata_only():
+    # Even if indices include duplicates or out-of-range, only valid unique metadata is returned
+    citations = build_citations(
+        chunks=SAMPLE_CHUNKS,
+        supporting_chunk_indices=[1, 2, 3, 99],
+        abstained=False,
+    )
+    assert len(citations) == 2
+    assert citations[0].document == "sample_1.pdf"
+    assert citations[0].section == "Section 1: FD Interest Rates"
+    assert citations[0].page == "2"
+    assert citations[1].document == "sample_1.pdf"
+    assert citations[1].section == "Section 3: FD Eligibility"
+    assert citations[1].page == "4"
+
+
+def test_citations_empty_on_abstention():
+    citations = build_citations(
+        chunks=SAMPLE_CHUNKS,
+        supporting_chunk_indices=[1, 3],
+        abstained=True,
+    )
+    assert citations == []
+
+
+def test_rewrite_skipped_when_no_history():
+    with patch("app.services.conversation_service._call_groq_rewrite") as mock_groq, patch(
+        "app.services.conversation_service._call_gemini_rewrite"
+    ) as mock_gem:
+        out = rewrite_followup_query("What is the FD rate?", history=[], provider="groq")
+    assert out == "What is the FD rate?"
+    mock_groq.assert_not_called()
+    mock_gem.assert_not_called()
+
+
+def test_rewrite_followup_fallback_and_safe_default():
+    history = [
+        {"role": "user", "content": "What is the 1-year FD rate?"},
+        {"role": "assistant", "content": "The 1-year FD rate is 7.00% p.a."},
+    ]
+    # Primary rate-limits -> falls back to secondary
+    with patch(
+        "app.services.conversation_service._call_groq_rewrite",
+        side_effect=RateLimitError("429", is_daily_limit=True),
+    ), patch(
+        "app.services.conversation_service._call_gemini_rewrite",
+        return_value="What is the 1-year FD rate for a 65-year-old senior citizen?",
+    ):
+        rewritten = rewrite_followup_query(
+            "What would my 65-year-old father get?",
+            history=history,
+            provider="groq",
+        )
+    assert rewritten == "What is the 1-year FD rate for a 65-year-old senior citizen?"
+
+    # Both fail -> safely returns original question without crashing
+    with patch(
+        "app.services.conversation_service._call_groq_rewrite",
+        side_effect=ProviderError("down"),
+    ), patch(
+        "app.services.conversation_service._call_gemini_rewrite",
+        side_effect=ProviderError("down"),
+    ):
+        fallback_q = rewrite_followup_query(
+            "What about premature withdrawal?",
+            history=history,
+            provider="groq",
+        )
+    assert fallback_q == "What about premature withdrawal?"
+
+
+def test_run_chat_turn_followup_re_retrieves_and_cites():
+    store = ConversationStore()
+    mock_retriever = MagicMock()
+    mock_retriever.retrieve.return_value = [SAMPLE_CHUNKS[0], SAMPLE_CHUNKS[2]]
+
+    turn1_llm = LLMGenerationResult(
+        evidence=["[CONTEXT 1] 1-year FD is 7.00% p.a."],
+        answer="The 1-year FD rate is 7.00% p.a.",
+        grounded=True,
+        abstained=False,
+        supporting_chunk_indices=[1],
+        provider_used="gemini",
+        model_used="gemini-3.5-flash-lite",
+        fallback_used=False,
+        total_tokens=200,
+    )
+    turn2_llm = LLMGenerationResult(
+        evidence=["[CONTEXT 1] Senior citizens earn 7.50% p.a."],
+        answer="For a 65-year-old senior citizen, the 1-year FD rate is 7.50% p.a.",
+        grounded=True,
+        abstained=False,
+        supporting_chunk_indices=[1],
+        provider_used="gemini",
+        model_used="gemini-3.5-flash-lite",
+        fallback_used=False,
+        total_tokens=220,
+    )
+
+    with patch(
+        "app.services.conversation_service.expand_chunks_to_sections",
+        side_effect=lambda chunks, **kwargs: chunks,
+    ), patch(
+        "app.services.conversation_service.generate_grounded_answer",
+        side_effect=[turn1_llm, turn2_llm],
+    ), patch(
+        "app.services.conversation_service._call_gemini_rewrite",
+        return_value="What is the 1-year FD rate for a 65-year-old senior citizen?",
+    ):
+        res1 = run_chat_turn(
+            question="What is the 1-year FD rate?",
+            conversation_id="sess_1",
+            retriever=mock_retriever,
+            store=store,
+            provider="gemini",
+        )
+        res2 = run_chat_turn(
+            question="What would my 65-year-old father get?",
+            conversation_id="sess_1",
+            retriever=mock_retriever,
+            store=store,
+            provider="gemini",
+        )
+
+    assert res1.conversation_id == "sess_1"
+    assert res1.standalone_query == "What is the 1-year FD rate?"
+    assert len(res1.sources) == 1
+    assert res1.sources[0].document == "sample_1.pdf"
+
+    assert res2.standalone_query == "What is the 1-year FD rate for a 65-year-old senior citizen?"
+    assert mock_retriever.retrieve.call_args_list[1].args[0] == (
+        "What is the 1-year FD rate for a 65-year-old senior citizen?"
+    )
+    assert len(res2.sources) == 1
+    assert res2.sources[0].section == "Section 1: FD Interest Rates"
