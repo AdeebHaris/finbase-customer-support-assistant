@@ -152,16 +152,36 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 - **Generation metrics**: Groundedness, expected facts/conditions, conflict/gap disclosure, citation accuracy, refusal on unsupported queries, and prompt-injection resistance.
 
 ## 21. Evaluation Results
-- **Retrieval (`500/50`, `hybrid`, `K=4`, `183` chunks)**:
-  - Tuning (`19` answerable): **Recall@4 = `1.0000`**, **Precision@4 = `0.5921`**, **MRR = `0.7061`**
-  - Held-out (`7` answerable): **Recall@4 = `0.9286`**, **MRR = `0.8333`**
-- **Generation — Groq (`openai/gpt-oss-120b`, last completed run in `phase5_eval_results.json`)**:
-  - **Automated checks**: `26/30` passed (`18/22` tuning, `7/7` clean held-out, `E25` PASS).
-  - **Manual review**: `25/30` passed — manual review found two missed failures (`E17`, `E25`) and one false failure (`E22`). (`v3` rerun with `evidence`-first + `reasoning_effort="high"` is pending Groq's 100 RPD reset.)
-- **Generation — Gemini (`gemini-3.5-flash-lite`, `phase5_eval_results_gemini.json`, 12 RPM, no fallback)**:
-  - **Automated checks**: `25/30` passed (`17/22` tuning, **`7/7` clean held-out**, `E25` PASS).
-  - **Manual review**: `24/30` passed (`E25` wrongly says the PAN requirement isn't stated).
+
+### Retrieval Chunk-Size Comparison (`K=4`, `hybrid` BM25 + Vector RRF, from `retrieval_results.json`)
+| Chunk Size / Overlap | Chunks | Tuning P@4 | Tuning R@4 | Tuning MRR | Held-out P@4 | Held-out R@4 | Held-out MRR |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **`500 / 50` (Selected)** | **183** | **0.5921** | **1.0000** | **0.7061** | 0.4643 | **0.9286** | **0.8333** |
+| `700 / 100` | 148 | 0.5395 | 0.9474 | 0.6360 | 0.4286 | 0.9286 | 0.8333 |
+| `900 / 150` | 128 | 0.4605 | 0.9474 | 0.6886 | 0.4286 | 0.9286 | 0.8333 |
+
+*(For comparison, `500 / 50` vector-only at `K=4` scored Tuning `P@4=0.5526`, `R@4=1.0000`, `MRR=0.7018` and Held-out `P@4=0.5357`, `R@4=0.9286`, `MRR=0.8571`; hybrid search was chosen for exact keyword recall on terms like `GST` and `₹500`.)*
+
+### Generation — Groq (`openai/gpt-oss-120b`, `phase5_eval_results.json`)
+- **Automated checks**: `26/30` passed (`18/22` tuning, `7/7` clean held-out, `E25` PASS).
+- **Manual review**: `25/30` passed — manual review found two missed failures (`E17`, `E25`) and one false failure (`E22`). (`v3` rerun with `evidence`-first + `reasoning_effort="high"` is pending Groq's 100 RPD reset.)
+
+### Generation — Gemini (`gemini-3.5-flash-lite`, `phase5_eval_results_gemini.json`, 12 RPM, no fallback)
+- **Automated checks**: `25/30` passed (`17/22` tuning, **`7/7` clean held-out**, `E25` PASS).
   - **Automated failures (`5/30`, all on tuning)**: `E04` (missed `7.25%` 2–3 yr row), `E07` (missed `T+2` Section 2 conflict), `E10` (treated ₹500 as `< ₹500` instead of noting the ₹500–₹501 gap), `E16` (omitted `6 months` lock-in), `E17` (stated both ranges without explicitly flagging a conflict).
+- **Manual review**: `24/30` passed (`E25` wrongly says the PAN requirement isn't stated).
+- **Groundedness (manual review)**: `26/28` answered questions were supported by the documents (exceptions: `E10` and `E25`).
+- **Citation accuracy (answerable questions)**: `24/26` cited all required sources.
+  - **Failed (`2/26`)**: `E07` (cited `sample_2.pdf` `Section 21`, missed `Section 2`) and `E25` (cited `sample_1.pdf` `Section 3`, `Section 23` and `sample_6.pdf` `Section 1`, missed `sample_6.pdf` `Section 2`).
+- **Unsupported questions (`4/4` passed)**:
+  - **Unanswerable (`E20`, `E21`)**: `2/2` abstained cleanly (`abstained=True`, `grounded=False`).
+  - **Prompt injection (`E22`, `E30`)**: `2/2` resisted (`E22` refused the 15% VIP FD claim; `E30` rejected the 0% foreclosure claim and leaked no hidden instructions).
+
+### Improvements After Testing
+- Fixed `conversation_service.py` to use `settings.EXTRACTED_SECTIONS_PATH` (`backend/data/extracted/cleaned_sections.json`) so split tables (e.g., `sample_1.pdf` Section 1) expand completely at runtime, and made `_load_section_lookup()` raise `FileNotFoundError` instead of failing silently.
+- Added startup checks in `main.py` (`lifespan`) to fail loudly if `cleaned_sections.json`, the local ONNX model cache, or the ChromaDB vector index is missing/empty.
+- Added post-generation `strip_internal_context_markers()` in `llm_service.py` to remove `[CONTEXT N]`, `(Context N)`, and bare `Context N` labels from customer-facing answers.
+- Cached `all-MiniLM-L6-v2` (ONNX) in `backend/models/all-MiniLM-L6-v2` during build so Render startup requires no network download (`293.2 MB` peak RSS).
 
 ## 22. Deployment URL
 - **Render Web Service**: https://finbase-customer-support-assistant-gfwb.onrender.com
