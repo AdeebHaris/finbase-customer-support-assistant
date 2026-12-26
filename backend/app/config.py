@@ -25,9 +25,12 @@ class Settings:
 
     RETRIEVAL_MODE: str = "hybrid"
     RETRIEVAL_TOP_K: int = 4
-    # Conservative vector-similarity floor; LLM also abstains when context lacks support
-    RELEVANCE_THRESHOLD: float = 0.40
-    LLM_TIMEOUT_SECONDS: float = 30.0
+    # Low sanity floor only; LLM decides refusals from expanded context
+    RELEVANCE_THRESHOLD: float = 0.25
+    # Context budget in estimated tokens (~4 chars/token) to stay well under Groq's 8,000 TPM
+    CONTEXT_TOKEN_BUDGET: int = 2200
+    LLM_TIMEOUT_SECONDS: float = 45.0
 
 
 settings = Settings()
+

@@ -1,12 +1,22 @@
-"""Tests for Phase 5 dual-provider LLM service, abstention, and rate-limit fallback."""
+"""Tests for Phase 5 context expansion, 429 Retry-After parsing, fallback, and live providers."""
 
 from unittest.mock import patch
 
+from app.config import settings
 from app.services.llm_service import (
     GroundedLLMOutput,
     RateLimitError,
+    _call_gemini,
+    _call_groq,
+    _build_user_prompt,
+    format_context,
     generate_grounded_answer,
+    parse_retry_after,
 )
+from app.services.retriever import HybridRetriever, expand_chunks_to_sections
+
+
+EXTRACTED_JSON = settings.DATA_DIR / "extracted" / "cleaned_sections.json"
 
 
 def _sample_chunks(vec_score: float = 0.72) -> list[dict]:
@@ -14,7 +24,7 @@ def _sample_chunks(vec_score: float = 0.72) -> list[dict]:
         {
             "id": "c1",
             "text": "Section 1: FinBase offers digital Fixed Deposits starting with a minimum deposit of ₹1,000.",
-            "metadata": {"source": "sample_1.pdf", "page": 1, "section": "Section 1:"},
+            "metadata": {"source": "sample_1.pdf", "page": 1, "section": "Section 1:", "is_faq": False},
             "vector_score": vec_score,
             "bm25_score": 10.0,
             "score": 0.03,
@@ -22,11 +32,38 @@ def _sample_chunks(vec_score: float = 0.72) -> list[dict]:
     ]
 
 
+def test_faq_expands_only_to_its_own_qa_not_whole_section_23():
+    retriever = HybridRetriever(settings.VECTOR_DB_PATH)
+    chunks = retriever.retrieve("Can I trade Bitcoin on FinBase?", top_k=4, mode="hybrid")
+    expanded = expand_chunks_to_sections(chunks, EXTRACTED_JSON, token_budget=2200)
+    faq_items = [e for e in expanded if e["metadata"].get("is_faq")]
+    for item in faq_items:
+        # Must contain only 1 FAQ (not all 10 Q-blocks of Section 23)
+        assert item["text"].count("Q0") <= 1
+        assert "Instrument Category:" not in item["text"]
+
+
+def test_expand_skips_section_exceeding_budget_instead_of_cutting():
+    retriever = HybridRetriever(settings.VECTOR_DB_PATH)
+    chunks = retriever.retrieve("What is the minimum FD deposit and senior citizen rate?", top_k=4, mode="hybrid")
+    # Tiny budget forces skipping subsequent sections rather than truncating them
+    expanded = expand_chunks_to_sections(chunks, EXTRACTED_JSON, token_budget=250)
+    assert len(expanded) >= 1
+    assert len(expanded) < 4
+
+
+def test_parse_retry_after_header_and_body():
+    assert parse_retry_after({"Retry-After": "12"}, "") == 12.0
+    assert parse_retry_after(None, "Please try again in 24.5s.") == 24.5
+    assert parse_retry_after(None, "Please try again in 1m10.5s.") == 70.5
+    assert parse_retry_after(None, "Please try again in 500ms.") == 0.5
+
+
 def test_abstains_below_relevance_threshold():
     res = generate_grounded_answer(
         "What is the 30-year home loan rate?",
-        _sample_chunks(vec_score=0.25),
-        relevance_threshold=0.40,
+        _sample_chunks(vec_score=0.10),
+        relevance_threshold=0.25,
     )
     assert res.abstained is True
     assert res.grounded is False
@@ -41,8 +78,8 @@ def test_fallback_from_groq_to_gemini_on_rate_limit():
         supporting_chunk_indices=[1],
     )
     with (
-        patch("app.services.llm_service._call_groq", side_effect=RateLimitError("429")),
-        patch("app.services.llm_service._call_gemini", return_value=fake_gemini_out),
+        patch("app.services.llm_service._call_groq", side_effect=RateLimitError("429", retry_after=1.0)),
+        patch("app.services.llm_service._call_gemini", return_value=(fake_gemini_out, 150)),
         patch("app.services.llm_service.time.sleep", return_value=None),
     ):
         res = generate_grounded_answer(
@@ -65,8 +102,8 @@ def test_fallback_from_gemini_to_groq_on_rate_limit():
         supporting_chunk_indices=[1],
     )
     with (
-        patch("app.services.llm_service._call_gemini", side_effect=RateLimitError("429")),
-        patch("app.services.llm_service._call_groq", return_value=fake_groq_out),
+        patch("app.services.llm_service._call_gemini", side_effect=RateLimitError("429", retry_after=1.0)),
+        patch("app.services.llm_service._call_groq", return_value=(fake_groq_out, 150)),
         patch("app.services.llm_service.time.sleep", return_value=None),
     ):
         res = generate_grounded_answer(
@@ -78,3 +115,28 @@ def test_fallback_from_gemini_to_groq_on_rate_limit():
     assert res.model_used == "openai/gpt-oss-120b"
     assert res.fallback_used is True
     assert res.grounded is True
+
+
+def test_live_groq_provider():
+    out, tokens = _call_groq(
+        _build_user_prompt("What is the minimum FD deposit?", format_context(_sample_chunks())),
+        settings.GROQ_API_KEY,
+        settings.GROQ_MODEL,
+        30.0,
+    )
+    assert out.grounded is True
+    assert out.abstained is False
+    assert "1,000" in out.answer
+    assert tokens > 0
+
+
+def test_live_gemini_provider():
+    out, tokens = _call_gemini(
+        _build_user_prompt("What is the minimum FD deposit?", format_context(_sample_chunks())),
+        settings.GEMINI_API_KEY,
+        settings.GEMINI_MODEL,
+        45.0,
+    )
+    assert out.grounded is True
+    assert out.abstained is False
+    assert "1,000" in out.answer
