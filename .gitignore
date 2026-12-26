@@ -9,9 +9,13 @@ __pycache__/
 .env
 backend/.env
 
-# Generated Vector Store (rebuilt from PDFs on build/startup)
+# Generated Vector Store & Local ONNX Model Cache (rebuilt/downloaded during build)
 backend/vector_store/
 !backend/vector_store/.gitkeep
+backend/models/
+
+# Local assignment guide (keep locally, do not push)
+ASSIGNMENT_GUIDE.md
 
 # Frontend
 frontend/node_modules/

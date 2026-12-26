@@ -175,6 +175,8 @@ def run_evaluation(
     out_path: Path = OUT_PATH,
     reasoning_effort: str = settings.GROQ_REASONING_EFFORT,
     question_ids: set[str] | None = None,
+    provider: str | None = None,
+    rpm: float = 0.0,
 ) -> list[dict[str, Any]]:
     questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
     if question_ids is not None:
@@ -188,6 +190,8 @@ def run_evaluation(
     retriever = HybridRetriever(settings.VECTOR_DB_PATH)
     results: list[dict[str, Any]] = []
     token_window: deque[tuple[float, int]] = deque()
+    last_call_at: float | None = None
+    min_interval = (60.0 / rpm) if rpm > 0 else 0.0
     # Account for added evidence/reasoning tokens in pacing estimate
     reasoning_overhead = 950 if reasoning_effort == "high" else 650
 
@@ -210,12 +214,19 @@ def run_evaluation(
         )
 
         est_next = sum(max(1, len(c["text"]) // 3) for c in expanded) + reasoning_overhead
-        _pace_by_tokens(token_window, est_next)
+        if min_interval > 0 and last_call_at is not None:
+            gap = min_interval - (time.monotonic() - last_call_at)
+            if gap > 0:
+                time.sleep(gap)
+        if (provider or settings.LLM_PROVIDER).strip().lower() == "groq":
+            _pace_by_tokens(token_window, est_next)
 
         try:
+            last_call_at = time.monotonic()
             gen = generate_grounded_answer(
                 query_text,
                 expanded,
+                provider=provider,
                 allow_fallback=False,
                 reasoning_effort=reasoning_effort,
             )
@@ -280,10 +291,18 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, default=OUT_PATH)
     parser.add_argument("--effort", type=str, default=settings.GROQ_REASONING_EFFORT)
     parser.add_argument("--ids", type=str, default="")
+    parser.add_argument("--provider", type=str, default=None)
+    parser.add_argument("--rpm", type=float, default=0.0)
     args = parser.parse_args()
 
     q_ids = {s.strip() for s in args.ids.split(",") if s.strip()} or None
-    all_res = run_evaluation(out_path=args.out, reasoning_effort=args.effort, question_ids=q_ids)
+    all_res = run_evaluation(
+        out_path=args.out,
+        reasoning_effort=args.effort,
+        question_ids=q_ids,
+        provider=args.provider,
+        rpm=args.rpm,
+    )
     providers = sorted({f"{r['provider_used']}:{r['model_used']}" for r in all_res})
     print(f"\nProviders/Models used: {providers}")
 

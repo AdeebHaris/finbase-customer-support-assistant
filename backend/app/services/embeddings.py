@@ -4,7 +4,10 @@ ONNX embedding wrapper using ChromaDB's built-in ONNXMiniLM_L6_V2
 avoids PyTorch and sentence-transformers to stay well within 512 MB RAM.
 """
 
+from pathlib import Path
 from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
+
+from app.config import settings
 
 EMBEDDING_MODEL_NAME = "all-MiniLM-L6-v2 (ONNX)"
 EMBEDDING_DIM = 384
@@ -17,8 +20,25 @@ def get_embedding_function() -> ONNXMiniLM_L6_V2:
     """Return a cached singleton instance of the ONNX MiniLM embedding function."""
     global _embedding_fn
     if _embedding_fn is None:
+        settings.ONNX_MODEL_PATH.mkdir(parents=True, exist_ok=True)
+        ONNXMiniLM_L6_V2.DOWNLOAD_PATH = settings.ONNX_MODEL_PATH
         _embedding_fn = ONNXMiniLM_L6_V2()
     return _embedding_fn
+
+
+def is_onnx_model_cached() -> bool:
+    """Return True if the extracted ONNX model files already exist in ONNX_MODEL_PATH."""
+    model_file = settings.ONNX_MODEL_PATH / ONNXMiniLM_L6_V2.EXTRACTED_FOLDER_NAME / "model.onnx"
+    return model_file.is_file()
+
+
+def ensure_onnx_model_downloaded() -> Path:
+    """Download/extract the ONNX model into settings.ONNX_MODEL_PATH during build."""
+    fn = get_embedding_function()
+    fn._download_model_if_not_exists()
+    # Trigger tokenizer + ONNX session initialization once
+    _ = fn(["warmup"])
+    return settings.ONNX_MODEL_PATH
 
 
 def count_tokens(text: str) -> int:

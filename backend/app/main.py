@@ -13,6 +13,7 @@ from fastapi.staticfiles import StaticFiles
 from app.config import settings
 from app.routes.chat import router as chat_router
 from app.services.conversation_service import ConversationStore
+from app.services.embeddings import is_onnx_model_cached
 from app.services.retriever import HybridRetriever
 
 
@@ -23,6 +24,12 @@ async def lifespan(app: FastAPI):
         raise RuntimeError(
             f"Missing extracted sections file: {settings.EXTRACTED_SECTIONS_PATH}. "
             "Run document extraction before starting the server."
+        )
+
+    if not is_onnx_model_cached():
+        raise RuntimeError(
+            f"ONNX embedding model not found at {settings.ONNX_MODEL_PATH}. "
+            "Run build-time indexing (python -m app.services.vector_store) before starting the server."
         )
 
     retriever = HybridRetriever(persist_dir=settings.VECTOR_DB_PATH)

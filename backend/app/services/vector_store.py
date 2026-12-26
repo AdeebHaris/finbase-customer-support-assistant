@@ -78,8 +78,12 @@ def index_chunks(
 
 if __name__ == "__main__":
     import json
+    from app.services.embeddings import ensure_onnx_model_downloaded
     from app.services.preprocessing import process_all_documents
     from app.services.chunking import chunk_records
+
+    model_path = ensure_onnx_model_downloaded()
+    print(f"ONNX embedding model cached at: {model_path}")
 
     base_dir = Path(__file__).resolve().parents[2]
     data_dir = base_dir / "data"
