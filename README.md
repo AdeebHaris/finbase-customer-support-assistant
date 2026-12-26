@@ -164,7 +164,7 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
   - **Automated failures (`5/30`, all on tuning)**: `E04` (missed `7.25%` 2–3 yr row), `E07` (missed `T+2` Section 2 conflict), `E10` (treated ₹500 as `< ₹500` instead of noting the ₹500–₹501 gap), `E16` (omitted `6 months` lock-in), `E17` (stated both ranges without explicitly flagging a conflict).
 
 ## 22. Deployment URL
-- **Render Web Service**: *(pending deployment — will be added once published on Render)*
+- **Render Web Service**: https://finbase-customer-support-assistant-gfwb.onrender.com
 - Build Command: `pip install -r backend/requirements.txt && cd frontend && npm ci && npm run build && cd .. && PYTHONPATH=backend python -m app.services.vector_store`
 - Start Command: `PYTHONPATH=backend uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 
