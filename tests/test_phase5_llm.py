@@ -226,12 +226,12 @@ def test_live_gemini_provider():
 
 
 def test_strips_internal_context_markers_from_answer():
-    from app.services.llm_service import GroundedLLMOutput
+    from app.services.llm_service import GroundedLLMOutput, strip_internal_context_markers
 
     sample_chunks = _sample_chunks()
     mocked_out = GroundedLLMOutput(
         evidence=["[CONTEXT 1] Minimum FD deposit is ₹1,000."],
-        answer="The minimum FD deposit is ₹1,000 [CONTEXT 1]. Senior citizens get extra [CONTEXT 1, 2].",
+        answer="The minimum FD deposit is ₹1,000 [CONTEXT 1]. Senior citizens get extra (Context 1, Context 2). Note Context 2 applies in this context.",
         grounded=True,
         abstained=False,
         supporting_chunk_indices=[1],
@@ -246,5 +246,12 @@ def test_strips_internal_context_markers_from_answer():
             provider="groq",
         )
     assert "[CONTEXT" not in res.answer
-    assert res.answer == "The minimum FD deposit is ₹1,000. Senior citizens get extra."
+    assert "(Context" not in res.answer
+    assert "Context 2" not in res.answer
+    assert res.answer == "The minimum FD deposit is ₹1,000. Senior citizens get extra. Note applies in this context."
     assert res.supporting_chunk_indices == [1]
+
+    # Direct checks for all three label styles
+    assert strip_internal_context_markers("Fee is ₹350 (Context 1).") == "Fee is ₹350."
+    assert strip_internal_context_markers("See Context 2 for details.") == "See for details."
+    assert strip_internal_context_markers("Rate is 7.50% [CONTEXT 3].") == "Rate is 7.50%."

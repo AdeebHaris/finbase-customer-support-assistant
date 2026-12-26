@@ -54,20 +54,20 @@ flowchart TD
 5. **Grounded Generation & Citations**: Generates structured JSON (`evidence`, `answer`, `grounded`, `abstained`, `supporting_chunk_indices`), strips internal `[CONTEXT N]` markers, and builds citations from retrieved chunk metadata.
 
 ## 8. Dataset Description
-Six FinBase policy and FAQ PDFs (`backend/data/sample_1.pdf` – `sample_6.pdf`):
-- `sample_1.pdf`: Fixed Deposits & Wealth (`6` unique sections, `10` unique FAQs)
-- `sample_2.pdf`: UPI & Payments (`8` unique sections, `10` unique FAQs)
-- `sample_3.pdf`: Credit Cards (`7` unique sections, `10` unique FAQs)
-- `sample_4.pdf`: Savings & Current Accounts (`7` unique sections, `10` unique FAQs)
-- `sample_5.pdf`: Personal Loans (`8` unique sections, `10` unique FAQs)
-- `sample_6.pdf`: Insurance & Compliance (`8` unique sections, `10` unique FAQs)
+Six FinBase policy and FAQ PDFs (`backend/data/sample_1.pdf` – `sample_6.pdf`, 25–26 pages each):
+- `sample_1.pdf` — **FinBase Fixed Deposits & Wealth Products Master Guidelines**: FD tenures, interest rates, senior citizen advantage, premature liquidation, and wealth FAQs (`8` unique sections, `10` unique FAQs).
+- `sample_2.pdf` — **FinBase Payments, UPI & Refund Settlement SOP**: UPI/IMPS/NEFT limits, failed-transaction reversal timelines, compensation rules, and payment FAQs (`5` unique sections, `10` unique FAQs).
+- `sample_3.pdf` — **FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement**: Credit card tiers, forex markup, late payment fees, GST, and card FAQs (`5` unique sections, `10` unique FAQs).
+- `sample_4.pdf` — **FinBase Digital Savings Accounts & Banking Operations Manual**: Savings account balances, interest tiers, transaction limits, and banking FAQs (`5` unique sections, `10` unique FAQs).
+- `sample_5.pdf` — **FinBase Personal Loans Master Policy & Operational Manual**: Eligibility, foreclosure charges, stamp duty, loan servicing, and loan FAQs (`11` unique sections, `10` unique FAQs).
+- `sample_6.pdf` — **FinBase KYC Verification, Compliance & Security Master Document**: KYC tiers, verification rules, security/compliance standards, and KYC FAQs (`10` unique sections, `10` unique FAQs).
 
 Known source-document quirks, gaps, and conflicts (e.g., overlapping 3-year FD rows, missing ₹500 exact late-fee tier, two stamp duty ranges, and T+2 vs T+3/T+5 reversal timelines) are documented in [DATA_ISSUES.md](DATA_ISSUES.md).
 
 ## 9. Document Preprocessing
 - **Hybrid PDF Extraction**: PyMuPDF extracts text blocks excluding table bounding boxes; `pdfplumber` extracts tables into `Header: Value | ...` rows and carries headers across page breaks.
 - **Glyph & Typo Handling**: Restores missing `₹` symbols extracted as `I`/`n` before digits and flags malformed source amounts (`₹5,00,0`, `₹1,00,0`) as unclear without altering source facts.
-- **Deduplication**: Merges repeated boilerplate sections and rotating-footer FAQs (`732` raw records → `104` deduplicated records: `44` sections + `60` FAQs) while preserving all clause codes and page numbers in metadata.
+- **Deduplication**: Merges repeated boilerplate sections and rotating-footer FAQs (`732` raw records across all 6 PDFs: `122 + 121 + 121 + 121 + 124 + 123` → `104` deduplicated records: `44` unique sections + `60` unique FAQs) while preserving all clause codes and page numbers in metadata.
 
 ## 10. Chunking Strategy
 - `chunk_size = 500` characters, `chunk_overlap = 50` characters (`183` total chunks).
@@ -156,11 +156,12 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
   - Tuning (`19` answerable): **Recall@4 = `1.0000`**, **Precision@4 = `0.5921`**, **MRR = `0.7061`**
   - Held-out (`7` answerable): **Recall@4 = `0.9286`**, **MRR = `0.8333`**
 - **Generation — Groq (`openai/gpt-oss-120b`, last completed run in `phase5_eval_results.json`)**:
-  - **Automated checks**: `26/30` passed (`18/22` tuning, `7/7` clean held-out, `E25` PASS)
-  - **Manual review**: `25/30` passed (manual review caught an additional failure not flagged by the earlier automated check; `v3` rerun with `evidence`-first + `reasoning_effort="high"` is pending Groq's 100 RPD reset).
+  - **Automated checks**: `26/30` passed (`18/22` tuning, `7/7` clean held-out, `E25` PASS).
+  - **Manual review**: `25/30` passed — manual review found two missed failures (`E17`, `E25`) and one false failure (`E22`). (`v3` rerun with `evidence`-first + `reasoning_effort="high"` is pending Groq's 100 RPD reset.)
 - **Generation — Gemini (`gemini-3.5-flash-lite`, `phase5_eval_results_gemini.json`, 12 RPM, no fallback)**:
-  - **Total**: `25/30` passed (`17/22` tuning, **`7/7` clean held-out**, `E25` PASS)
-  - **Failures (`5/30`, all on tuning)**: `E04` (missed `7.25%` 2–3 yr row), `E07` (missed `T+2` Section 2 conflict), `E10` (treated ₹500 as `< ₹500` instead of noting the ₹500–₹501 gap), `E16` (omitted `6 months` lock-in), `E17` (stated both ranges without explicitly flagging a conflict).
+  - **Automated checks**: `25/30` passed (`17/22` tuning, **`7/7` clean held-out**, `E25` PASS).
+  - **Manual review**: `24/30` passed (`E25` wrongly says the PAN requirement isn't stated).
+  - **Automated failures (`5/30`, all on tuning)**: `E04` (missed `7.25%` 2–3 yr row), `E07` (missed `T+2` Section 2 conflict), `E10` (treated ₹500 as `< ₹500` instead of noting the ₹500–₹501 gap), `E16` (omitted `6 months` lock-in), `E17` (stated both ranges without explicitly flagging a conflict).
 
 ## 22. Deployment URL
 - **Render Web Service**: *(pending deployment — will be added once published on Render)*
@@ -168,9 +169,13 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 - Start Command: `PYTHONPATH=backend uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 
 ## 23. Limitations
-- Conversation memory is in-memory (`ConversationStore`) and resets on server restart or across multiple workers.
-- Free-tier LLM rate limits (Groq `100 RPD` / `8,000 TPM`, Gemini `15 RPM` free tier) constrain high-volume traffic.
-- `gemini-3.5-flash-lite` occasionally misses secondary table rows or subtle conflict phrasing on edge cases (`25/30` vs `7/7` clean held-out).
+- **Edge-case answer gaps (`gemini-3.5-flash-lite`)**:
+  - A 3-year FD question may show only one rate row (`7.00%` / `7.50%`) instead of also noting the overlapping `2 years to 3 years` row (`7.25%` / `7.75%`).
+  - A personal loan foreclosure answer may omit the initial 6-month lock-in rule.
+  - A ₹500 credit card balance late-fee question may be answered as ₹0 (`< ₹500` tier) instead of pointing out the gap between `< ₹500` and `₹501`.
+  - A payment compensation (`T+2` vs `T+3`/`T+5`) or stamp duty (`₹150–₹350` vs `₹150–₹400`) conflict may state one side or both ranges without explicitly flagging the discrepancy.
+- **In-memory session store**: Conversation memory (`ConversationStore`) resets on server restart or across multiple workers.
+- **Free-tier rate limits**: Groq (`100 RPD` / `8,000 TPM`) and Gemini (`15 RPM` free tier) limit high-volume traffic.
 
 ## 24. Future Improvements
 - Persist conversation sessions in Redis or Postgres if horizontal scaling is needed.

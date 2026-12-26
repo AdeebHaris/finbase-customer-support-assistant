@@ -141,11 +141,19 @@ def _build_user_prompt(question: str, context: str) -> str:
 
 
 def strip_internal_context_markers(answer: str) -> str:
-    """Remove internal [CONTEXT N] markers from customer-facing answer text."""
+    """Remove internal [CONTEXT N], (Context N), and bare Context N labels from answer text."""
+    # Bracketed or parenthesized forms: [CONTEXT 3], (Context 1), (Context 1, Context 2), etc.
     cleaned = re.sub(
-        r"\s*\[CONTEXT\s+\d+(?:\s*(?:,|and)\s*(?:CONTEXT\s*)?\d+)*\]",
+        r"\s*[\(\[]\s*CONTEXT\s+\d+(?:\s*(?:,|and|&)\s*(?:CONTEXT\s*)?\d+)*\s*[\)\]]",
         "",
         answer,
+        flags=re.IGNORECASE,
+    )
+    # Bare forms: Context 2, CONTEXT 1 and 2, etc. (only when followed by digits)
+    cleaned = re.sub(
+        r"\s*\bCONTEXT\s+\d+(?:\s*(?:,|and|&)\s*(?:CONTEXT\s*)?\d+)*\b",
+        "",
+        cleaned,
         flags=re.IGNORECASE,
     )
     cleaned = re.sub(r"[ \t]+([.,;:!?])", r"\1", cleaned)
