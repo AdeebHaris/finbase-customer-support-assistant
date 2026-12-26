@@ -16,9 +16,9 @@ class Settings:
     LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "groq").strip().lower()
     GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "").strip()
     GROQ_MODEL: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b").strip()
-    GROQ_REASONING_EFFORT: str = os.getenv("GROQ_REASONING_EFFORT", "medium").strip().lower()
+    GROQ_REASONING_EFFORT: str = os.getenv("GROQ_REASONING_EFFORT", "high").strip().lower()
     GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "").strip()
-    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-3.8-flash").strip()
+    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
     VECTOR_DB_PATH: Path = (BASE_DIR / os.getenv("VECTOR_DB_PATH", "./vector_store")).resolve()
     DATA_DIR: Path = (BASE_DIR / "data").resolve()

@@ -129,10 +129,19 @@ def _check_result(q_item: dict[str, Any], res_dict: dict[str, Any]) -> list[str]
             failures.append(f"Missing expected token '{token}' in answer")
 
     if qid == "E17":
-        has_sec4 = "section 4" in ans_low or "4.2" in ans_low
-        has_sec21 = "section 21" in ans_low
+        conflict_words = ("conflict", "discrepanc", "differ", "whereas", "while", "inconsisten", "varies", "both")
+        if not any(w in ans_low for w in conflict_words):
+            failures.append("E17 must state the two stamp duty ranges as a conflict/discrepancy")
+        cited_indices = set(res_dict.get("supporting_chunk_indices", []))
+        cited_sections = [
+            s.get("section", "")
+            for s in res_dict.get("retrieved_sources", [])
+            if s.get("index") in cited_indices
+        ]
+        has_sec4 = any("Section 4:" in sec or "Section 4.2" in sec for sec in cited_sections)
+        has_sec21 = any("Section 21:" in sec for sec in cited_sections)
         if not (has_sec4 and has_sec21):
-            failures.append("E17 must cite both Section 4 (or 4.2) and Section 21")
+            failures.append("E17 cited supporting chunks must include both Section 4 and Section 21")
 
     if qid == "E25":
         if "full kyc" in ans_low and "pan" not in ans_low:

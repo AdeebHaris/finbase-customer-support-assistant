@@ -91,7 +91,7 @@ def test_fallback_from_groq_to_gemini_on_rate_limit():
             provider="groq",
         )
     assert res.provider_used == "gemini"
-    assert res.model_used == "gemini-3.8-flash"
+    assert res.model_used == settings.GEMINI_MODEL
     assert res.fallback_used is True
     assert res.grounded is True
     assert res.supporting_chunk_indices == [1]
