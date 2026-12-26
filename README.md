@@ -189,6 +189,7 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 - Start Command: `PYTHONPATH=backend uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 
 ## 23. Limitations
+- **Unresolved source conflicts & malformed amounts**: When source PDFs contain conflicting values, gaps, or malformed amounts, this system intentionally does not guess or silently pick one value—resolving policy discrepancies requires confirmation from the document owner/stakeholders (recorded in [DATA_ISSUES.md](DATA_ISSUES.md)).
 - **Edge-case answer gaps (`gemini-3.5-flash-lite`)**:
   - A 3-year FD question may show only one rate row (`7.00%` / `7.50%`) instead of also noting the overlapping `2 years to 3 years` row (`7.25%` / `7.75%`).
   - A personal loan foreclosure answer may omit the initial 6-month lock-in rule.
