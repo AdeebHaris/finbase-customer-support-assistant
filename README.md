@@ -66,7 +66,7 @@ Known source-document quirks, gaps, and conflicts (e.g., overlapping 3-year FD r
 
 ## 9. Document Preprocessing
 - **Hybrid PDF Extraction**: PyMuPDF extracts text blocks excluding table bounding boxes; `pdfplumber` extracts tables into `Header: Value | ...` rows and carries headers across page breaks.
-- **Glyph & Typo Handling**: Restores missing `₹` symbols extracted as `I`/`n` before digits and flags malformed source amounts (`₹5,00,0`, `₹1,00,0`) as unclear without altering source facts.
+- **Glyph & Typo Handling**: The ₹ symbol appears as a black box (■) in the PDFs, and text extraction returns it as a stray letter (I or n) before the number. Preprocessing restores ₹ and flags malformed source amounts (`₹5,00,0`, `₹1,00,0`) as unclear without altering source facts.
 - **Deduplication**: Merges repeated boilerplate sections and rotating-footer FAQs (`732` raw records across all 6 PDFs: `122 + 121 + 121 + 121 + 124 + 123` → `104` deduplicated records: `44` unique sections + `60` unique FAQs) while preserving all clause codes and page numbers in metadata.
 
 ## 10. Chunking Strategy
