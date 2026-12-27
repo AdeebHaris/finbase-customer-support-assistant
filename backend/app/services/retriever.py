@@ -5,6 +5,7 @@ keyword search via Reciprocal Rank Fusion (RRF).
 
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
 from rank_bm25 import BM25Okapi
@@ -162,6 +163,7 @@ class HybridRetriever:
         return results
 
 
+@lru_cache(maxsize=4)
 def _load_section_lookup(extracted_json_path: Path) -> tuple[dict[tuple[str, str], dict[str, Any]], dict[tuple[str, str], dict[str, Any]]]:
     """
     Build lookup maps from cleaned_sections.json:

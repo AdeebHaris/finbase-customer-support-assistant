@@ -5,6 +5,7 @@ avoids PyTorch and sentence-transformers to stay well within 512 MB RAM.
 """
 
 from pathlib import Path
+import onnxruntime as ort
 from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
 
 from app.config import settings
@@ -22,7 +23,18 @@ def get_embedding_function() -> ONNXMiniLM_L6_V2:
     if _embedding_fn is None:
         settings.ONNX_MODEL_PATH.mkdir(parents=True, exist_ok=True)
         ONNXMiniLM_L6_V2.DOWNLOAD_PATH = settings.ONNX_MODEL_PATH
-        _embedding_fn = ONNXMiniLM_L6_V2()
+        fn = ONNXMiniLM_L6_V2()
+        model_file = settings.ONNX_MODEL_PATH / ONNXMiniLM_L6_V2.EXTRACTED_FOLDER_NAME / "model.onnx"
+        if model_file.is_file():
+            sess_opts = ort.SessionOptions()
+            sess_opts.intra_op_num_threads = 1
+            sess_opts.inter_op_num_threads = 1
+            fn.model = ort.InferenceSession(
+                str(model_file),
+                sess_options=sess_opts,
+                providers=["CPUExecutionProvider"],
+            )
+        _embedding_fn = fn
     return _embedding_fn
 
 

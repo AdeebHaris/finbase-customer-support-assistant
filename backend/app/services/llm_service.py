@@ -8,6 +8,7 @@ errors as ProviderError, and falls back to the secondary provider.
 """
 
 import json
+import logging
 import re
 import time
 from typing import Any
@@ -26,6 +27,14 @@ FIXED_ABSTENTION_MESSAGE = (
 )
 
 
+logger = logging.getLogger("finbase.llm")
+if not logger.handlers:
+    _handler = logging.StreamHandler()
+    _handler.setFormatter(logging.Formatter("%(levelname)s:%(name)s:%(message)s"))
+    logger.addHandler(_handler)
+logger.setLevel(logging.INFO)
+
+
 class RateLimitError(Exception):
     """Raised when an LLM provider returns a rate-limit / quota error."""
 
@@ -34,10 +43,12 @@ class RateLimitError(Exception):
         message: str,
         retry_after: float | None = None,
         is_daily_limit: bool = False,
+        status_code: int | None = None,
     ) -> None:
         super().__init__(message)
         self.retry_after = retry_after
         self.is_daily_limit = is_daily_limit
+        self.status_code = status_code
 
 
 class ProviderError(Exception):
@@ -216,6 +227,7 @@ def _call_groq(
             f"Groq rate limit (429): {resp.text[:200]}",
             retry_after=wait_s,
             is_daily_limit=is_daily,
+            status_code=429,
         )
     if resp.status_code >= 400:
         raise ProviderError(f"Groq API error {resp.status_code}: {resp.text[:200]}")
@@ -260,15 +272,27 @@ def _call_gemini(
         code = getattr(exc, "code", None)
         wait_s = parse_retry_after(None, msg)
         if code == 429 or "429" in msg or "RESOURCE_EXHAUSTED" in msg:
-            raise RateLimitError(f"Gemini rate limit: {msg[:200]}", retry_after=wait_s) from exc
+            raise RateLimitError(
+                f"Gemini rate limit: {msg[:200]}",
+                retry_after=wait_s,
+                status_code=429,
+            ) from exc
         if code == 503 or "503" in msg or "UNAVAILABLE" in msg:
-            raise RateLimitError(f"Gemini temporarily unavailable (503): {msg[:200]}", retry_after=wait_s) from exc
+            raise RateLimitError(
+                f"Gemini temporarily unavailable (503): {msg[:200]}",
+                retry_after=wait_s,
+                status_code=503,
+            ) from exc
         raise ProviderError(f"Gemini API error: {msg[:200]}") from exc
     except Exception as exc:
         msg = str(exc)
         wait_s = parse_retry_after(None, msg)
         if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
-            raise RateLimitError(f"Gemini rate limit: {msg[:200]}", retry_after=wait_s) from exc
+            raise RateLimitError(
+                f"Gemini rate limit: {msg[:200]}",
+                retry_after=wait_s,
+                status_code=429,
+            ) from exc
         raise ProviderError(f"Gemini error: {msg[:200]}") from exc
 
     if not response.text:
@@ -312,6 +336,13 @@ def _invoke_with_backoff(
                 raise
             if attempt < max_retries:
                 wait_time = (exc.retry_after + 1.0) if exc.retry_after is not None else float(2 ** (attempt + 1))
+                logger.warning(
+                    "llm_retry provider=%s attempt=%d status=%s wait_s=%.1f",
+                    provider,
+                    attempt + 1,
+                    exc.status_code,
+                    min(wait_time, 90.0),
+                )
                 time.sleep(min(wait_time, 90.0))
             else:
                 raise

@@ -39,6 +39,9 @@ async def lifespan(app: FastAPI):
             "Build the vector index before starting the server."
         )
 
+    # Warm up ONNX session + Chroma HNSW index before first user request
+    retriever.retrieve("warmup", top_k=1, mode=settings.RETRIEVAL_MODE)
+
     app.state.conversation_store = ConversationStore()
     app.state.retriever = retriever
     yield
