@@ -243,3 +243,34 @@ def test_run_chat_turn_expands_split_section_from_extracted_sections_path():
     assert "7.50% p.a." in expanded[0]["text"]
     assert res.sources[0].document == "sample_1.pdf"
     assert "Section 1:" in res.sources[0].section
+
+
+def test_excerpt_strips_table_markers_and_keeps_rows_readable():
+    table_chunk = {
+        "id": "t1",
+        "text": (
+            "Section 1: FD Rates\n"
+            "[TABLE]\n"
+            "Tenure | Regular | Senior\n"
+            "1 yr to <2 yrs | 7.50% | 8.00%\n"
+            "2 yrs to 3 yrs | 7.25% | 7.75%\n"
+            "[/TABLE]\n"
+        ),
+        "metadata": {
+            "source": "sample_1.pdf",
+            "section": "Section 1: FD Rates",
+            "page": 1,
+            "category": "fixed_deposits_wealth",
+            "clauses": "",
+        },
+    }
+    citations = build_citations(
+        chunks=[table_chunk],
+        supporting_chunk_indices=[1],
+        abstained=False,
+    )
+    assert len(citations) == 1
+    excerpt = citations[0].excerpt
+    assert "[TABLE]" not in excerpt
+    assert "[/TABLE]" not in excerpt
+    assert "Tenure | Regular | Senior\n1 yr to <2 yrs | 7.50% | 8.00%" in excerpt
