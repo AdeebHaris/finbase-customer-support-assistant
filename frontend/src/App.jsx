@@ -131,12 +131,12 @@ export default function App() {
     if (loading) return;
 
     setError("");
-    setInput("");
     setMessages((prev) => [...prev, { role: "user", text: trimmed }]);
     setLoading(true);
 
     try {
       const data = await sendChatQuestion(trimmed, conversationId);
+      setInput("");
       setConversationId(data.conversation_id || conversationId);
       setMessages((prev) => [
         ...prev,
