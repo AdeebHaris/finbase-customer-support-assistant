@@ -54,11 +54,23 @@ export default function App() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [showResetConfirm, setShowResetConfirm] = useState(false);
   const bottomRef = useRef(null);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, loading]);
+
+  useEffect(() => {
+    if (!showResetConfirm) return;
+    function onKeyDown(e) {
+      if (e.key === "Escape") {
+        setShowResetConfirm(false);
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [showResetConfirm]);
 
   async function submitQuestion(rawQuestion) {
     const trimmed = rawQuestion.trim();
@@ -107,8 +119,9 @@ export default function App() {
     }
   }
 
-  async function handleReset() {
+  async function performReset() {
     if (loading) return;
+    setShowResetConfirm(false);
     setError("");
     try {
       await resetConversation(conversationId);
@@ -118,6 +131,15 @@ export default function App() {
     setConversationId(createSessionId());
     setMessages([]);
     setInput("");
+  }
+
+  function handleResetClick() {
+    if (loading) return;
+    if (messages.length === 0) {
+      performReset();
+      return;
+    }
+    setShowResetConfirm(true);
   }
 
   return (
@@ -130,10 +152,10 @@ export default function App() {
         <button
           type="button"
           className="reset-btn"
-          onClick={handleReset}
+          onClick={handleResetClick}
           disabled={loading}
         >
-          New Chat
+          New chat
         </button>
       </header>
 
@@ -217,6 +239,42 @@ export default function App() {
           {loading ? "Sending..." : "Send"}
         </button>
       </form>
+
+      {showResetConfirm && (
+        <div
+          className="confirm-backdrop"
+          onClick={() => setShowResetConfirm(false)}
+        >
+          <div
+            className="confirm-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="reset-dialog-title"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <p id="reset-dialog-title" className="confirm-message">
+              Start a new chat? This conversation will be cleared.
+            </p>
+            <div className="confirm-actions">
+              <button
+                type="button"
+                className="confirm-cancel-btn"
+                onClick={() => setShowResetConfirm(false)}
+                autoFocus
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                className="confirm-ok-btn"
+                onClick={performReset}
+              >
+                New chat
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
