@@ -197,6 +197,7 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
   - A payment compensation (`T+2` vs `T+3`/`T+5`) or stamp duty (`₹150–₹350` vs `₹150–₹400`) conflict may state one side or both ranges without explicitly flagging the discrepancy.
 - **In-memory session store**: Conversation memory (`ConversationStore`) resets on server restart or across multiple workers.
 - **Free-tier rate limits**: Groq (`100 RPD` / `8,000 TPM`) and Gemini (`15 RPM` free tier) limit high-volume traffic.
+- **Response latency**: Answers take a few seconds, mostly waiting for the Gemini API. Follow-ups take longer because they need two model calls, one to rewrite the question and one to answer it.
 
 ## 24. Future Improvements
 - Conflicts and gaps in the source documents were identified during data review and recorded in DATA_ISSUES.md. Next steps: confirm the correct values with the document owner, and flag these cases to the model automatically. (Malformed amounts are already flagged in preprocessing.)
