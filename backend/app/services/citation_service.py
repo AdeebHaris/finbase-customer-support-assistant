@@ -10,7 +10,7 @@ from typing import Any
 from app.schemas.chat import SourceCitation
 
 
-def _make_excerpt(text: str, max_chars: int = 220) -> str:
+def _make_excerpt(text: str, max_chars: int = 2500) -> str:
     cleaned = re.sub(r"\[/?TABLE\]", "", text)
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
     readable = "\n".join(ln for ln in lines if ln)

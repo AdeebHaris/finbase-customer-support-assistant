@@ -260,6 +260,8 @@ body {
   font-size: 0.78rem;
   line-height: 1.4;
   white-space: pre-line;
+  max-height: 220px;
+  overflow-y: auto;
 }
 
 .error-banner {

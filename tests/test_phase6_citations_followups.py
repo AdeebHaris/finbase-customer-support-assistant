@@ -249,16 +249,18 @@ def test_excerpt_strips_table_markers_and_keeps_rows_readable():
     table_chunk = {
         "id": "t1",
         "text": (
-            "Section 1: FD Rates\n"
+            "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\n"
             "[TABLE]\n"
-            "Tenure | Regular | Senior\n"
-            "1 yr to <2 yrs | 7.50% | 8.00%\n"
-            "2 yrs to 3 yrs | 7.25% | 7.75%\n"
+            "Tenure Bucket | Regular Customer Rate (p.a.) | Senior Citizen Rate (60+ yrs)\n"
+            "Tenure Bucket: 7 days to 180 days | Regular Customer Rate (p.a.): 5.50% p.a. | Senior Citizen Rate (60+ yrs): 6.00% p.a.\n"
+            "Tenure Bucket: 1 year to less than 2 years | Regular Customer Rate (p.a.): 7.50% p.a. | Senior Citizen Rate (60+ yrs): 8.00% p.a.\n"
+            "Tenure Bucket: 2 years to 3 years | Regular Customer Rate (p.a.): 7.25% p.a. | Senior Citizen Rate (60+ yrs): 7.75% p.a.\n"
+            "Tenure Bucket: 3 years to 5 years | Regular Customer Rate (p.a.): 7.00% p.a. | Senior Citizen Rate (60+ yrs): 7.50% p.a.\n"
             "[/TABLE]\n"
         ),
         "metadata": {
             "source": "sample_1.pdf",
-            "section": "Section 1: FD Rates",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
             "page": 1,
             "category": "fixed_deposits_wealth",
             "clauses": "",
@@ -273,4 +275,6 @@ def test_excerpt_strips_table_markers_and_keeps_rows_readable():
     excerpt = citations[0].excerpt
     assert "[TABLE]" not in excerpt
     assert "[/TABLE]" not in excerpt
-    assert "Tenure | Regular | Senior\n1 yr to <2 yrs | 7.50% | 8.00%" in excerpt
+    assert "1 year to less than 2 years" in excerpt
+    assert "3 years to 5 years" in excerpt
+    assert not excerpt.endswith("...")
