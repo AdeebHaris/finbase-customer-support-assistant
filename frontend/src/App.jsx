@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { resetConversation, sendChatQuestion } from "./api.js";
+import { parseExcerptBlocks } from "./excerptParser.js";
 
 const SUGGESTED_QUESTIONS = [
   "What is the standard 1-year FD interest rate?",
@@ -10,6 +11,45 @@ const SUGGESTED_QUESTIONS = [
 
 function createSessionId() {
   return `web_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
+}
+
+function SourceExcerpt({ text }) {
+  const blocks = parseExcerptBlocks(text);
+  return (
+    <div className="source-excerpt">
+      {blocks.map((block, bIdx) => {
+        if (block.type === "table") {
+          return (
+            <div key={bIdx} className="excerpt-table-wrap">
+              <table className="excerpt-table">
+                <thead>
+                  <tr>
+                    {block.headers.map((h, hIdx) => (
+                      <th key={hIdx}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, rIdx) => (
+                    <tr key={rIdx}>
+                      {row.map((cell, cIdx) => (
+                        <td key={cIdx}>{cell}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+        return (
+          <p key={bIdx} className="excerpt-paragraph">
+            {block.text}
+          </p>
+        );
+      })}
+    </div>
+  );
 }
 
 function SourceCards({ sources }) {
@@ -39,7 +79,7 @@ function SourceCards({ sources }) {
                   {isOpen ? "Hide excerpt" : "View excerpt"}
                 </button>
               )}
-              {isOpen && src.excerpt && <p className="source-excerpt">{src.excerpt}</p>}
+              {isOpen && src.excerpt && <SourceExcerpt text={src.excerpt} />}
             </div>
           );
         })}

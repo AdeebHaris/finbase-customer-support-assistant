@@ -259,6 +259,7 @@ body {
 }
 
 .source-card {
+  min-width: 0;
   padding: 10px;
   border: 1px solid #e2e8f0;
   border-radius: 8px;
@@ -305,9 +306,45 @@ body {
   color: #475569;
   font-size: 0.78rem;
   line-height: 1.4;
-  white-space: pre-line;
-  max-height: 220px;
+  max-height: 240px;
   overflow-y: auto;
+}
+
+.excerpt-paragraph {
+  margin: 0 0 6px;
+}
+
+.excerpt-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.excerpt-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 6px 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.excerpt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+  background: #ffffff;
+}
+
+.excerpt-table th,
+.excerpt-table td {
+  border: 1px solid #cbd5e1;
+  padding: 5px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.excerpt-table th {
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 600;
 }
 
 .error-banner {
