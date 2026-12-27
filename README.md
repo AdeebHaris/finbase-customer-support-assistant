@@ -164,7 +164,7 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 
 ### Generation — Groq (`openai/gpt-oss-120b`, `phase5_eval_results.json`)
 - **Automated checks**: `26/30` passed (`18/22` tuning, `7/7` clean held-out, `E25` PASS).
-- **Manual review**: `25/30` passed — manual review found two missed failures (`E17`, `E25`) and one false failure (`E22`). (`v3` rerun with `evidence`-first + `reasoning_effort="high"` is pending Groq's 100 RPD reset.)
+- **Manual review**: `25/30` passed — manual review found two missed failures (`E17`, `E25`) and one false failure (`E22`). These Groq results are from before the final prompt and context changes.
 
 ### Generation — Gemini (`gemini-3.5-flash-lite`, `phase5_eval_results_gemini.json`, 12 RPM, no fallback)
 - **Automated checks**: `25/30` passed (`17/22` tuning, **`7/7` clean held-out**, `E25` PASS).
@@ -200,7 +200,4 @@ Evaluated on a 30-question benchmark (`backend/app/evaluation/test_questions.jso
 
 ## 24. Future Improvements
 - Conflicts and gaps in the source documents were identified during data review and recorded in DATA_ISSUES.md. Next steps: confirm the correct values with the document owner, and flag these cases to the model automatically. (Malformed amounts are already flagged in preprocessing.)
-- Evaluate a stronger language model on the same 30 questions to see whether it follows conditions and conflicts more reliably.
 - Persist conversation sessions in Redis or Postgres if horizontal scaling is needed.
-- Complete the `v3` 30-question Groq `reasoning_effort="high"` evaluation once the daily RPD quota resets.
-- Add automated end-to-end Playwright UI tests in CI.
