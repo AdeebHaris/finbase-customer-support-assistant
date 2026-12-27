@@ -6,6 +6,7 @@ and grounded generation.
 """
 
 import json
+import re
 import uuid
 from collections import defaultdict
 from threading import Lock
@@ -204,6 +205,46 @@ def rewrite_followup_query(
             return question
 
 
+_EXACT_GREETINGS = {
+    "hi",
+    "hello",
+    "hey",
+    "hii",
+    "hi there",
+    "hello there",
+    "good morning",
+    "good afternoon",
+    "good evening",
+}
+
+_EXACT_THANKS = {
+    "thanks",
+    "thank you",
+    "thank you so much",
+}
+
+_GREETING_REPLY = (
+    "Hello! I'm the FinBase Support Assistant. Ask me about Fixed Deposits, "
+    "UPI & Payments, Credit Cards, Savings Accounts, Personal Loans, or KYC."
+)
+
+_THANKS_REPLY = (
+    "You're welcome! Let me know if you have any other questions about "
+    "FinBase products or policies."
+)
+
+
+def _match_greeting_reply(question: str) -> str | None:
+    """Return a canned reply ONLY when the entire message is a standalone greeting/thanks."""
+    normalized = re.sub(r"[.!?,;:]+", "", question.lower())
+    normalized = " ".join(normalized.split())
+    if normalized in _EXACT_GREETINGS:
+        return _GREETING_REPLY
+    if normalized in _EXACT_THANKS:
+        return _THANKS_REPLY
+    return None
+
+
 def run_chat_turn(
     question: str,
     conversation_id: str | None,
@@ -214,13 +255,29 @@ def run_chat_turn(
 ) -> ChatResponse:
     """
     Execute one end-to-end RAG turn:
-    1. Resolve conversation_id and rewrite follow-up if history exists.
-    2. Retrieve top-K hybrid chunks and expand to full sections/FAQs.
-    3. Generate grounded answer with automatic provider fallback.
-    4. Construct citations strictly from expanded chunk metadata.
-    5. Save turn to conversation memory.
+    1. Resolve conversation_id and handle exact standalone greetings without LLM calls.
+    2. Rewrite follow-up if history exists.
+    3. Retrieve top-K hybrid chunks and expand to full sections/FAQs.
+    4. Generate grounded answer with automatic provider fallback.
+    5. Construct citations strictly from expanded chunk metadata.
+    6. Save turn to conversation memory.
     """
     conv_id = (conversation_id or "").strip() or f"session_{uuid.uuid4().hex[:12]}"
+
+    greeting_reply = _match_greeting_reply(question)
+    if greeting_reply is not None:
+        return ChatResponse(
+            answer=greeting_reply,
+            sources=[],
+            grounded=True,
+            abstained=False,
+            conversation_id=conv_id,
+            standalone_query=question,
+            provider_used="system",
+            model_used="greeting_guardrail",
+            fallback_used=False,
+        )
+
     history = store.get_history(conv_id)
     standalone_query = rewrite_followup_query(
         question=question,
