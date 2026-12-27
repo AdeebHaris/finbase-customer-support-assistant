@@ -221,6 +221,12 @@ _EXACT_THANKS = {
     "thanks",
     "thank you",
     "thank you so much",
+    "ok",
+    "okay",
+    "got it",
+    "sure",
+    "bye",
+    "goodbye",
 }
 
 _GREETING_REPLY = (
@@ -229,7 +235,7 @@ _GREETING_REPLY = (
 )
 
 _THANKS_REPLY = (
-    "You're welcome! Let me know if you have any other questions about "
+    "Got it! Let me know if you have any questions about "
     "FinBase products or policies."
 )
 

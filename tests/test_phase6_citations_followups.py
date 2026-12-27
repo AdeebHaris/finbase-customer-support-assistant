@@ -290,6 +290,7 @@ def test_exact_greeting_returns_welcome_without_llm_or_retrieval():
         res_hi = run_chat_turn("hi", "g1", mock_retriever, store)
         res_hello = run_chat_turn("Hello!", "g1", mock_retriever, store)
         res_thanks = run_chat_turn("Thanks!", "g1", mock_retriever, store)
+        res_ok = run_chat_turn("ok", "g1", mock_retriever, store)
 
     mock_retriever.retrieve.assert_not_called()
     mock_gen.assert_not_called()
@@ -297,7 +298,8 @@ def test_exact_greeting_returns_welcome_without_llm_or_retrieval():
     assert res_hi.sources == []
     assert "FinBase Support Assistant" in res_hi.answer
     assert "FinBase Support Assistant" in res_hello.answer
-    assert "welcome" in res_thanks.answer.lower()
+    assert "let me know" in res_thanks.answer.lower()
+    assert "let me know" in res_ok.answer.lower()
     assert store.get_history("g1") == []
 
 
