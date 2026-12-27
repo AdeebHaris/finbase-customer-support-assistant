@@ -242,6 +242,23 @@ _THANKS_REPLY = (
 )
 
 
+_ABBREVIATION_EXPANSIONS: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"\bFDs\b", re.IGNORECASE), "Fixed Deposits"),
+    (re.compile(r"\bFD\b", re.IGNORECASE), "Fixed Deposit"),
+    (re.compile(r"\bPL\b", re.IGNORECASE), "Personal Loan"),
+    (re.compile(r"\bCC\b", re.IGNORECASE), "Credit Card"),
+    (re.compile(r"\bROI\b", re.IGNORECASE), "interest rate"),
+)
+
+
+def expand_banking_abbreviations(text: str) -> str:
+    """Expand common whole-word banking abbreviations (e.g. FD -> Fixed Deposit)."""
+    expanded = text
+    for pattern, replacement in _ABBREVIATION_EXPANSIONS:
+        expanded = pattern.sub(replacement, expanded)
+    return expanded
+
+
 def _match_greeting_reply(question: str) -> str | None:
     """Return a canned reply ONLY when the entire message is a standalone greeting/thanks."""
     normalized = re.sub(r"[.!?,;:]+", "", question.lower())
@@ -316,10 +333,11 @@ def run_chat_turn(
         allow_fallback=allow_fallback,
     )
     rewrite_ms = (time.perf_counter() - t_rew_0) * 1000.0
+    search_query = expand_banking_abbreviations(standalone_query)
 
     t_ret_0 = time.perf_counter()
     raw_chunks = retriever.retrieve(
-        standalone_query,
+        search_query,
         top_k=settings.RETRIEVAL_TOP_K,
         mode=settings.RETRIEVAL_MODE,
     )
@@ -332,7 +350,7 @@ def run_chat_turn(
 
     t_llm_0 = time.perf_counter()
     llm_result = generate_grounded_answer(
-        question=standalone_query,
+        question=search_query,
         chunks=expanded_chunks,
         provider=provider,
         relevance_threshold=settings.RELEVANCE_THRESHOLD,

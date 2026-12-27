@@ -185,7 +185,7 @@ def test_run_chat_turn_followup_re_retrieves_and_cites():
 
     assert res2.standalone_query == "What is the 1-year FD rate for a 65-year-old senior citizen?"
     assert mock_retriever.retrieve.call_args_list[1].args[0] == (
-        "What is the 1-year FD rate for a 65-year-old senior citizen?"
+        "What is the 1-year Fixed Deposit rate for a 65-year-old senior citizen?"
     )
     assert len(res2.sources) == 1
     assert res2.sources[0].section == "Section 1: FD Interest Rates"
@@ -381,3 +381,18 @@ def test_question_hi_minimum_fd_and_timing_logs_no_question_or_keys(caplog):
     for field in ("guardrail_ms=", "rewrite_ms=", "retrieval_ms=", "llm_ms=", "provider=gemini", "retries=1", "fallback=False"):
         assert field in msg
     assert "minimum FD amount" not in msg
+
+
+def test_expand_banking_abbreviations_whole_words_only():
+    from app.services.conversation_service import expand_banking_abbreviations
+
+    assert expand_banking_abbreviations("What is the minimum FD amount?") == (
+        "What is the minimum Fixed Deposit amount?"
+    )
+    assert expand_banking_abbreviations("Are FDs safe and what is the PL ROI?") == (
+        "Are Fixed Deposits safe and what is the Personal Loan interest rate?"
+    )
+    # Whole-word only: words containing fd/pl/cc/roi as substrings must not change
+    assert expand_banking_abbreviations("Check pdf refund account android") == (
+        "Check pdf refund account android"
+    )
