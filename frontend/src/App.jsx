@@ -53,13 +53,23 @@ export default function App() {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [slowLoading, setSlowLoading] = useState(false);
   const [error, setError] = useState("");
   const [showResetConfirm, setShowResetConfirm] = useState(false);
   const bottomRef = useRef(null);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages, loading]);
+  }, [messages, loading, slowLoading]);
+
+  useEffect(() => {
+    if (!loading) {
+      setSlowLoading(false);
+      return;
+    }
+    const timer = setTimeout(() => setSlowLoading(true), 10000);
+    return () => clearTimeout(timer);
+  }, [loading]);
 
   useEffect(() => {
     if (!showResetConfirm) return;
@@ -205,8 +215,18 @@ export default function App() {
             ))}
             {loading && (
               <div className="message-row assistant-row">
-                <div className="message-bubble assistant-bubble loading-bubble">
-                  Searching FinBase documents...
+                <div className="message-bubble assistant-bubble loading-bubble" role="status" aria-live="polite">
+                  <div className="loading-main">
+                    <span className="loading-dots" aria-hidden="true">
+                      <span />
+                      <span />
+                      <span />
+                    </span>
+                    <span>Searching FinBase documents...</span>
+                  </div>
+                  {slowLoading && (
+                    <div className="loading-subnote">The server may be waking up.</div>
+                  )}
                 </div>
               </div>
             )}
