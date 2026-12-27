@@ -337,3 +337,47 @@ def test_question_starting_with_hi_runs_normal_rag():
     mock_retriever.retrieve.assert_called_once()
     assert "7.50% p.a." in res.answer
     assert len(res.sources) == 1
+
+
+def test_question_hi_minimum_fd_and_timing_logs_no_question_or_keys(caplog):
+    import logging
+
+    store = ConversationStore()
+    mock_retriever = MagicMock()
+    mock_retriever.retrieve.return_value = [SAMPLE_CHUNKS[2]]
+
+    mocked_llm = LLMGenerationResult(
+        evidence=["[CONTEXT 1] Minimum FD deposit is ₹1,000."],
+        answer="The minimum Fixed Deposit amount is ₹1,000.",
+        grounded=True,
+        abstained=False,
+        supporting_chunk_indices=[1],
+        provider_used="gemini",
+        model_used="gemini-3.5-flash-lite",
+        fallback_used=False,
+        retries=1,
+        total_tokens=110,
+    )
+
+    with caplog.at_level(logging.INFO, logger="finbase.chat"), patch(
+        "app.services.conversation_service.expand_chunks_to_sections",
+        side_effect=lambda chunks, **kwargs: chunks,
+    ), patch(
+        "app.services.conversation_service.generate_grounded_answer",
+        return_value=mocked_llm,
+    ):
+        res = run_chat_turn(
+            "Hi, what is the minimum FD amount?",
+            "timing_sess",
+            mock_retriever,
+            store,
+        )
+
+    assert "1,000" in res.answer
+    assert len(res.sources) == 1
+    timing_msgs = [r.message for r in caplog.records if "chat_timing" in r.message]
+    assert len(timing_msgs) == 1
+    msg = timing_msgs[0]
+    for field in ("guardrail_ms=", "rewrite_ms=", "retrieval_ms=", "llm_ms=", "provider=gemini", "retries=1", "fallback=False"):
+        assert field in msg
+    assert "minimum FD amount" not in msg

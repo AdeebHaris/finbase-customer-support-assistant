@@ -77,6 +77,7 @@ class LLMGenerationResult(BaseModel):
     provider_used: str
     model_used: str
     fallback_used: bool = False
+    retries: int = 0
     total_tokens: int = 0
 
 
@@ -283,7 +284,7 @@ def _invoke_with_backoff(
     max_retries: int = 2,
     timeout: float = settings.LLM_TIMEOUT_SECONDS,
     reasoning_effort: str = settings.GROQ_REASONING_EFFORT,
-) -> tuple[GroundedLLMOutput, str, int]:
+) -> tuple[GroundedLLMOutput, str, int, int]:
     """Call a provider; on 429 wait as long as the response specifies (+1s), then retry."""
     if provider == "groq":
         model = settings.GROQ_MODEL
@@ -304,7 +305,7 @@ def _invoke_with_backoff(
     for attempt in range(max_retries + 1):
         try:
             out, tokens = caller()
-            return out, model, tokens
+            return out, model, tokens, attempt
         except RateLimitError as exc:
             last_exc = exc
             if exc.is_daily_limit:
@@ -354,7 +355,7 @@ def generate_grounded_answer(
     user_prompt = _build_user_prompt(question, context)
 
     try:
-        output, model, tokens = _invoke_with_backoff(
+        output, model, tokens, retries = _invoke_with_backoff(
             primary, user_prompt, max_retries=max_retries, reasoning_effort=reasoning_effort
         )
         fallback_used = False
@@ -362,7 +363,7 @@ def generate_grounded_answer(
     except (RateLimitError, ProviderError):
         if not allow_fallback:
             raise
-        output, model, tokens = _invoke_with_backoff(
+        output, model, tokens, retries = _invoke_with_backoff(
             secondary, user_prompt, max_retries=max_retries, reasoning_effort=reasoning_effort
         )
         fallback_used = True
@@ -378,6 +379,7 @@ def generate_grounded_answer(
             provider_used=used_provider,
             model_used=model,
             fallback_used=fallback_used,
+            retries=retries,
             total_tokens=tokens,
         )
 
@@ -394,5 +396,6 @@ def generate_grounded_answer(
         provider_used=used_provider,
         model_used=model,
         fallback_used=fallback_used,
+        retries=retries,
         total_tokens=tokens,
     )

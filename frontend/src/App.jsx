@@ -265,7 +265,7 @@ export default function App() {
                     <span>Searching FinBase documents...</span>
                   </div>
                   {slowLoading && (
-                    <div className="loading-subnote">The server may be waking up.</div>
+                    <div className="loading-subnote">Still working on your answer...</div>
                   )}
                 </div>
               </div>

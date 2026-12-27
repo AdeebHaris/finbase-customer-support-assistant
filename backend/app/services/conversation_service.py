@@ -6,7 +6,9 @@ and grounded generation.
 """
 
 import json
+import logging
 import re
+import time
 import uuid
 from collections import defaultdict
 from threading import Lock
@@ -251,6 +253,14 @@ def _match_greeting_reply(question: str) -> str | None:
     return None
 
 
+logger = logging.getLogger("finbase.chat")
+if not logger.handlers:
+    _handler = logging.StreamHandler()
+    _handler.setFormatter(logging.Formatter("%(levelname)s:%(name)s:%(message)s"))
+    logger.addHandler(_handler)
+logger.setLevel(logging.INFO)
+
+
 def run_chat_turn(
     question: str,
     conversation_id: str | None,
@@ -268,10 +278,23 @@ def run_chat_turn(
     5. Construct citations strictly from expanded chunk metadata.
     6. Save turn to conversation memory.
     """
+    t_start = time.perf_counter()
     conv_id = (conversation_id or "").strip() or f"session_{uuid.uuid4().hex[:12]}"
 
+    t_guard_0 = time.perf_counter()
     greeting_reply = _match_greeting_reply(question)
+    guardrail_ms = (time.perf_counter() - t_guard_0) * 1000.0
+
     if greeting_reply is not None:
+        total_ms = (time.perf_counter() - t_start) * 1000.0
+        logger.info(
+            "chat_timing conversation_id=%s guardrail_ms=%.2f rewrite_ms=0.00 rewrite_ran=False "
+            "retrieval_ms=0.00 llm_ms=0.00 total_ms=%.2f provider=system model=greeting_guardrail "
+            "retries=0 fallback=False abstained=False",
+            conv_id,
+            guardrail_ms,
+            total_ms,
+        )
         return ChatResponse(
             answer=greeting_reply,
             sources=[],
@@ -285,13 +308,16 @@ def run_chat_turn(
         )
 
     history = store.get_history(conv_id)
+    t_rew_0 = time.perf_counter()
     standalone_query = rewrite_followup_query(
         question=question,
         history=history,
         provider=provider,
         allow_fallback=allow_fallback,
     )
+    rewrite_ms = (time.perf_counter() - t_rew_0) * 1000.0
 
+    t_ret_0 = time.perf_counter()
     raw_chunks = retriever.retrieve(
         standalone_query,
         top_k=settings.RETRIEVAL_TOP_K,
@@ -302,7 +328,9 @@ def run_chat_turn(
         extracted_json_path=settings.EXTRACTED_SECTIONS_PATH,
         token_budget=settings.CONTEXT_TOKEN_BUDGET,
     )
+    retrieval_ms = (time.perf_counter() - t_ret_0) * 1000.0
 
+    t_llm_0 = time.perf_counter()
     llm_result = generate_grounded_answer(
         question=standalone_query,
         chunks=expanded_chunks,
@@ -310,6 +338,7 @@ def run_chat_turn(
         relevance_threshold=settings.RELEVANCE_THRESHOLD,
         allow_fallback=allow_fallback,
     )
+    llm_ms = (time.perf_counter() - t_llm_0) * 1000.0
 
     sources = build_citations(
         chunks=expanded_chunks,
@@ -318,6 +347,24 @@ def run_chat_turn(
     )
 
     store.append_turn(conv_id, question, llm_result.answer)
+
+    total_ms = (time.perf_counter() - t_start) * 1000.0
+    logger.info(
+        "chat_timing conversation_id=%s guardrail_ms=%.2f rewrite_ms=%.2f rewrite_ran=%s "
+        "retrieval_ms=%.2f llm_ms=%.2f total_ms=%.2f provider=%s model=%s retries=%d fallback=%s abstained=%s",
+        conv_id,
+        guardrail_ms,
+        rewrite_ms,
+        bool(history),
+        retrieval_ms,
+        llm_ms,
+        total_ms,
+        llm_result.provider_used,
+        llm_result.model_used,
+        llm_result.retries,
+        llm_result.fallback_used,
+        llm_result.abstained,
+    )
 
     return ChatResponse(
         answer=llm_result.answer,
